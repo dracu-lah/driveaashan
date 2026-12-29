@@ -1,0 +1,8 @@
+{
+  "A/three/pilot": "202fd78b rewind 7.4s 36.0m 4 rewinds",
+  "A/three/auto": "e00a23d9 done 40.3s 176.8m 0 rewinds",
+  "B/three/pilot": "decf35cc rewind 87.8s 199.8m 4 rewinds",
+  "B/three/auto": "55722f86 done 27.6s 196.6m 0 rewinds",
+  "B/empty/pilot": "b1532fea rewind 82.8s 199.8m 4 rewinds",
+  "B/empty/auto": "738d2a21 done 26.2s 196.6m 0 rewinds"
+}

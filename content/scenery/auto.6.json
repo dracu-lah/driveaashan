@@ -1,0 +1,44 @@
+{
+  "road": "heavy-hill",
+  "scenery": {
+    "seed": 56,
+    "poles": "left",
+    "houses": [
+      {
+        "s": 64,
+        "side": "left",
+        "kind": "tiled",
+        "back": 6,
+        "paint": "plasterCream"
+      },
+      {
+        "s": 190,
+        "side": "left",
+        "kind": "flat",
+        "back": 7,
+        "paint": "plasterBlue"
+      }
+    ],
+    "clear": [
+      {
+        "from": 23,
+        "to": 37,
+        "side": "left"
+      }
+    ]
+  },
+  "stands": [
+    {
+      "piece": "heavy-hill",
+      "type": "auto",
+      "s": 26,
+      "t": -5.6
+    },
+    {
+      "piece": "heavy-hill",
+      "type": "auto",
+      "s": 36,
+      "t": -5.6
+    }
+  ]
+}

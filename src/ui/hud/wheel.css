@@ -1,0 +1,207 @@
+/* The wheel to turn: a square in the thumb's corner, clear of the edge strip left to the back
+   gesture. The pad's sizes follow it, so what stands beside or above the pad still does.
+   Its size is set on the whole screen: the gear coach's picture stands beside it too. */
+.vd-ui:has(.hud[data-steering='wheel']) {
+  --wheel: clamp(124px, 34.5vmin, 152px);
+}
+
+.vd-ui:has(.hud[data-steering='wheel'][data-larger]) {
+  --wheel: clamp(124px, 100vmin - 236px, 176px);
+}
+
+.hud[data-steering][data-steering='wheel'] {
+  --pad-w: calc(var(--wheel) + 12px);
+  --pad-h: var(--wheel);
+}
+
+.hud[data-steering='wheel'] .hud-steer {
+  left: calc(env(safe-area-inset-left, 0px) + 24px);
+  bottom: var(--b);
+  width: var(--wheel);
+  height: var(--wheel);
+}
+
+.hud[data-steering='wheel'][data-hand='left'] .hud-steer {
+  left: auto;
+  right: calc(env(safe-area-inset-right, 0px) + 24px);
+}
+
+.vd-ui .hud[data-steering='wheel'] .control-steer {
+  border-radius: 50%;
+}
+
+.hud[data-steering='wheel'] .pad {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.hud .wheel {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* The other controls' dark, a little see-through, with a paper edge: the road keeps the eye. */
+.hud .pad .wheel-edge {
+  stroke: var(--paper);
+  opacity: 0.7;
+}
+
+.hud .pad .wheel-body {
+  stroke: var(--ink);
+  opacity: 0.85;
+}
+
+.hud .pad .wheel-rim.wheel-edge {
+  stroke-width: 13;
+}
+
+.hud .pad .wheel-rim.wheel-body {
+  stroke-width: 9;
+}
+
+.hud .pad .wheel-spoke.wheel-edge {
+  stroke-width: 9;
+}
+
+.hud .pad .wheel-spoke.wheel-body {
+  stroke-width: 5;
+}
+
+.hud .pad .wheel-grip.wheel-edge {
+  stroke-width: 17;
+}
+
+.hud .pad .wheel-grip.wheel-body {
+  stroke-width: 13;
+}
+
+/* The mark that shows how far round it is. */
+.hud .pad .wheel .wheel-mark {
+  stroke: var(--action);
+  stroke-width: 8;
+}
+
+/* In the middle of the wheel, under the bars, until the player has steered once. */
+.hud[data-steering='wheel'] .pad .word {
+  border-radius: 8px;
+  background: var(--panel);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  width: 66%;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.hud[data-steering='wheel'][data-ride]:not([data-ride='bus'], [data-ride='lorry']) .pad .word {
+  top: 82%;
+  width: 100%;
+}
+
+/* The key names lie over the wheel's picture; under handlebars, whose stem fills the middle. */
+.hud[data-keys][data-steering='wheel'] .control-steer .pad::after {
+  position: relative;
+  z-index: 1;
+}
+
+.hud[data-keys][data-steering='wheel'][data-ride]:not([data-ride='bus'], [data-ride='lorry']) .control-steer .pad::after {
+  position: absolute;
+  top: 76%;
+}
+
+.hud[data-steering='wheel'][data-steered] .pad .word {
+  display: none;
+}
+
+/* The word stands where the hub is. */
+.hud[data-steering='wheel']:not([data-steered]):is(:not([data-ride]), [data-ride='bus'], [data-ride='lorry']) .control-steer:not([data-used]) .wheel-spoke {
+  visibility: hidden;
+}
+
+/* The clutch, the hand lever and an auto's gears stand just above the wheel, under the same
+   thumb: the clutch stays where it was slid to, so the thumb can go on to the wheel. */
+@media (orientation: landscape) {
+  .hud[data-steering='wheel'] .hud-clutch,
+  .hud[data-steering='wheel'][data-ride='auto'] .hud-knob {
+    top: min(var(--t) + 192px, 100% - var(--b) - var(--pad-h) - 74px);
+  }
+
+  /* Short of the open mirror beside it. */
+  .hud[data-steering='wheel'] :is(.control-clutch, .control-rearLever) {
+    width: 80px;
+  }
+
+  /* The sounds heard on that side end above the clutch: wider, in two lines. */
+  .hud[data-steering='wheel'][data-hand='right']:has(.hud-clutch) .sound-pictures li[data-side='left'],
+  .hud[data-steering='wheel'][data-hand='left']:has(.hud-clutch) .sound-pictures li[data-side='right'] {
+    -webkit-line-clamp: 2;
+    max-width: 120px;
+  }
+
+  /* The gear coach's picture ends above the wheel, and is wide enough for its three pedal names. */
+  .vd-ui:has(.hud[data-steering='wheel']):not(:has(.hud[data-ride='auto'] .hud-knob)) .coach-panel {
+    top: calc(env(safe-area-inset-top, 0px) + 108px);
+    width: 132px;
+  }
+
+  /* The longest Malayalam line takes two rows, which would reach the wheel: beside it, then, and above the speed. */
+  .vd-ui:lang(ml):has(.hud[data-steering='wheel']):not(:has(.hud[data-ride='auto'] .hud-knob)) .coach-panel {
+    top: calc(env(safe-area-inset-top, 0px) + 84px);
+  }
+
+  .vd-ui:lang(ml):has(.hud[data-steering='wheel']):not(:has(.hud[data-ride='auto'] .hud-knob)) .coach-panel:not([data-hand='left']) {
+    left: calc(env(safe-area-inset-left, 0px) + var(--wheel) + 28px);
+  }
+
+  .vd-ui:lang(ml):has(.hud[data-steering='wheel']):not(:has(.hud[data-ride='auto'] .hud-knob)) .coach-panel[data-hand='left'] {
+    right: calc(env(safe-area-inset-right, 0px) + var(--wheel) + 28px);
+  }
+
+  /* With a clutch or a hand lever in that room it stands beside them, clear of the wheel. */
+  .vd-ui:has(.hud[data-steering='wheel']):has(.control-clutch, .hud[data-split] .control-rearLever):not(:has(.hud[data-ride='auto'] .hud-knob)) .coach-panel:not([data-hand='left']) {
+    left: calc(env(safe-area-inset-left, 0px) + var(--wheel) + 28px);
+  }
+
+  .vd-ui:has(.hud[data-steering='wheel']):has(.control-clutch, .hud[data-split] .control-rearLever):not(:has(.hud[data-ride='auto'] .hud-knob)) .coach-panel[data-hand='left'] {
+    right: calc(env(safe-area-inset-right, 0px) + var(--wheel) + 28px);
+  }
+}
+
+/* Upright, what stood low beside the slide area stands above or beside the wheel. */
+@media (orientation: portrait) {
+  .hud[data-steering='wheel'][data-hand='right'] .hud-clutch {
+    bottom: calc(var(--b) + var(--pad-h) + 8px);
+  }
+
+  .hud[data-steering='wheel'][data-hand='right'] .hud-middle {
+    bottom: calc(var(--b) + var(--pad-h) + 8px);
+  }
+
+  /* With a clutch up there, these go beside the wheel, over the pedals. */
+  .vd-ui .hud[data-steering='wheel'][data-hand='right']:has(.hud-clutch) .hud-middle {
+    left: calc(var(--l) + var(--pad-w) + 8px);
+    bottom: calc(var(--b) + var(--pedal-h) + 8px);
+  }
+
+  /* Left-handed the wheel is across from them: they stay over the pedals, the clutch above the wheel. */
+  .vd-ui .hud[data-steering='wheel'][data-hand='left']:has(.hud-clutch) .hud-middle {
+    left: var(--l);
+  }
+
+  .hud[data-steering='wheel'][data-hand='left'] .hud-clutch {
+    left: auto;
+    right: calc(var(--r) + 58px);
+    bottom: calc(var(--b) + var(--pad-h) + 8px);
+  }
+
+  .hud[data-steering='wheel'][data-hand='left'] .control-clutch {
+    width: 80px;
+  }
+}

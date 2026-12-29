@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "1.2",
+  "title": "level.1_2.title",
+  "errand": "level.1_2.errand",
+  "cargo": "eggs",
+  "roads": ["P03", "P03-b", "join-1.2", "P16"],
+  "profile": {"P03": {"width": 5.5, "grade": [[0, 2.8]], "humps": [{"s": 90, "length": 3.6, "height": 0.1}]}, "P03-b": {"width": 5.5, "grade": [[0, 2.8]], "humps": [{"s": 21.374, "length": 3.6, "height": 0.1}, {"s": 86.374, "length": 3.6, "height": 0.1}, {"s": 111.374, "length": 3.6, "height": 0.1}]}},
+  "blockers": [],
+  "props": [
+    {"id": "humpSign", "type": "sign.hump", "piece": "P03", "s": 50, "side": "left", "passes": ["A"]},
+    {"id": "schoolSign", "type": "sign.school", "piece": "P03-b", "s": 139.974, "side": "right", "passes": ["B", "C"]}
+  ],
+  "defaults": {"vehicle": "small", "otherSpeedKmh": 15, "otherDelay": 1.0, "otherBrake": 3.5, "vSafe": {"delay": 1.5, "brake": 3.5, "share": 1, "gap": 2}},
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [{"piece": "P03"}],
+      "start": {"piece": "P03", "s": 5, "t": -1.4, "kmh": 25},
+      "restart": {"piece": "P03", "s": 45, "t": -1.4, "kmh": 25},
+      "camera": [
+        {"at": {"at": {"piece": "P03", "s": 50}}, "view": "driver"},
+        {"at": {"at": {"piece": "P03", "s": 100}}, "view": "tilted"}
+      ],
+      "beats": [
+        {"when": {"after": 0}, "do": [{"send": "auto", "go": "walkOn"}]},
+        {"when": {"at": {"piece": "P03", "s": 25}}, "do": [{"hint": "hump.watch_auto"}]},
+        {"when": {"at": {"piece": "P03", "s": 45}}, "do": [{"hint": "hump.brake_before"}, {"glow": "brake"}]},
+        {"when": {"below": 15}, "do": [{"hint": "hump.slow_enough"}, {"glow": "off"}], "chain": true},
+        {"when": {"at": {"piece": "P03", "s": 87}}, "do": [{"hint": "hump.roll_over"}]},
+        {"when": {"crossed": {"piece": "P03", "s": 90}, "judged": {"piece": "P03", "s": 100}, "under": 15}, "do": [{"hint": "hump.smooth"}]},
+        {"when": {"crossed": {"piece": "P03", "s": 90}, "judged": {"piece": "P03", "s": 100}, "over": 15}, "do": [{"hint": "hump.bumpy"}]}
+      ],
+      "variants": [
+        {"id": "auto-ahead", "weight": 1, "actors": [{"id": "auto", "type": "auto", "heading": "same", "t": -1.4, "parkedAt": {"piece": "P03", "s": 62}, "speedKmh": 15, "after": "walkOn"}]}
+      ],
+      "end": {"piece": "P03", "s": 120}
+    },
+    {
+      "id": "B",
+      "prompted": true,
+      "path": [{"piece": "P03-b", "rev": true}],
+      "start": {"piece": "P03-b", "s": 5, "t": -1.4, "kmh": 20, "rev": true},
+      "restart": {"piece": "P03-b", "s": 30, "t": -1.4, "kmh": 20, "rev": true},
+      "restarts": [
+        {"piece": "P03-b", "s": 10, "t": -1.4, "kmh": 20, "rev": true},
+        {"piece": "P03-b", "s": 60, "t": -1.4, "kmh": 15, "rev": true}
+      ],
+      "camera": [],
+      "beats": [
+        {"when": {"at": {"piece": "P03-b", "rev": true, "s": 28}}, "do": [{"hint": "hump.two_humps"}, {"glow": "brake"}]}
+      ],
+      "variants": [
+        {"id": "school", "weight": 1, "actors": []}
+      ],
+      "end": {"piece": "P03-b", "rev": true, "s": 100}
+    },
+    {
+      "id": "C",
+      "prompted": false,
+      "path": [{"piece": "P03-b", "rev": true}],
+      "start": {"piece": "P03-b", "s": 100, "t": -1.4, "kmh": 20, "rev": true},
+      "restart": {"piece": "P03-b", "s": 100, "t": -1.4, "kmh": 20, "rev": true},
+      "camera": [
+        {"at": {"at": {"piece": "P03-b", "rev": true, "s": 105}}, "view": "driver"}
+      ],
+      "beats": [
+        {"when": {"after": 0}, "do": [{"send": "scooter", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {"id": "shade", "weight": 1, "actors": []},
+        {"id": "scooter", "weight": 1, "actors": [{"id": "scooter", "type": "scooter", "heading": "same", "t": -1.4, "parkedAt": {"piece": "P03-b", "rev": true, "s": 135}, "speedKmh": 12, "after": "walkOn"}]},
+        {"id": "low-sun", "weight": 1, "actors": []},
+        {"id": "shade-no-hump", "weight": 1, "actors": []}
+      ],
+      "end": {"piece": "P03-b", "rev": true, "s": 168}
+    },
+    {
+      "id": "D",
+      "prompted": true,
+      "path": [{"piece": "join-1.2"}, {"piece": "P16"}],
+      "start": {"piece": "join-1.2", "s": 30, "t": -1.6, "kmh": 20},
+      "restart": {"piece": "join-1.2", "s": 30, "t": -1.6, "kmh": 20},
+      "camera": [],
+      "beats": [
+        {"when": {"at": {"piece": "P16", "s": 262}}, "do": [{"hint": "arrive.go_gently"}]}
+      ],
+      "variants": [
+        {"id": "arrive", "weight": 1, "actors": []}
+      ],
+      "end": {"piece": "P16", "s": 360}
+    }
+  ],
+  "rules": [
+    {"type": "humpSpeed", "then": "note", "text": "hump.too_fast", "passes": ["A", "B", "C"], "kmh": 20},
+    {"type": "brakingOnHump", "then": "note", "text": "hump.ease_off", "passes": ["A", "B", "C"], "brakeOver": 0.3, "kmh": 8},
+    {"type": "zoneSpeed", "then": "rewind", "text": "hump.school_fast", "passes": ["B"], "zone": "school", "piece": "P03-b", "from": 30, "to": 98, "kmh": 25, "hold": 1, "restart": {"piece": "P03-b", "s": 30, "t": -1.4, "kmh": 20, "rev": true}},
+    {"type": "zoneSpeed", "then": "note", "text": "hump.another_close", "passes": ["B"], "piece": "P03-b", "from": 58.6, "to": 80, "kmh": 25},
+    {"type": "wentRoundHump", "then": "rewind", "text": "hump.people_walk", "passes": ["A", "B", "C"], "distance": 5},
+    {"type": "offRoad", "then": "rewind", "text": "hump.left_road", "passes": ["A", "B", "C"], "by": 1.2},
+    {"type": "tooClose", "then": "note", "text": "hump.leave_room", "passes": ["A"], "actor": "auto", "within": 1.5, "hold": 2},
+    {"type": "contact", "then": "rewind", "text": "hump.hit_auto", "passes": ["A"]},
+    {"type": "contact", "then": "rewind", "text": "contact.generic", "passes": ["B", "C"]},
+    {"type": "rightHalf", "then": "rewind", "text": "road.right_half", "passes": ["A", "B", "C"], "elseText": "road.keep_left"}
+  ],
+  "stars": {"safe": {"passes": ["C"], "rewinds": 0}, "careful": [{"type": "speedAtMost", "kmh": 15, "needs": "humpSpeed", "at": {"piece": "P03-b", "rev": true, "from": 142.6, "to": 148.6}}, {"type": "lookedBefore", "looks": ["insideMirror"], "within": 6, "before": "braking", "at": {"piece": "P03-b", "rev": true, "from": 100, "to": 150}}, {"type": "noBrakeOnHump", "at": {"piece": "P03-b", "rev": true, "from": 100, "to": 150}}]}
+}

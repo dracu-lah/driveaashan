@@ -1,0 +1,314 @@
+{
+  "schema": 1,
+  "id": "2w.3",
+  "title": "level.2w_3.title",
+  "errand": "level.2w_3.errand",
+  "cargo": "none",
+  "roads": [
+    "P01",
+    "P02"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [{"id": "boxB", "type": "stopBox", "piece": "P02", "s": 253, "side": "left", "passes": ["B"]}, 
+    {
+      "id": "boxA",
+      "type": "stopBox",
+      "piece": "P01",
+      "s": 60,
+      "side": "left",
+      "passes": [
+        "A"
+      ]
+    },
+    {
+      "id": "boxC",
+      "type": "stopBox",
+      "piece": "P01",
+      "s": 176,
+      "side": "left",
+      "passes": [
+        "C"
+      ]
+    }
+  ],
+  "patches": [
+    {
+      "piece": "P02",
+      "from": 238,
+      "to": 262,
+      "ground": "wet"
+    },
+    {
+      "piece": "P01",
+      "from": 148,
+      "to": 154,
+      "ground": "paint"
+    },
+    {
+      "piece": "P01",
+      "from": 158,
+      "to": 168,
+      "ground": "gravel"
+    }
+  ],
+  "defaults": {
+    "vehicle": "scooter",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "scooter",
+    "motorcycle"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P01"
+        }
+      ],
+      "start": {
+        "piece": "P01",
+        "s": 10,
+        "t": -1.2,
+        "kmh": 20
+      },
+      "restart": {
+        "piece": "P01",
+        "s": 10,
+        "t": -1.2,
+        "kmh": 20
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "hint": "bike.both_brakes"
+            },
+            {
+              "glow": "brake"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P01",
+        "s": 90
+      },
+      "stopIn": {
+        "piece": "P01",
+        "from": 56,
+        "to": 62
+      },
+      "limitKmh": 30
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 232,
+        "t": -4.8,
+        "kmh": 20
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 232,
+        "t": -4.8,
+        "kmh": 20
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "at": {
+              "piece": "P02",
+              "s": 233
+            }
+          },
+          "do": [
+            {
+              "hint": "bike.wet_ahead"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 270
+      },
+      "yard": {
+        "piece": "P02",
+        "from": 225,
+        "to": 300
+      },
+      "stopIn": {
+        "piece": "P02",
+        "from": 249,
+        "to": 255
+      },
+      "limitKmh": 30
+    },
+    {
+      "id": "C",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P01"
+        }
+      ],
+      "start": {
+        "piece": "P01",
+        "s": 134,
+        "t": -1.2,
+        "kmh": 20
+      },
+      "restart": {
+        "piece": "P01",
+        "s": 134,
+        "t": -1.2,
+        "kmh": 20
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "at": {
+              "piece": "P01",
+              "s": 138
+            }
+          },
+          "do": [
+            {
+              "hint": "bike.loose_ahead"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": [],
+          "weather": "rain"
+        }
+      ],
+      "end": {
+        "piece": "P01",
+        "s": 182
+      },
+      "stopIn": {
+        "piece": "P01",
+        "from": 172,
+        "to": 178
+      },
+      "limitKmh": 30
+    }
+  ],
+  "rules": [
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "bike.touched"
+    },
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "bike.off_road"
+    },
+    {
+      "type": "gripLost",
+      "then": "rewind",
+      "text": "bike.grip_lost"
+    },
+    {
+      "type": "harshBraking",
+      "then": "note",
+      "text": "bike.squeeze"
+    },
+    {
+      "type": "missedStopBox",
+      "passes": [
+        "A"
+      ],
+      "piece": "P01",
+      "from": 58,
+      "to": 60,
+      "then": "note",
+      "text": "bike.missed_box"
+    },
+    {
+      "type": "missedStopBox",
+      "passes": [
+        "B"
+      ],
+      "piece": "P02",
+      "from": 251,
+      "to": 253,
+      "then": "note",
+      "text": "bike.missed_box"
+    },
+    {
+      "type": "missedStopBox",
+      "passes": [
+        "C"
+      ],
+      "piece": "P01",
+      "from": 174,
+      "to": 176,
+      "then": "note",
+      "text": "bike.missed_box"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B",
+        "C"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "noHarshBraking"
+      },
+      {
+        "type": "stoppedInBox"
+      }
+    ]
+  }
+}

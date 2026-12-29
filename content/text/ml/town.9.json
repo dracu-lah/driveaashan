@@ -1,0 +1,14 @@
+{
+  "level.town_9.title": {"text": "രാത്രി", "mark": "unconfirmed", "approved": false},
+  "level.town_9.errand": {"text": "ഇരുട്ടിയ ശേഷം ക്ഷീണിച്ച കൂട്ടുകാരനെ വീട്ടിൽ എത്തിക്കൂ.", "mark": "unconfirmed", "approved": false},
+  "town.high_beam": {"text": "ആളില്ലാത്ത ഇരുട്ടുവഴിയാണോ? ഹൈ ബീം കൂടുതൽ കാണിക്കും.", "short": "ഹൈ ബീം", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 31, p. 27; the 2020 amendment is not checked", "approved": false},
+  "town.dip": {"text": "എതിരെ വണ്ടി വരുന്നു. ലൈറ്റ് ഡിപ്പിൽത്തന്നെ വെക്കൂ.", "short": "ഡിപ്പ് മതി", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 31, p. 27; the 2020 amendment is not checked", "approved": false},
+  "town.dazzled": {"text": "കണ്ണ് മഞ്ഞളിച്ചോ? വേഗം കുറയ്ക്കൂ. ഇടത്തേ അരികിലേക്ക് നോക്കൂ.", "short": "വേഗം കുറയ്ക്കൂ", "mark": "unconfirmed", "approved": false},
+  "town.blinded": {"text": "നിങ്ങളുടെ ഹൈ ബീം അവരുടെ കണ്ണ് മഞ്ഞളിപ്പിച്ചു. നേരത്തേ ഡിം ചെയ്യൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 31, p. 27; the 2020 amendment is not checked", "approved": false},
+  "town.past_lights": {"text": "ലൈറ്റ് എത്തുന്ന ദൂരത്തിനേക്കാൾ വേഗത്തിലാണ് ഓടിച്ചത്.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 16(1), p. 22; the 2020 amendment is not checked", "approved": false},
+  "town.night_walker": {"text": "വെളിച്ചത്തിനപ്പുറം ഒരാൾ റോഡ് കടക്കുകയായിരുന്നു. കാണാൻ കഴിയുന്നതുവരെ പതുക്കെ പോകൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.night_hole": {"text": "കുഴിയിൽ വേഗത്തിൽ കയറി. രാത്രിയിൽ അത് വൈകിയേ കാണൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 16(1), p. 22; the 2020 amendment is not checked", "approved": false},
+  "town.night_edge": {"text": "റോഡിൽ നിന്ന് പുറത്തുപോയി. ഇരുട്ടിൽ വേഗം കുറയ്ക്കൂ.", "mark": "unconfirmed", "approved": false},
+  "level.town_9.limit": {"text": "ശരിക്കുള്ള ടൗണിൽ കളിയിൽ കാണുന്നതിലും കൂടുതൽ നോക്കാനുണ്ട്.", "mark": "unconfirmed", "approved": false},
+  "town.night_speed": {"text": "ഇരുട്ടാണ്. 30-ൽ കൂടാതെ ഓടിക്കൂ.", "approved": false, "short": "30 വരെ മതി", "mark": "unconfirmed"}
+}

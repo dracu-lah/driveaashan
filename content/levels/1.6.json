@@ -1,0 +1,2695 @@
+{
+ "schema": 1,
+ "id": "1.6",
+ "title": "level.1_6.title",
+ "errand": "level.1_6.errand",
+ "cargo": "payasam",
+ "roads": [
+  "P01",
+  "join-1.6-a",
+  "join-1.6-P03",
+  "join-1.6-b",
+  "join-1.6-P16",
+  "join-1.6-c",
+  "join-1.6-P04",
+  "join-1.6-d",
+  "join-1.6-P05",
+  "join-1.6-e",
+  "join-1.6-P11"
+ ],
+ "profile": {},
+ "blockers": [
+  {
+   "id": "van",
+   "type": "vehicle",
+   "piece": "P01",
+   "from": 10,
+   "to": 15,
+   "side": "left",
+   "back": 0.3,
+   "height": 2.1
+  },
+  {
+   "id": "bank",
+   "type": "bank",
+   "piece": "join-1.6-P05",
+   "from": 50,
+   "to": 135,
+   "side": "bendInside",
+   "back": 2,
+   "height": 2.6
+  },
+  {
+   "id": "yardWall",
+   "type": "wall",
+   "piece": "join-1.6-P11",
+   "from": 116,
+   "to": 154,
+   "side": "left",
+   "back": 17.1,
+   "height": 1.4
+  }
+ ],
+ "props": [
+  {
+   "id": "crossing",
+   "type": "crossing",
+   "piece": "join-1.6-P03",
+   "s": 100,
+   "side": "left"
+  },
+  {
+   "id": "crossing3",
+   "type": "crossing",
+   "piece": "join-1.6-P11",
+   "s": 40,
+   "side": "left"
+  },
+  {
+   "id": "bendSign",
+   "type": "sign.bendRight",
+   "piece": "join-1.6-d",
+   "s": 40,
+   "side": "left"
+  },
+  {
+   "id": "mirror",
+   "type": "roadMirror",
+   "piece": "join-1.6-P05",
+   "s": 98,
+   "side": "bendOutside",
+   "height": 2.3
+  }
+ ],
+ "defaults": {
+  "vehicle": "small",
+  "otherSpeedKmh": 15,
+  "otherDelay": 1.0,
+  "otherBrake": 3.5,
+  "vSafe": {
+   "delay": 1.5,
+   "brake": 3.5,
+   "share": 0.5,
+   "gap": 2
+  }
+ },
+ "passes": [
+  {
+   "id": "leg1",
+   "prompted": false,
+   "path": [
+    {
+     "piece": "P01"
+    },
+    {
+     "piece": "join-1.6-a"
+    },
+    {
+     "piece": "join-1.6-P03"
+    },
+    {
+     "piece": "join-1.6-b"
+    },
+    {
+     "piece": "join-1.6-P16"
+    }
+   ],
+   "start": {
+    "piece": "P01",
+    "s": 20,
+    "t": -1.4,
+    "kmh": 0
+   },
+   "restart": {
+    "piece": "P01",
+    "s": 20,
+    "t": -1.4,
+    "kmh": 0
+   },
+   "restarts": [
+    {
+     "piece": "join-1.6-P03",
+     "s": 55,
+     "t": -1.4,
+     "kmh": 15
+    },
+    {
+     "piece": "join-1.6-P16",
+     "s": 285,
+     "t": -1.4,
+     "kmh": 15
+    }
+   ],
+   "camera": [
+    {
+     "at": {
+      "at": {
+       "piece": "P01",
+       "s": 20
+      }
+     },
+     "view": "driver"
+    },
+    {
+     "at": {
+      "at": {
+       "piece": "P01",
+       "s": 40
+      }
+     },
+     "view": "tilted"
+    },
+    {
+     "at": {
+      "at": {
+       "piece": "join-1.6-P03",
+       "s": 60
+      }
+     },
+     "view": "driver"
+    },
+    {
+     "at": {
+      "at": {
+       "piece": "join-1.6-P03",
+       "s": 110
+      }
+     },
+     "view": "tilted"
+    },
+    {
+     "at": {
+      "at": {
+       "piece": "join-1.6-P16",
+       "s": 265
+      }
+     },
+     "view": "driver"
+    }
+   ],
+   "beats": [
+    {
+     "when": {
+      "after": 2
+     },
+     "do": [
+      {
+       "send": "behind",
+       "go": "passPlayer"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "join-1.6-P03",
+       "s": 84
+      }
+     },
+     "do": [
+      {
+       "send": "walker",
+       "go": "walkOn"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "join-1.6-P16",
+       "s": 295
+      }
+     },
+     "do": [
+      {
+       "send": "busWalker",
+       "go": "walkOn"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "join-1.6-P16",
+       "s": 300
+      }
+     },
+     "do": [
+      {
+       "send": "coming",
+       "go": "passPlayer"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "join-1.6-P16",
+       "s": 305
+      }
+     },
+     "do": [
+      {
+       "send": "leaving",
+       "go": "passPlayer"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "P01",
+       "s": 60
+      }
+     },
+     "do": [
+      {
+       "send": "st-v-family",
+       "go": "passPlayer"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "P01",
+       "s": 115
+      }
+     },
+     "do": [
+      {
+       "send": "st-load",
+       "go": "walkOn"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "join-1.6-P03",
+       "s": 5
+      }
+     },
+     "do": [
+      {
+       "send": "st-umbrella",
+       "go": "walkOn"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "join-1.6-P03",
+       "s": 112
+      }
+     },
+     "do": [
+      {
+       "send": "st-v-goods",
+       "go": "passPlayer"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "join-1.6-P16",
+       "s": 5
+      }
+     },
+     "do": [
+      {
+       "send": "st-children",
+       "go": "walkOn"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "nobody-walker-bus-walker",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "walker",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "left",
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 100
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "bus",
+       "type": "bus",
+       "heading": "same",
+       "t": -2.2,
+       "speedKmh": 20,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 330
+       },
+       "after": "stopAndWait"
+      },
+      {
+       "id": "busWalker",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "left",
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 338.5
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-v-family",
+       "type": "scooter",
+       "heading": "oncoming",
+       "look": "familyScooter",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 125
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-load",
+       "type": "walker",
+       "heading": "same",
+       "look": "headLoad",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 150
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cow",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -4.2,
+       "parkedAt": {
+        "piece": "join-1.6-a",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-umbrella",
+       "type": "walker",
+       "heading": "same",
+       "look": "umbrellaElder",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-v-goods",
+       "type": "auto",
+       "heading": "oncoming",
+       "look": "goodsAuto",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 165
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-dog",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -3.6,
+       "parkedAt": {
+        "piece": "join-1.6-b",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-children",
+       "type": "walker",
+       "heading": "same",
+       "look": "schoolChildren",
+       "t": -4.6,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-lorry",
+       "type": "lorry",
+       "heading": "same",
+       "look": "parkedLorry",
+       "t": -5.4,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 85
+       },
+       "after": "passPlayer"
+      }
+     ]
+    },
+    {
+     "id": "scooter-empty-bus-out",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "behind",
+       "type": "scooter",
+       "heading": "same",
+       "t": -0.75,
+       "speedKmh": 24,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 5
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "leaving",
+       "type": "bus",
+       "heading": "same",
+       "t": -2.2,
+       "speedKmh": 20,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 330
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-v-family",
+       "type": "scooter",
+       "heading": "oncoming",
+       "look": "familyScooter",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 125
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-load",
+       "type": "walker",
+       "heading": "same",
+       "look": "headLoad",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 150
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cow",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -4.2,
+       "parkedAt": {
+        "piece": "join-1.6-a",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-umbrella",
+       "type": "walker",
+       "heading": "same",
+       "look": "umbrellaElder",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-v-goods",
+       "type": "auto",
+       "heading": "oncoming",
+       "look": "goodsAuto",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 165
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-dog",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -3.6,
+       "parkedAt": {
+        "piece": "join-1.6-b",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-children",
+       "type": "walker",
+       "heading": "same",
+       "look": "schoolChildren",
+       "t": -4.6,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-lorry",
+       "type": "lorry",
+       "heading": "same",
+       "look": "parkedLorry",
+       "t": -5.4,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 85
+       },
+       "after": "passPlayer"
+      }
+     ]
+    },
+    {
+     "id": "cycle-empty-oncoming",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "behind",
+       "type": "cycle",
+       "heading": "same",
+       "t": -1.6,
+       "speedKmh": 22,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 8
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "bus",
+       "type": "bus",
+       "heading": "same",
+       "t": -2.2,
+       "speedKmh": 20,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 330
+       },
+       "after": "stopAndWait"
+      },
+      {
+       "id": "coming",
+       "type": "car",
+       "heading": "oncoming",
+       "speedKmh": 25,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 385
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-v-family",
+       "type": "scooter",
+       "heading": "oncoming",
+       "look": "familyScooter",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 125
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-load",
+       "type": "walker",
+       "heading": "same",
+       "look": "headLoad",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 150
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cow",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -4.2,
+       "parkedAt": {
+        "piece": "join-1.6-a",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-umbrella",
+       "type": "walker",
+       "heading": "same",
+       "look": "umbrellaElder",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-v-goods",
+       "type": "auto",
+       "heading": "oncoming",
+       "look": "goodsAuto",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 165
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-dog",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -3.6,
+       "parkedAt": {
+        "piece": "join-1.6-b",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-children",
+       "type": "walker",
+       "heading": "same",
+       "look": "schoolChildren",
+       "t": -4.6,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-lorry",
+       "type": "lorry",
+       "heading": "same",
+       "look": "parkedLorry",
+       "t": -5.4,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 85
+       },
+       "after": "passPlayer"
+      }
+     ]
+    },
+    {
+     "id": "nobody-hump-oncoming",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "bus",
+       "type": "bus",
+       "heading": "same",
+       "t": -2.2,
+       "speedKmh": 20,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 330
+       },
+       "after": "stopAndWait"
+      },
+      {
+       "id": "coming",
+       "type": "car",
+       "heading": "oncoming",
+       "speedKmh": 25,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 385
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-v-family",
+       "type": "scooter",
+       "heading": "oncoming",
+       "look": "familyScooter",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 125
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-load",
+       "type": "walker",
+       "heading": "same",
+       "look": "headLoad",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 150
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cow",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -4.2,
+       "parkedAt": {
+        "piece": "join-1.6-a",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-umbrella",
+       "type": "walker",
+       "heading": "same",
+       "look": "umbrellaElder",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-v-goods",
+       "type": "auto",
+       "heading": "oncoming",
+       "look": "goodsAuto",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 165
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-dog",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -3.6,
+       "parkedAt": {
+        "piece": "join-1.6-b",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-children",
+       "type": "walker",
+       "heading": "same",
+       "look": "schoolChildren",
+       "t": -4.6,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-lorry",
+       "type": "lorry",
+       "heading": "same",
+       "look": "parkedLorry",
+       "t": -5.4,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 85
+       },
+       "after": "passPlayer"
+      }
+     ],
+     "humps": [
+      {
+       "piece": "join-1.6-P03",
+       "s": 104,
+       "length": 3.6,
+       "height": 0.1
+      }
+     ]
+    },
+    {
+     "id": "nobody-hump-bus-out",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "leaving",
+       "type": "bus",
+       "heading": "same",
+       "t": -2.2,
+       "speedKmh": 20,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 330
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-v-family",
+       "type": "scooter",
+       "heading": "oncoming",
+       "look": "familyScooter",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 125
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-load",
+       "type": "walker",
+       "heading": "same",
+       "look": "headLoad",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 150
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cow",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -4.2,
+       "parkedAt": {
+        "piece": "join-1.6-a",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-umbrella",
+       "type": "walker",
+       "heading": "same",
+       "look": "umbrellaElder",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-v-goods",
+       "type": "auto",
+       "heading": "oncoming",
+       "look": "goodsAuto",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 165
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-dog",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -3.6,
+       "parkedAt": {
+        "piece": "join-1.6-b",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-children",
+       "type": "walker",
+       "heading": "same",
+       "look": "schoolChildren",
+       "t": -4.6,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-lorry",
+       "type": "lorry",
+       "heading": "same",
+       "look": "parkedLorry",
+       "t": -5.4,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 85
+       },
+       "after": "passPlayer"
+      }
+     ],
+     "humps": [
+      {
+       "piece": "join-1.6-P03",
+       "s": 104,
+       "length": 3.6,
+       "height": 0.1
+      }
+     ]
+    },
+    {
+     "id": "nobody-empty-bus-walker",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "bus",
+       "type": "bus",
+       "heading": "same",
+       "t": -2.2,
+       "speedKmh": 20,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 330
+       },
+       "after": "stopAndWait"
+      },
+      {
+       "id": "busWalker",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "left",
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 338.5
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-v-family",
+       "type": "scooter",
+       "heading": "oncoming",
+       "look": "familyScooter",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 125
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-load",
+       "type": "walker",
+       "heading": "same",
+       "look": "headLoad",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 150
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cow",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -4.2,
+       "parkedAt": {
+        "piece": "join-1.6-a",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-umbrella",
+       "type": "walker",
+       "heading": "same",
+       "look": "umbrellaElder",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-v-goods",
+       "type": "auto",
+       "heading": "oncoming",
+       "look": "goodsAuto",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 165
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-dog",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -3.6,
+       "parkedAt": {
+        "piece": "join-1.6-b",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-children",
+       "type": "walker",
+       "heading": "same",
+       "look": "schoolChildren",
+       "t": -4.6,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-lorry",
+       "type": "lorry",
+       "heading": "same",
+       "look": "parkedLorry",
+       "t": -5.4,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 85
+       },
+       "after": "passPlayer"
+      }
+     ]
+    },
+    {
+     "id": "nobody-walker-oncoming",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "walker",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "left",
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 100
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "bus",
+       "type": "bus",
+       "heading": "same",
+       "t": -2.2,
+       "speedKmh": 20,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 330
+       },
+       "after": "stopAndWait"
+      },
+      {
+       "id": "coming",
+       "type": "car",
+       "heading": "oncoming",
+       "speedKmh": 25,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 385
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-v-family",
+       "type": "scooter",
+       "heading": "oncoming",
+       "look": "familyScooter",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 125
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-load",
+       "type": "walker",
+       "heading": "same",
+       "look": "headLoad",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 150
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cow",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -4.2,
+       "parkedAt": {
+        "piece": "join-1.6-a",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-umbrella",
+       "type": "walker",
+       "heading": "same",
+       "look": "umbrellaElder",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-v-goods",
+       "type": "auto",
+       "heading": "oncoming",
+       "look": "goodsAuto",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 165
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-dog",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -3.6,
+       "parkedAt": {
+        "piece": "join-1.6-b",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-children",
+       "type": "walker",
+       "heading": "same",
+       "look": "schoolChildren",
+       "t": -4.6,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-lorry",
+       "type": "lorry",
+       "heading": "same",
+       "look": "parkedLorry",
+       "t": -5.4,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 85
+       },
+       "after": "passPlayer"
+      }
+     ]
+    },
+    {
+     "id": "scooter-empty-bus-walker",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "behind",
+       "type": "scooter",
+       "heading": "same",
+       "t": -0.75,
+       "speedKmh": 24,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 5
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "bus",
+       "type": "bus",
+       "heading": "same",
+       "t": -2.2,
+       "speedKmh": 20,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 330
+       },
+       "after": "stopAndWait"
+      },
+      {
+       "id": "busWalker",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "left",
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 338.5
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-v-family",
+       "type": "scooter",
+       "heading": "oncoming",
+       "look": "familyScooter",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 125
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-load",
+       "type": "walker",
+       "heading": "same",
+       "look": "headLoad",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 150
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cow",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -4.2,
+       "parkedAt": {
+        "piece": "join-1.6-a",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-umbrella",
+       "type": "walker",
+       "heading": "same",
+       "look": "umbrellaElder",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-v-goods",
+       "type": "auto",
+       "heading": "oncoming",
+       "look": "goodsAuto",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 165
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-dog",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -3.6,
+       "parkedAt": {
+        "piece": "join-1.6-b",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-children",
+       "type": "walker",
+       "heading": "same",
+       "look": "schoolChildren",
+       "t": -4.6,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-lorry",
+       "type": "lorry",
+       "heading": "same",
+       "look": "parkedLorry",
+       "t": -5.4,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 85
+       },
+       "after": "passPlayer"
+      }
+     ]
+    },
+    {
+     "id": "nobody-walker-bus-out",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "walker",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "left",
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 100
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "leaving",
+       "type": "bus",
+       "heading": "same",
+       "t": -2.2,
+       "speedKmh": 20,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 330
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-v-family",
+       "type": "scooter",
+       "heading": "oncoming",
+       "look": "familyScooter",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 125
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-load",
+       "type": "walker",
+       "heading": "same",
+       "look": "headLoad",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "P01",
+        "s": 150
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cow",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -4.2,
+       "parkedAt": {
+        "piece": "join-1.6-a",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-umbrella",
+       "type": "walker",
+       "heading": "same",
+       "look": "umbrellaElder",
+       "t": -3.8,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-v-goods",
+       "type": "auto",
+       "heading": "oncoming",
+       "look": "goodsAuto",
+       "t": -1.4,
+       "speedKmh": 18,
+       "parkedAt": {
+        "piece": "join-1.6-P03",
+        "s": 165
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-dog",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -3.6,
+       "parkedAt": {
+        "piece": "join-1.6-b",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-children",
+       "type": "walker",
+       "heading": "same",
+       "look": "schoolChildren",
+       "t": -4.6,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 30
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-lorry",
+       "type": "lorry",
+       "heading": "same",
+       "look": "parkedLorry",
+       "t": -5.4,
+       "parkedAt": {
+        "piece": "join-1.6-P16",
+        "s": 85
+       },
+       "after": "passPlayer"
+      }
+     ]
+    }
+   ],
+   "end": {
+    "piece": "join-1.6-P16",
+    "s": 375
+   }
+  },
+  {
+   "id": "leg2",
+   "prompted": false,
+   "path": [
+    {
+     "piece": "join-1.6-c"
+    },
+    {
+     "piece": "join-1.6-P04"
+    }
+   ],
+   "start": {
+    "piece": "join-1.6-c",
+    "s": 20,
+    "t": -1.0,
+    "kmh": 15
+   },
+   "restart": {
+    "piece": "join-1.6-c",
+    "s": 20,
+    "t": -1.0,
+    "kmh": 15
+   },
+   "restarts": [
+    {
+     "piece": "join-1.6-P04",
+     "s": 30,
+     "t": -0.75,
+     "kmh": 15
+    },
+    {
+     "piece": "join-1.6-P04",
+     "s": 285,
+     "t": -0.75,
+     "kmh": 15
+    }
+   ],
+   "camera": [
+    {
+     "at": {
+      "after": 0
+     },
+     "view": "tilted"
+    }
+   ],
+   "beats": [
+    {
+     "when": {
+      "at": {
+       "piece": "join-1.6-c",
+       "s": 25
+      }
+     },
+     "do": [
+      {
+       "send": "st-phone",
+       "go": "walkOn"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "join-1.6-P04",
+       "s": 160
+      }
+     },
+     "do": [
+      {
+       "send": "st-load2",
+       "go": "walkOn"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "auto-at-a",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "meeting",
+       "type": "auto",
+       "heading": "oncoming",
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 108
+       },
+       "after": "flashOnce"
+      },
+      {
+       "id": "st-phone",
+       "type": "walker",
+       "heading": "same",
+       "look": "phoneWalker",
+       "t": -3.4,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-c",
+        "s": 48
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cart",
+       "type": "cycle",
+       "heading": "same",
+       "look": "pushcart",
+       "t": -2.9,
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 25
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-cow2",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -3.2,
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 135
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-load2",
+       "type": "walker",
+       "heading": "same",
+       "look": "headLoad",
+       "t": 3.2,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 195
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-dog2",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -2.8,
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 255
+       },
+       "after": "walkOn"
+      }
+     ]
+    },
+    {
+     "id": "lorry-at-c",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "meeting",
+       "type": "lorry",
+       "heading": "oncoming",
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 362
+       },
+       "after": "flashOnce"
+      },
+      {
+       "id": "st-phone",
+       "type": "walker",
+       "heading": "same",
+       "look": "phoneWalker",
+       "t": -3.4,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-c",
+        "s": 48
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cart",
+       "type": "cycle",
+       "heading": "same",
+       "look": "pushcart",
+       "t": -2.9,
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 25
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-cow2",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -3.2,
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 135
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-load2",
+       "type": "walker",
+       "heading": "same",
+       "look": "headLoad",
+       "t": 3.2,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 195
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-dog2",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -2.8,
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 255
+       },
+       "after": "walkOn"
+      }
+     ]
+    },
+    {
+     "id": "car-at-c",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "meeting",
+       "type": "car",
+       "heading": "oncoming",
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 372
+       },
+       "after": "flashOnce"
+      },
+      {
+       "id": "st-phone",
+       "type": "walker",
+       "heading": "same",
+       "look": "phoneWalker",
+       "t": -3.4,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-c",
+        "s": 48
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cart",
+       "type": "cycle",
+       "heading": "same",
+       "look": "pushcart",
+       "t": -2.9,
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 25
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-cow2",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -3.2,
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 135
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-load2",
+       "type": "walker",
+       "heading": "same",
+       "look": "headLoad",
+       "t": 3.2,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 195
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-dog2",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -2.8,
+       "parkedAt": {
+        "piece": "join-1.6-P04",
+        "s": 255
+       },
+       "after": "walkOn"
+      }
+     ]
+    }
+   ],
+   "end": {
+    "piece": "join-1.6-P04",
+    "s": 385
+   }
+  },
+  {
+   "id": "leg3",
+   "prompted": false,
+   "path": [
+    {
+     "piece": "join-1.6-d"
+    },
+    {
+     "piece": "join-1.6-P05"
+    },
+    {
+     "piece": "join-1.6-e"
+    },
+    {
+     "piece": "join-1.6-P11"
+    }
+   ],
+   "start": {
+    "piece": "join-1.6-d",
+    "s": 15,
+    "t": -0.75,
+    "kmh": 20
+   },
+   "restart": {
+    "piece": "join-1.6-d",
+    "s": 15,
+    "t": -0.75,
+    "kmh": 20
+   },
+   "restarts": [
+    {
+     "piece": "join-1.6-P05",
+     "s": 12,
+     "t": -0.75,
+     "kmh": 20
+    },
+    {
+     "piece": "join-1.6-P11",
+     "s": 60,
+     "t": -1.4,
+     "kmh": 15
+    }
+   ],
+   "bend": {
+    "piece": "join-1.6-P05",
+    "line": 72,
+    "exit": 118
+   },
+   "camera": [
+    {
+     "at": {
+      "toBend": 60
+     },
+     "view": "driver",
+     "lockUntil": "exitVisible"
+    },
+    {
+     "at": {
+      "at": {
+       "piece": "join-1.6-P11",
+       "s": 60
+      }
+     },
+     "view": "tilted"
+    },
+    {
+     "at": {
+      "selector": "R"
+     },
+     "view": "reverse"
+    },
+    {
+     "at": {
+      "handbrake": true
+     },
+     "view": "top"
+    }
+   ],
+   "beats": [
+    {
+     "when": {
+      "at": {
+       "piece": "join-1.6-P11",
+       "s": 24
+      }
+     },
+     "do": [
+      {
+       "send": "walker3",
+       "go": "walkOn"
+      }
+     ]
+    },
+    {
+     "when": {
+      "toBend": 25
+     },
+     "do": [
+      {
+       "send": "other",
+       "go": "passPlayer"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "join-1.6-d",
+       "s": 18
+      }
+     },
+     "do": [
+      {
+       "send": "st-children2",
+       "go": "walkOn"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "join-1.6-P05",
+       "s": 185
+      }
+     },
+     "do": [
+      {
+       "send": "st-wheelchair",
+       "go": "walkOn"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "join-1.6-P11",
+       "s": 40
+      }
+     },
+     "do": [
+      {
+       "send": "st-umbrella2",
+       "go": "walkOn"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "car",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "walker3",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "left",
+       "parkedAt": {
+        "piece": "join-1.6-P11",
+        "s": 40
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "other",
+       "type": "car",
+       "heading": "oncoming",
+       "parkedAt": {
+        "piece": "join-1.6-P05",
+        "s": 110
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-children2",
+       "type": "walker",
+       "heading": "same",
+       "look": "schoolChildren",
+       "t": -3.4,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-d",
+        "s": 40
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cow3",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -3.4,
+       "parkedAt": {
+        "piece": "join-1.6-P05",
+        "s": 160
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-wheelchair",
+       "type": "walker",
+       "heading": "same",
+       "look": "wheelchairUser",
+       "t": -3.2,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P05",
+        "s": 215
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-dog3",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -3.6,
+       "parkedAt": {
+        "piece": "join-1.6-e",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-fish",
+       "type": "scooter",
+       "heading": "same",
+       "look": "fishSeller",
+       "t": -4.0,
+       "parkedAt": {
+        "piece": "join-1.6-P11",
+        "s": 30
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-umbrella2",
+       "type": "walker",
+       "heading": "same",
+       "look": "umbrellaElder",
+       "t": -4.0,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P11",
+        "s": 70
+       },
+       "after": "walkOn"
+      }
+     ]
+    },
+    {
+     "id": "reply-car",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "walker3",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "left",
+       "parkedAt": {
+        "piece": "join-1.6-P11",
+        "s": 40
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "other",
+       "type": "car",
+       "heading": "oncoming",
+       "replyToHorn": 1.2,
+       "parkedAt": {
+        "piece": "join-1.6-P05",
+        "s": 110
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-children2",
+       "type": "walker",
+       "heading": "same",
+       "look": "schoolChildren",
+       "t": -3.4,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-d",
+        "s": 40
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cow3",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -3.4,
+       "parkedAt": {
+        "piece": "join-1.6-P05",
+        "s": 160
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-wheelchair",
+       "type": "walker",
+       "heading": "same",
+       "look": "wheelchairUser",
+       "t": -3.2,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P05",
+        "s": 215
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-dog3",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -3.6,
+       "parkedAt": {
+        "piece": "join-1.6-e",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-fish",
+       "type": "scooter",
+       "heading": "same",
+       "look": "fishSeller",
+       "t": -4.0,
+       "parkedAt": {
+        "piece": "join-1.6-P11",
+        "s": 30
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-umbrella2",
+       "type": "walker",
+       "heading": "same",
+       "look": "umbrellaElder",
+       "t": -4.0,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P11",
+        "s": 70
+       },
+       "after": "walkOn"
+      }
+     ]
+    },
+    {
+     "id": "silent-scooter",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "walker3",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "left",
+       "parkedAt": {
+        "piece": "join-1.6-P11",
+        "s": 40
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "other",
+       "type": "scooter",
+       "heading": "oncoming",
+       "t": -0.3,
+       "parkedAt": {
+        "piece": "join-1.6-P05",
+        "s": 110
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-children2",
+       "type": "walker",
+       "heading": "same",
+       "look": "schoolChildren",
+       "t": -3.4,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-d",
+        "s": 40
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-cow3",
+       "type": "animal",
+       "heading": "same",
+       "look": "cow",
+       "t": -3.4,
+       "parkedAt": {
+        "piece": "join-1.6-P05",
+        "s": 160
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-wheelchair",
+       "type": "walker",
+       "heading": "same",
+       "look": "wheelchairUser",
+       "t": -3.2,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P05",
+        "s": 215
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-dog3",
+       "type": "animal",
+       "heading": "same",
+       "look": "sleepingDog",
+       "t": -3.6,
+       "parkedAt": {
+        "piece": "join-1.6-e",
+        "s": 35
+       },
+       "after": "walkOn"
+      },
+      {
+       "id": "st-fish",
+       "type": "scooter",
+       "heading": "same",
+       "look": "fishSeller",
+       "t": -4.0,
+       "parkedAt": {
+        "piece": "join-1.6-P11",
+        "s": 30
+       },
+       "after": "passPlayer"
+      },
+      {
+       "id": "st-umbrella2",
+       "type": "walker",
+       "heading": "same",
+       "look": "umbrellaElder",
+       "t": -4.0,
+       "speedKmh": 3,
+       "parkedAt": {
+        "piece": "join-1.6-P11",
+        "s": 70
+       },
+       "after": "walkOn"
+      }
+     ]
+    }
+   ],
+   "yard": {
+    "piece": "join-1.6-P11",
+    "from": 104,
+    "to": 166
+   },
+   "parkIn": {
+    "piece": "join-1.6-P11",
+    "s": 136.04,
+    "t": -6.85,
+    "angle": 45,
+    "width": 2.6,
+    "length": 4.8
+   },
+   "end": {
+    "piece": "join-1.6-P11",
+    "s": 185
+   }
+  }
+ ],
+ "rules": [
+    {"type": "potholeSpeed", "then": "note", "text": "hole.fast", "passes": ["leg2"]},
+    {"type": "swervedRoundPothole", "then": "rewind", "text": "hole.swerved", "passes": ["leg2"]},
+  {
+   "type": "noLook",
+   "then": "rewind",
+   "text": "trip.did_not_look",
+   "passes": [
+    "leg1"
+   ],
+   "piece": "P01",
+   "from": 18,
+   "to": 45
+  },
+  {
+   "type": "movedIntoRoadUser",
+   "then": "rewind",
+   "text": "trip.into_road_user",
+   "passes": [
+    "leg1"
+   ],
+   "piece": "P01",
+   "from": 18,
+   "to": 45
+  },
+  {
+   "type": "noShoulderLook",
+   "then": "note",
+   "text": "trip.shoulder",
+   "passes": [
+    "leg1"
+   ],
+   "piece": "P01",
+   "from": 18,
+   "to": 45
+  },
+  {
+   "type": "signalBeforeLook",
+   "then": "note",
+   "text": "trip.mirror_first",
+   "passes": [
+    "leg1"
+   ],
+   "piece": "P01",
+   "from": 18,
+   "to": 45
+  },
+  {
+   "type": "walkerNotGivenWay",
+   "then": "rewind",
+   "text": "trip.walker",
+   "passes": [
+    "leg1"
+   ],
+   "piece": "join-1.6-P03",
+   "restart": {
+    "piece": "join-1.6-P03",
+    "s": 55,
+    "t": -1.4,
+    "kmh": 15
+   },
+   "from": 99,
+   "to": 102
+  },
+  {
+   "type": "walkerNotGivenWay",
+   "then": "rewind",
+   "text": "trip.walker",
+   "passes": ["leg3"],
+   "piece": "join-1.6-P11",
+   "restart": {"piece": "join-1.6-e", "s": 40, "t": -0.75, "kmh": 15},
+   "from": 39,
+   "to": 42
+  },
+  {
+   "type": "hornAtWalker",
+   "then": "note",
+   "text": "trip.give_time",
+   "passes": [
+    "leg1", "leg3"
+   ]
+  },
+  {
+   "type": "humpSpeed",
+   "then": "note",
+   "text": "hump.too_fast",
+   "passes": [
+    "leg1"
+   ],
+   "kmh": 20
+  },
+  {
+   "type": "wentRoundHump",
+   "then": "rewind",
+   "text": "hump.people_walk",
+   "passes": [
+    "leg1"
+   ],
+   "distance": 5,
+   "restart": {
+    "piece": "join-1.6-P03",
+    "s": 55,
+    "t": -1.4,
+    "kmh": 15
+   }
+  },
+  {
+   "type": "busSpeed",
+   "then": "note",
+   "text": "trip.bus_fast",
+   "passes": [
+    "leg1"
+   ],
+   "kmh": 15,
+   "restart": {
+    "piece": "join-1.6-P16",
+    "s": 285,
+    "t": -1.4,
+    "kmh": 15
+   }
+  },
+  {
+   "type": "passedIntoOncoming",
+   "then": "rewind",
+   "text": "trip.gap_not_yours",
+   "passes": [
+    "leg1"
+   ],
+   "restart": {
+    "piece": "join-1.6-P16",
+    "s": 285,
+    "t": -1.4,
+    "kmh": 15
+   }
+  },
+  {
+   "type": "droveIntoNarrow",
+   "then": "note",
+   "text": "trip.last_place",
+   "passes": [
+    "leg2"
+   ],
+   "piece": "join-1.6-P04",
+   "from": 60,
+   "to": 78
+  },
+  {
+   "type": "droveIntoNarrow",
+   "then": "note",
+   "text": "trip.last_place",
+   "passes": [
+    "leg2"
+   ],
+   "piece": "join-1.6-P04",
+   "from": 318,
+   "to": 336
+  },
+  {
+   "type": "reversedWithoutLook",
+   "then": "rewind",
+   "text": "trip.behind_you",
+   "passes": [
+    "leg2"
+   ]
+  },
+  {
+   "type": "reverseSpeed",
+   "then": "note",
+   "text": "trip.walking_back",
+   "passes": [
+    "leg2",
+    "leg3"
+   ]
+  },
+  {
+   "type": "tooFast",
+   "then": "rewind",
+   "text": "bend.too_fast",
+   "passes": [
+    "leg3"
+   ],
+   "from": {
+    "toBend": 5
+   },
+   "until": "exitVisible",
+   "factor": 1.15,
+   "hold": 0.5,
+   "ifHorn": "bend.horn_not_clear",
+   "reveal": "sightVersusStop"
+  },
+  {
+   "type": "speedUpAfterHorn",
+   "then": "note",
+   "text": "bend.silence_tells_nothing",
+   "passes": [
+    "leg3"
+   ],
+   "gainKmh": 4,
+   "within": 5,
+   "until": "exitVisible"
+  },
+  {
+   "type": "overCentre",
+   "then": "rewind",
+   "text": "bend.their_space",
+   "passes": [
+    "leg3"
+   ],
+   "by": 0.3,
+   "hold": 0.7,
+   "zone": "bend"
+  },
+  {
+   "type": "swerve",
+   "then": "rewind",
+   "text": "bend.brake_first",
+   "passes": [
+    "leg3"
+   ],
+   "steer": 0.6,
+   "within": 1,
+   "ofSeeing": "other",
+   "brakeUnder": 0.2
+  },
+  {
+   "type": "stoppedWithoutNeed",
+   "then": "note",
+   "text": "bend.choose_where",
+   "passes": [
+    "leg3"
+   ],
+   "zone": "bend",
+   "seconds": 6
+  },
+  {
+   "type": "noShortHorn",
+   "then": "mention",
+   "text": "bend.short_horn",
+   "passes": [
+    "leg3"
+   ]
+  },
+  {
+   "type": "zoneSpeed",
+   "then": "note",
+   "text": "yard.walking_pace",
+   "passes": [
+    "leg3"
+   ],
+   "zone": "yard",
+   "piece": "join-1.6-P11",
+   "kmh": 10,
+   "hold": 1,
+   "from": 110,
+   "to": 160
+  },
+  {
+   "type": "offRoad",
+   "by": 0.2,
+   "then": "rewind",
+   "text": "trip.left_road"
+  },
+  {
+   "type": "contact",
+   "then": "rewind",
+   "text": "contact.generic"
+  },
+  {
+   "type": "hornOveruse",
+   "then": "note",
+   "text": "bend.noise"
+  }
+ ],
+ "stars": {
+  "safe": {
+   "passes": [
+    "leg1",
+    "leg2",
+    "leg3"
+   ],
+   "rewinds": 1
+  },
+  "carefulAtLeast": 5,
+  "careful": [
+   {
+    "type": "lookedBefore",
+    "looks": [
+     "insideMirror",
+     "rightMirror",
+     "rightShoulder"
+    ],
+    "within": 6,
+    "at": {
+     "piece": "P01",
+     "from": 18,
+     "to": 45
+    }
+   },
+   {
+    "type": "speedAtMost",
+    "kmh": 15,
+    "at": {
+     "piece": "join-1.6-P03",
+     "from": 95,
+     "to": 108
+    }
+   },
+   {
+    "type": "speedAtMost",
+    "kmh": 15,
+    "at": {
+     "piece": "join-1.6-P16",
+     "from": 322,
+     "to": 340
+    }
+   },
+   {
+    "type": "atMostVSafe",
+    "at": {
+     "piece": "join-1.6-P04",
+     "from": 0,
+     "to": 385
+    }
+   },
+   {
+    "type": "keptLeft",
+    "share": 0.9,
+    "zone": "bend",
+    "at": {
+     "piece": "join-1.6-P05",
+     "from": 72,
+     "to": 118
+    }
+   },
+   {
+    "type": "speedAtMost",
+    "kmh": 10,
+    "at": {
+     "piece": "join-1.6-P11",
+     "from": 110,
+     "to": 160
+    }
+   }
+  ]
+ }
+}

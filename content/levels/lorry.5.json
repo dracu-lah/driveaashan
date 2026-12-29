@@ -1,0 +1,355 @@
+{
+  "schema": 1,
+  "id": "lorry.5",
+  "title": "level.lorry_5.title",
+  "errand": "level.lorry_5.errand",
+  "cargo": "none",
+  "roads": [
+    "P02"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [{"id": "boxC", "type": "stopBox", "piece": "P02", "s": 319, "side": "left", "passes": ["C"]}, 
+    {
+      "id": "postC",
+      "type": "post",
+      "piece": "P02",
+      "s": 319,
+      "side": "left",
+      "passes": [
+        "C"
+      ]
+    }
+  ],
+  "defaults": {
+    "vehicle": "lorry",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "lorry"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 100,
+        "t": -1.4,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 100,
+        "t": -1.4,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.1
+          },
+          "do": [
+            {
+              "send": "front",
+              "go": "walkOn"
+            },
+            {
+              "hint": "lorry.under_screen"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "walker",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "front",
+              "type": "walker",
+              "heading": "crossing",
+              "parkedAt": {
+                "piece": "P02",
+                "s": 107.2
+              },
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 130
+      }
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 200,
+        "t": -1.4,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 200,
+        "t": -1.4,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.1
+          },
+          "do": [
+            {
+              "send": "rider",
+              "go": "passPlayer"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "rider",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "same",
+              "t": -3.6,
+              "parkedAt": {
+                "piece": "P02",
+                "s": 194
+              },
+              "after": "passPlayer",
+              "speedKmh": 8
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 235
+      }
+    },
+    {
+      "id": "C",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 320,
+        "t": -1.4,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 320,
+        "t": -1.4,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.1
+          },
+          "do": [
+            {
+              "send": "back",
+              "go": "walkOn"
+            },
+            {
+              "hint": "lorry.behind"
+            },
+            {
+              "glow": "mirrors"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "walker",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "back",
+              "type": "walker",
+              "heading": "crossing",
+              "parkedAt": {
+                "piece": "P02",
+                "s": 313
+              },
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 360
+      },
+      "stopIn": {
+        "piece": "P02",
+        "from": 317,
+        "to": 321
+      }
+    }
+  ],
+  "rules": [
+    {"type": "reverseSpeed", "kmh": 10, "hold": 0.5, "then": "rewind", "text": "lorry.reverse_fast"},
+    {
+      "type": "walkerNotGivenWay",
+      "then": "rewind",
+      "text": "lorry.person_front",
+      "passes": [
+        "A"
+      ],
+      "piece": "P02",
+      "from": 106.8,
+      "to": 108
+    },
+    {
+      "type": "movedIntoRoadUser",
+      "then": "rewind",
+      "text": "lorry.rider_left",
+      "passes": [
+        "B"
+      ],
+      "within": 2
+    },
+    {
+      "type": "reversedToward",
+      "then": "rewind",
+      "text": "lorry.person_behind",
+      "passes": [
+        "C"
+      ],
+      "distance": 4.5
+    },
+    {
+      "type": "noLook",
+      "then": "note",
+      "text": "bus.look_first",
+      "within": 8,
+      "looks": [
+        "leftMirror",
+        "rightMirror"
+      ],
+      "passes": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "type": "reversedWithoutLook",
+      "then": "note",
+      "text": "lorry.look_back",
+      "looks": [
+        "leftMirror",
+        "rightMirror"
+      ],
+      "passes": [
+        "C"
+      ],
+      "distance": 0
+    },
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "bus.touched"
+    },
+    {
+      "type": "offRoad",
+      "then": "rewind",
+      "text": "bus.off_road",
+      "by": 0.2,
+      "backText": "lorry.off_road_back"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B",
+        "C"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "lookedBefore",
+        "looks": [
+          "leftMirror",
+          "rightMirror"
+        ],
+        "within": 8,
+        "passes": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "type": "lookedBefore",
+        "looks": [
+          "leftMirror",
+          "rightMirror"
+        ],
+        "within": 8,
+        "passes": [
+          "C"
+        ],
+        "before": "reversing"
+      },
+      {
+        "type": "noHarshBraking"
+      }
+    ]
+  },
+  "picture": {
+    "blindAreas": true
+  }
+}

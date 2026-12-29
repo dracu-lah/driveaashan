@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-site/
+refs/
+assets-src/
+owner-photos/
+# Local clips, heard on the dev server only (src/audio/player.ts).
+sounds-private/*
+!sounds-private/README.md
+test-results/
+playwright-report/
+.env*
+tools/privacy/words.private.txt
+design/shots/
+design/stills/
+.wrangler/
+.playwright-mcp/

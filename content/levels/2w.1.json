@@ -1,0 +1,264 @@
+{
+  "schema": 1,
+  "id": "2w.1",
+  "title": "level.2w_1.title",
+  "errand": "level.2w_1.errand",
+  "cargo": "none",
+  "roads": [
+    "P02",
+    "P01"
+  ],
+  "profile": {},
+  "unconfirmed": ["passes.limitKmh", "stars.careful.speedAtMost"],
+  "blockers": [],
+  "props": [{"id": "boxA", "type": "stopBox", "piece": "P02", "s": 253, "side": "left", "passes": ["A"]}, 
+    {
+      "id": "box",
+      "type": "stopBox",
+      "piece": "P01",
+      "s": 70,
+      "side": "left",
+      "passes": [
+        "B"
+      ]
+    }
+  ],
+  "defaults": {
+    "vehicle": "scooter",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "scooter",
+    "motorcycle"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 232,
+        "t": -4.8,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 232,
+        "t": -4.8,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "hint": "bike.helmet"
+            },
+            {
+              "glow": "mirrors"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P02",
+              "s": 236
+            }
+          },
+          "do": [
+            {
+              "hint": "bike.walk"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P02",
+              "s": 243
+            }
+          },
+          "do": [
+            {
+              "hint": "bike.box_ahead"
+            },
+            {
+              "glow": "brake"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 290
+      },
+      "yard": {
+        "piece": "P02",
+        "from": 225,
+        "to": 300
+      },
+      "stopIn": {
+        "piece": "P02",
+        "from": 249,
+        "to": 255
+      },
+      "limitKmh": 15
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P01"
+        }
+      ],
+      "start": {
+        "piece": "P01",
+        "s": 20,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P01",
+        "s": 20,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [{"when": {"stopped": 1.5, "front": {"piece": "P01", "from": 66, "to": 72}}, "do": [{"hint": "drive.drive_on"}]}],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P01",
+        "s": 100
+      },
+      "stopIn": {
+        "piece": "P01",
+        "from": 66,
+        "to": 72
+      },
+      "limitKmh": 15
+    }
+  ],
+  "rules": [
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "bike.touched"
+    },
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "bike.off_road"
+    },
+    {
+      "type": "noLook",
+      "passes": [
+        "A"
+      ],
+      "within": 6,
+      "looks": [
+        "leftMirror",
+        "rightMirror"
+      ],
+      "then": "note",
+      "text": "bike.look_first"
+    },
+    {
+      "type": "noLook",
+      "passes": [
+        "B"
+      ],
+      "within": 6,
+      "looks": [
+        "leftMirror",
+        "rightMirror"
+      ],
+      "then": "rewind",
+      "text": "bike.look_first"
+    },
+    {
+      "type": "missedStopBox",
+      "passes": [
+        "A"
+      ],
+      "piece": "P02",
+      "from": 251,
+      "to": 253,
+      "then": "note",
+      "text": "bike.missed_box"
+    },
+    {
+      "type": "missedStopBox",
+      "passes": [
+        "B"
+      ],
+      "piece": "P01",
+      "from": 68,
+      "to": 70,
+      "then": "note",
+      "text": "bike.missed_box"
+    },
+    {
+      "type": "harshBraking",
+      "then": "note",
+      "text": "bike.squeeze"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "A",
+        "B"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "lookedBefore",
+        "looks": [
+          "leftMirror",
+          "rightMirror"
+        ],
+        "within": 6
+      },
+      {
+        "type": "stoppedInBox"
+      },
+      {
+        "type": "speedAtMost",
+        "kmh": 10
+      }
+    ]
+  }
+}

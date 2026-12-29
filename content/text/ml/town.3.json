@@ -1,0 +1,13 @@
+{
+  "level.town_3.title": {"text":"നാൽക്കവല","mark":"unconfirmed","approved":false},
+  "level.town_3.errand": {"text":"രണ്ട് കവലകൾ നേരെ കടക്കൂ.","mark":"unconfirmed","approved":false},
+  "town.no_signs": {"text": "ഇവിടെ ബോർഡുകളില്ല. വേഗം 15-ലേക്ക് കുറയ്ക്കൂ.", "short": "15-ൽ പോകൂ", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.look_right": {"text":"വലത്, ഇടത്, വലത് നോക്കൂ.","short":"ഇരുവശവും നോക്കൂ","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.may_not_wait": {"text":"അവർ നിൽക്കേണ്ടതാണ്. നിന്നില്ലെങ്കിൽ തയ്യാറായിരിക്കൂ.","short":"തയ്യാറാകൂ","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.from_right": {"text":"ബോർഡ് ഇല്ലെങ്കിൽ വലത്തുനിന്ന് വരുന്നവർ ആദ്യം പോകട്ടെ.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, regs. 9(2) and 15(2), pp. 20, 22; the 2020 amendment is not checked","approved":false},
+  "town.did_not_wait": {"text":"അവർ നിൽക്കേണ്ടതായിരുന്നു, പക്ഷേ നിന്നില്ല. നിർത്താൻ തയ്യാറായിരിക്കൂ.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.too_fast_mouth": {"text":"കവലയ്ക്ക് വേഗം കൂടുതലായി. അതിന് മുമ്പ് വേഗം കുറയ്ക്കൂ.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.no_signs_slow": {"text": "ബോർഡില്ലാത്ത കവലയിൽ 15 കി.മീ. വേഗമോ അതിൽ കുറവോ ആക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.go_straight": {"text":"ഇതല്ല വഴി. നേരെ പോകൂ.","mark":"unconfirmed","approved":false},
+  "level.town_3.limit": {"text": "ശരിക്കുള്ള റോഡിൽ പലരും വഴി തരില്ല. വഴി കിട്ടുമെന്ന് കരുതി പോകരുത്.", "mark": "unconfirmed", "approved": false}
+}

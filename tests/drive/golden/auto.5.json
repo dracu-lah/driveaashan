@@ -1,0 +1,8 @@
+{
+  "A/waiting/pilot": "894dea98 rewind 42.7s 305.1m 4 rewinds",
+  "A/waiting/auto": "75a73cf1 done 34.1s 373.8m 0 rewinds",
+  "B/waiting/pilot": "794e3d0d rewind 56.8s 77.7m 4 rewinds",
+  "B/waiting/auto": "ba767a48 done 28.6s 108.1m 0 rewinds",
+  "B/nobody/pilot": "3a995baa done 17.4s 108.0m 0 rewinds",
+  "B/nobody/auto": "0bd05cbf done 24.5s 108.0m 0 rewinds"
+}

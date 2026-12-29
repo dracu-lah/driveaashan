@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "ignorePatterns": ["dist", "test-results", "playwright-report", "design", "research", "refs", "assets-src"],
+  "rules": { "unicorn/no-thenable": "off" },
+  "overrides": [
+    {
+      "files": ["src/sim/**"],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": ["three", "three/**", "**/render", "**/render/**", "**/ui", "**/ui/**", "**/audio", "**/audio/**", "**/input", "**/input/**", "**/app", "**/app/**", "**/*.css"],
+                "message": "src/sim/ must not use graphics, DOM, sound or app code."
+              }
+            ]
+          }
+        ],
+        "no-restricted-globals": ["error", "window", "document", "navigator", "localStorage", "performance", "requestAnimationFrame", "Image", "Audio", "AudioContext", "HTMLElement", "Date"],
+        "no-restricted-properties": ["error", { "object": "Math", "property": "random", "message": "Use the seeded generator in world state." }]
+      }
+    }
+  ]
+}

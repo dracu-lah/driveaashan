@@ -1,0 +1,15 @@
+{
+  "level.town_6.title": {"text": "Roundabout", "approved": false},
+  "level.town_6.errand": {"text": "Take the second exit. Then come back by going all the way round.", "approved": false},
+  "town.circle_right": {"text": "Slow to 20. Give way to those from the right.", "short": "20. Give way", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 10, p. 20; the 2020 amendment is not checked", "approved": false},
+  "town.circle_far": {"text": "Slow to 20. The island hides the far side.", "short": "20. Watch far side", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 10, p. 20; the 2020 amendment is not checked", "approved": false},
+  "town.keep_island": {"text": "Keep left of the island.", "short": "Keep left", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 10, p. 20; the 2020 amendment is not checked", "approved": false},
+  "town.exit_left": {"text": "Signal left before your exit.", "short": "Signal left", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 10, p. 20; the 2020 amendment is not checked", "approved": false},
+  "town.circle_first": {"text": "Those already inside go first. Wait until the road is clear.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 10, p. 20; the 2020 amendment is not checked", "approved": false},
+  "town.circle_slow": {"text": "Too fast for the roundabout. Slow down before it.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.circle_wrong": {"text": "That was another road. Take the second exit.", "mark": "unconfirmed", "approved": false},
+  "town.circle_back": {"text": "That was another road. Go all the way round, and back.", "mark": "unconfirmed", "approved": false},
+  "town.signal_exit": {"text": "Signal left before your exit.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 10, p. 20; the 2020 amendment is not checked", "approved": false},
+  "town.island": {"text": "You went over the kerb. Go round the left of the island.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 10, p. 20; the 2020 amendment is not checked", "approved": false},
+  "level.town_6.limit": {"text": "Signals on the way round are not covered here. Ask your instructor about them.", "approved": false}
+}

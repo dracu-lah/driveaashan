@@ -1,0 +1,67 @@
+.card {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.card svg {
+  flex: none;
+  width: 36px;
+  height: 36px;
+}
+
+.card .shape {
+  stroke: var(--ink);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+.card .inside {
+  fill: var(--paper);
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+
+.card-yellow .shape {
+  fill: var(--action);
+}
+
+.card-red .shape {
+  fill: var(--stop);
+}
+
+.card-green .shape {
+  fill: var(--leaf);
+}
+
+.card-blue .shape {
+  fill: var(--law);
+}
+
+.card-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 8px;
+}
+
+.card-line .first {
+  flex-basis: 100%;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+/* The sign alone beside the reason; its word is still read out. */
+.card-line.merged .card > span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.card-line.merged > :nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}

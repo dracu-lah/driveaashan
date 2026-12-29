@@ -1,0 +1,143 @@
+/* Positions of src/ui/hud/hud.css. No stitch, tilt, tile or texture here. */
+.hud .ctl,
+.hud .hint,
+.hud .speed,
+.hud .steer {
+  position: absolute;
+}
+
+.ctl {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 56px;
+  min-height: 48px;
+  padding: 2px 0;
+  border: 2px solid rgb(255 244 220 / 38%);
+  border-radius: 16px;
+  background: var(--panel);
+  color: var(--paper) !important;
+  font: 700 1rem/1.15 var(--font) !important;
+}
+
+:lang(ml) .ctl {
+  font-weight: 600 !important;
+}
+
+.ctl:active {
+  background: var(--teal);
+  border-color: var(--paper);
+}
+
+.hud .hint {
+  left: 50%;
+  top: 66px;
+  translate: -50%;
+  display: grid;
+  align-content: center;
+  width: max-content;
+  max-width: min(272px, 100vw - 24px);
+  min-height: 56px;
+  padding: 7px 20px 5px !important;
+  border: var(--edge) solid var(--night);
+  border-radius: 18px;
+  background: var(--paper);
+  font: var(--hint);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.mirror-l,
+.mirror-r { top: 8px; width: 84px; height: 56px; }
+.mirror-l { left: 12px; }
+.mirror-r { right: 12px; }
+.mirror-c { top: 8px; left: 50%; translate: -50%; flex-direction: row; gap: 6px; width: 132px; height: 50px; }
+.signal-l, .look-l, .look-r, .signal-r { top: 72px; height: 50px; }
+.signal-l { left: 12px; width: 64px; }
+.look-l { left: 80px; width: 72px; }
+.look-r { right: 80px; width: 72px; }
+.signal-r { right: 12px; width: 64px; }
+:is(.signal-l, .signal-r) .icon { width: 32px; height: 32px; }
+.look-l .icon, .look-r .icon { width: 20px; height: 20px; }
+.hud .pause { right: 88px; top: 136px; width: 50px; height: 50px; }
+.horn { right: 12px; bottom: 148px; width: 68px; height: 58px; }
+.hud .brake { right: 92px; bottom: 12px; width: 80px; height: 112px; border-radius: 20px 20px 26px 26px; }
+.hud .go { right: 12px; bottom: 12px; width: 72px; height: 112px; border-radius: 20px 20px 30px 30px; }
+.view, .hand, .gear { bottom: 12px; width: 62px; height: 58px; }
+.view { left: 220px; }
+.hand { left: 288px; width: 68px; }
+.gear { left: 362px; }
+.gear b { font: 800 1.75rem/0.95 var(--font); }
+
+.tread {
+  width: 34px;
+  height: 40px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  background: repeating-linear-gradient(var(--paper) 0 5px, transparent 0 11px);
+}
+
+.go .tread {
+  width: 24px;
+  height: 46px;
+}
+
+.ctl[data-glow] {
+  border: 4px solid var(--action);
+  box-shadow: 0 0 0 2px var(--night), 0 0 16px 5px var(--action);
+}
+
+.steer {
+  left: 12px;
+  bottom: 12px;
+  width: 200px;
+  height: 88px;
+  overflow: hidden;
+  border: 2px solid rgb(255 244 220 / 38%);
+  border-radius: 44px;
+  background: rgb(15 42 43 / 55%);
+}
+
+.steer svg { position: absolute; inset: 0; }
+.steer :is(.rim, .spoke, .way) { fill: none; stroke: var(--paper); stroke-linecap: round; stroke-linejoin: round; }
+.steer .rim { fill: var(--night); stroke-width: 6; }
+.steer .spoke { stroke-width: 5; }
+.steer .way { stroke-width: 5; }
+
+.steer span {
+  position: absolute;
+  left: 50%;
+  bottom: 2px;
+  translate: -50%;
+  width: max-content;
+  color: var(--paper);
+  font: var(--label);
+}
+
+.speed {
+  left: 326px;
+  bottom: 76px;
+  translate: -50%;
+  padding: 1px 14px 0 !important;
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--paper);
+  font: 700 1rem/1.2 var(--font);
+  white-space: nowrap;
+}
+
+.speed b {
+  font: 800 1.875rem/1.15 var(--font);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (orientation: portrait) {
+  .steer { width: 164px; }
+  .hud .hint { top: 136px; }
+  .hud .pause { right: 12px; top: 212px; }
+  .view { left: 12px; bottom: 148px; }
+  .hand { left: 80px; bottom: 148px; }
+  .gear { left: 154px; bottom: 148px; }
+  .speed { left: 108px; bottom: 214px; }
+}

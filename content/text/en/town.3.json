@@ -1,0 +1,13 @@
+{
+  "level.town_3.title": {"text":"Crossroads","approved":false},
+  "level.town_3.errand": {"text":"Go straight over two crossings.","approved":false},
+  "town.no_signs": {"text": "No signs here. Slow to 15.", "short": "Slow to 15", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.look_right": {"text":"Look right, left, right.","short":"Look both ways","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.may_not_wait": {"text":"They should wait. Be ready if they do not.","short":"Be ready","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.from_right": {"text":"No signs: the one from the right goes first.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, regs. 9(2) and 15(2), pp. 20, 22; the 2020 amendment is not checked","approved":false},
+  "town.did_not_wait": {"text":"They should have waited, but did not. Be ready to stop.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.too_fast_mouth": {"text":"Too fast for a crossing. Slow down before it.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.no_signs_slow": {"text": "With no signs, be at 15 km/h or less at the crossing.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.go_straight": {"text":"This is not the way. Go straight on.","approved":false},
+  "level.town_3.limit": {"text": "On real roads many do not give way. Never count on being let through.", "approved": false}
+}

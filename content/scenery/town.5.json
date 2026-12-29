@@ -1,0 +1,152 @@
+{
+  "roads": {
+    "town-l-stem": {
+      "seed": 3
+    },
+    "town-l1-n": {
+      "seed": 5
+    },
+    "town-l1-w": {
+      "seed": 7
+    },
+    "town-l1-e": {
+      "seed": 9
+    },
+    "town-l2-e": {
+      "seed": 11
+    },
+    "town-l3-n": {
+      "seed": 13
+    }
+  },
+  "paint": [
+    {
+      "piece": "town-l-stem",
+      "kind": "broken",
+      "from": 0,
+      "to": 67
+    },
+    {
+      "piece": "town-l1-n",
+      "kind": "broken",
+      "from": 13,
+      "to": 67
+    },
+    {
+      "piece": "town-l2-e",
+      "kind": "broken",
+      "from": 13,
+      "to": 67
+    },
+    {
+      "piece": "town-l-stem",
+      "kind": "solid",
+      "from": 68,
+      "to": 76
+    },
+    {
+      "piece": "town-l1-n",
+      "kind": "solid",
+      "from": 68,
+      "to": 76
+    },
+    {
+      "piece": "town-l2-e",
+      "kind": "solid",
+      "from": 68,
+      "to": 76
+    },
+    {
+      "piece": "town-l1-n",
+      "kind": "solid",
+      "from": 1,
+      "to": 12
+    },
+    {
+      "piece": "town-l2-e",
+      "kind": "solid",
+      "from": 1,
+      "to": 12
+    },
+    {
+      "piece": "town-l3-n",
+      "kind": "solid",
+      "from": 1,
+      "to": 12
+    },
+    {
+      "piece": "town-l-stem",
+      "kind": "stop",
+      "s": 76
+    },
+    {
+      "piece": "town-l1-n",
+      "kind": "stop",
+      "s": 76
+    },
+    {
+      "piece": "town-l2-e",
+      "kind": "stop",
+      "s": 76
+    },
+    {
+      "piece": "town-l1-n",
+      "kind": "arrow",
+      "s": 62,
+      "way": "right"
+    },
+    {
+      "piece": "town-l3-n",
+      "kind": "broken",
+      "from": 13,
+      "to": 79
+    }
+  ],
+  "street": [
+    {
+      "piece": "town-l-stem",
+      "kind": "shop",
+      "s": 44,
+      "side": "left",
+      "look": 0
+    },
+    {
+      "piece": "town-l-stem",
+      "kind": "teaStall",
+      "s": 60,
+      "side": "right"
+    },
+    {
+      "piece": "town-l-stem",
+      "kind": "pots",
+      "s": 66,
+      "side": "left"
+    },
+    {
+      "piece": "town-l1-n",
+      "kind": "shop",
+      "s": 44,
+      "side": "left",
+      "look": 1
+    },
+    {
+      "piece": "town-l1-n",
+      "kind": "teaStall",
+      "s": 60,
+      "side": "right"
+    },
+    {
+      "piece": "town-l1-n",
+      "kind": "pots",
+      "s": 66,
+      "side": "left"
+    },
+    {
+      "piece": "town-l3-n",
+      "kind": "shop",
+      "s": 40,
+      "side": "left",
+      "look": 2
+    }
+  ]
+}

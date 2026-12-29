@@ -1,0 +1,13 @@
+{
+  "town.wrong_arm": {"text": "That was another road. On a real road, drive on and turn round later.", "approved": false},
+  "town.board.title": {"text": "Which way?", "approved": false},
+  "town.board.note": {"text": "Choose any road, whatever you signalled.", "approved": false},
+  "town.board.left": {"text": "Left", "approved": false},
+  "town.board.straight": {"text": "Straight on", "approved": false},
+  "town.board.right": {"text": "Right", "approved": false},
+  "town.ran_red": {"text": "The light was not green. Stop before the line and wait.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked", "approved": false},
+  "town.ran_gate": {"text": "The gate was not open. Wait before the line.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked", "approved": false},
+  "town.board.signal": {"text": "Your signal", "approved": false},
+  "town.train_coming": {"text": "A train was coming. Wait at the line until it has passed.", "approved": false},
+  "town.signal_off": {"text": "Turn the signal off.", "short": "Signal off", "approved": false}
+}

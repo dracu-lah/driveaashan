@@ -1,0 +1,6 @@
+{
+  "hud.beam": {"text": "Headlights: dip or high", "approved": false},
+  "hud.beam_dip": {"text": "Dip", "approved": false},
+  "hud.beam_high": {"text": "High", "approved": false},
+  "settings.bright_night": {"text": "Brighter night", "approved": false}
+}

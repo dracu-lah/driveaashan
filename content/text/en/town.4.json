@@ -1,0 +1,17 @@
+{
+  "level.town_4.title": {"text": "Zebra crossing", "approved": false},
+  "level.town_4.errand": {"text": "Drive past the market. Let people cross.", "approved": false},
+  "town.stripes": {"text": "Stripes ahead. Let go of Go and brake.", "short": "Stripes. Slow down.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 39, p. 28; the 2020 amendment is not checked", "approved": false},
+  "town.wait_across": {"text": "Wait until they are across.", "short": "Wait.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 39, p. 28; the 2020 amendment is not checked", "approved": false},
+  "town.let_cross": {"text": "Stop before the stripes and let them cross.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 39, p. 28; the 2020 amendment is not checked", "approved": false},
+  "town.child_crossing": {"text": "A child was crossing. Wait until the zebra is empty.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 39, p. 28; the 2020 amendment is not checked", "approved": false},
+  "town.lorry_touched": {"text": "You touched the lorry. Stop further back and wait.", "mark": "unconfirmed", "approved": false},
+  "town.on_crossing": {"text": "You stood on the crossing. Wait before it until there is room.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 22(1)(iv), p. 24; the 2020 amendment is not checked", "approved": false},
+  "town.zebra_pass": {"text": "Do not overtake at a crossing. Stay behind.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, p. 21; the 2020 amendment is not checked", "approved": false},
+  "town.walker_horn": {"text": "No horn at people crossing. Give them time.", "mark": "unconfirmed", "approved": false},
+  "town.zebra_edge": {"text": "Stay on the road.", "mark": "unconfirmed", "approved": false},
+  "town.lorry_stopped": {"text": "The lorry has stopped. Stop behind it.", "kind": "hint", "short": "Lorry stopped. Stop.", "mark": "unconfirmed", "approved": false},
+  "level.town_4.limit": {"text": "Real markets are busier, and people cross away from the stripes too.", "approved": false},
+  "town.someone_crossing": {"text": "Children crossing. Wait.", "approved": false, "short": "Wait."},
+  "town.go_slowly": {"text": "The lorry is moving. Go slowly.", "approved": false, "short": "Go slowly"}
+}

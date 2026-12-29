@@ -1,0 +1,234 @@
+/* A sheet at the bottom, so the reveal stays in view above it. */
+.vd-ui .screen-rewind {
+  height: fit-content;
+  max-height: 72dvh;
+  margin-bottom: 0;
+  border-radius: var(--round-l) var(--round-l) 0 0;
+  padding-top: 14px;
+}
+
+/* The kasavu edge of a paper card. */
+.vd-ui .screen-rewind {
+  background:
+    linear-gradient(90deg, transparent 5px, var(--thread) 0 9px, transparent 0 11px, var(--thread) 0 12.5px, transparent 0),
+    var(--paper);
+}
+
+.screen-rewind::backdrop {
+  background: none;
+}
+
+.screen-rewind .screen-body {
+  display: flex;
+  gap: 16px;
+}
+
+.screen-rewind .screen-body > * {
+  flex: 1;
+  min-width: 0;
+}
+
+.screen-rewind .explain {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: var(--hint-line);
+}
+
+.screen-rewind .next-time {
+  font-weight: 600;
+  color: var(--teal);
+}
+
+.screen-rewind .hint-back {
+  font-weight: 700;
+  color: var(--teal);
+}
+
+.screen-rewind .small {
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+/* Kept in place while waiting, so nothing moves under it. */
+.screen-rewind .retry:disabled {
+  visibility: hidden;
+}
+
+/* One row: the offer, "See it again", "More", then the one large button. */
+.vd-ui .screen-rewind .screen-actions {
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.screen-rewind .offer {
+  display: grid;
+}
+
+.vd-ui .screen-rewind .screen-actions .btn,
+.vd-ui .screen-rewind .more-ways .btn {
+  min-width: 0;
+  min-height: 48px;
+  padding: 2px 14px 6px;
+  font-size: 1rem;
+}
+
+.vd-ui .screen-rewind .screen-actions .retry {
+  min-width: 168px;
+  min-height: 52px;
+  font: var(--button);
+}
+
+.vd-ui .screen-rewind .more,
+.vd-ui .screen-rewind .back {
+  border-color: var(--muted);
+  color: var(--muted);
+  box-shadow: none;
+}
+
+.screen-rewind .more-ways {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 8px;
+}
+
+.vd-ui .screen-rewind .more-ways > * {
+  flex: 1 1 104px;
+}
+
+/* A long word widens its button instead of being cut. */
+.vd-ui .screen-rewind .more-ways > .btn {
+  min-width: min-content;
+}
+
+/* Each name beside its bar, all bars starting in one line, so the card stays low. */
+@media (height <= 700px) {
+  .vd-ui .screen-rewind .bar {
+    display: grid;
+    grid-template-columns: 13em 1fr;
+    align-items: center;
+    gap: 8px;
+  }
+}
+
+@media (orientation: portrait) {
+  .screen-rewind .screen-body {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .screen-rewind .screen-body > * {
+    flex: none;
+  }
+
+  /* The words first: the bars may wait under the fold. */
+  .screen-rewind .words {
+    order: -1;
+  }
+
+  .vd-ui .screen-rewind {
+    max-height: 84dvh;
+  }
+}
+
+/* A small phone held upright: the third bar goes, so the words and buttons are all in sight. */
+@media (orientation: portrait) and (height <= 700px) {
+  .screen-rewind .your-speed,
+  .screen-rewind .small,
+  .vd-ui .screen-rewind .passing {
+    display: none;
+  }
+
+  .screen-rewind .explain {
+    font-size: 1.0625rem;
+  }
+}
+
+/* The offer on its own line, two small buttons side by side, the large one under them. */
+@media (orientation: portrait), (height <= 440px) {
+  .vd-ui .screen-rewind .screen-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-content: end;
+    align-items: stretch;
+  }
+
+  .screen-rewind .offer,
+  .screen-rewind .back,
+  .vd-ui .screen-rewind .screen-actions .retry {
+    grid-column: 1 / -1;
+  }
+}
+
+/*
+ * A short screen: the buttons stand beside the words, the bars run the whole width
+ * under them, and the reveal above keeps nearly half the height.
+ */
+@media (height <= 440px) and (orientation: landscape) {
+  .vd-ui .screen-rewind {
+    flex-direction: row;
+    max-height: 55dvh;
+    padding-top: 8px;
+  }
+
+  /* With an offer there are three rows of buttons, which need the height. */
+  .vd-ui .screen-rewind:has(.offer) {
+    max-height: 63dvh;
+  }
+
+  /* "More" was asked for, so the other ways come before the view above. */
+  .vd-ui .screen-rewind:has(.more-ways) {
+    max-height: 67dvh;
+  }
+
+  .screen-rewind .screen-body {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .screen-rewind .screen-body > * {
+    flex: none;
+  }
+
+  .screen-rewind .words {
+    order: -1;
+  }
+
+  /* The speed to aim for is in the words above. */
+  .screen-rewind .your-speed,
+  .screen-rewind .small,
+  .vd-ui .screen-rewind .passing,
+  .screen-rewind .card-line .first {
+    display: none;
+  }
+
+  .vd-ui .screen-rewind .bar {
+    margin-bottom: 2px;
+  }
+
+  /* Behind "More" the other ways need the room; what to do next time has been read. */
+  .screen-rewind .words:has(.more-ways) .next-time {
+    display: none;
+  }
+
+  .vd-ui .screen-rewind .screen-actions {
+    flex: none;
+    width: 232px;
+  }
+
+  .vd-ui .screen-rewind .screen-actions .btn {
+    padding-inline: 8px;
+  }
+
+  .screen-rewind .explain {
+    font-size: 1.0625rem;
+  }
+}
+
+/* Larger words held sideways: the card takes more, so both figures are read whole. */
+@media (height <= 440px) and (orientation: landscape) {
+  .vd-ui[data-text='large'] .screen-rewind:not(:has(.more-ways)) {
+    max-height: 72dvh;
+  }
+}

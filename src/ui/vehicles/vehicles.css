@@ -1,0 +1,32 @@
+/* Up to ten rows, all in view on a phone either way up: there is no cue that a list goes on. */
+.screen-vehicles .screen-body {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  align-content: start;
+  /* A row grows with a note of two lines. */
+  grid-auto-rows: max-content;
+  gap: 4px;
+}
+
+.vd-ui .screen-vehicles .row {
+  grid-template-columns: 48px 1fr auto;
+  gap: 8px;
+  min-height: 48px;
+  padding-block: 0;
+  padding-inline-end: 8px;
+}
+
+.screen-vehicles .row img {
+  width: 48px;
+  height: 34px;
+}
+
+.vd-ui .screen-vehicles .row strong {
+  font-size: 1rem;
+  line-height: 1.25;
+}
+
+.vd-ui .screen-vehicles .row small {
+  font-size: 0.875rem;
+  line-height: 1.2;
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "clutch-2",
+  "title": "drill.2.title",
+  "errand": "drill.2.errand",
+  "cargo": "none",
+  "roads": [
+    "P01"
+  ],
+  "profile": {
+    "P01": {
+      "width": 5.5,
+      "grade": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "blockers": [],
+  "props": [],
+  "defaults": {
+    "vehicle": "small",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1.0,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 2
+    }
+  },
+  "drill": {
+    "goal": "moveOff",
+    "metres": 12
+  },
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P01"
+        }
+      ],
+      "start": {
+        "piece": "P01",
+        "s": 20,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P01",
+        "s": 20,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0
+          },
+          "do": [
+            {
+              "hint": "drill.2.start"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "alone",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P01",
+        "s": 100
+      }
+    }
+  ],
+  "rules": [],
+  "stars": {
+    "safe": {
+      "passes": [
+        "A"
+      ],
+      "rewinds": 0
+    },
+    "careful": []
+  }
+}

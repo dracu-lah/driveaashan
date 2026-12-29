@@ -1,0 +1,28 @@
+name: Teaching mistake
+description: The game teaches something wrong or unsafe
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Level, screen or page
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What the game says or rewards
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What it should be
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A rule, a gazette page, an official handbook, or your experience as an instructor (say which).
+    validations:
+      required: true

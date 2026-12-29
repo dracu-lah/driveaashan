@@ -1,0 +1,109 @@
+/* A signpost and a stitched card over the scene, which stays visible, dimmed. */
+.vd-ui .screen-pause {
+  background: none;
+}
+
+.screen-pause::backdrop {
+  background: rgb(15 42 43 / 48%);
+}
+
+.vd-ui .screen-pause .board {
+  align-self: flex-start;
+}
+
+.screen-pause .screen-body {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  grid-auto-rows: max-content;
+  align-content: start;
+  gap: 16px 24px;
+  /* Room for the card's tilt. */
+  padding: 8px 4px;
+}
+
+.screen-pause .post {
+  align-self: start;
+  padding: 6px;
+}
+
+.vd-ui .screen-pause .post::before {
+  bottom: -2px;
+}
+
+.vd-ui .screen-pause .post .btn {
+  min-width: 232px;
+  max-width: 272px;
+}
+
+.screen-pause .saved {
+  position: relative;
+  margin: -2px 0 0 14px;
+  padding: 1px 12px;
+  border-radius: var(--round-s);
+  background: var(--paper);
+  font: var(--label);
+}
+
+.screen-pause .papers {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  justify-self: end;
+  width: min(100%, 390px);
+  min-width: 0;
+}
+
+.screen-pause .papers:has(.keys) {
+  width: min(100%, 680px);
+}
+
+.screen-pause .noted h3 {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font: var(--label);
+}
+
+.screen-pause .noted ul {
+  padding-left: 1.1em;
+}
+
+.screen-pause .noted li {
+  padding-block: 3px;
+}
+
+.screen-pause .noted li + li {
+  border-top: 2px dotted rgb(185 138 86 / 60%);
+}
+
+@media (orientation: portrait) {
+  .screen-pause .screen-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .screen-pause .papers {
+    justify-self: stretch;
+    width: auto;
+  }
+}
+
+/* A short landscape screen: five choices and the saved line must all show. */
+@media (height <= 440px) and (orientation: landscape) {
+  .vd-ui .screen-pause .post .btn {
+    min-height: 48px;
+  }
+
+  .screen-pause .post {
+    padding-block: 0;
+  }
+
+  .screen-pause .saved {
+    margin-top: -4px;
+  }
+}
+
+/* The corner across from the board, clear of the signpost and the cards. */
+.vd-ui .screen-pause .fullscreen-button {
+  position: fixed;
+  top: calc(env(safe-area-inset-top, 0px) + 10px);
+  right: calc(env(safe-area-inset-right, 0px) + 14px);
+}

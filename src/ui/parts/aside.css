@@ -1,0 +1,28 @@
+.aside-line {
+  margin: 0;
+  font-size: 1rem;
+  text-wrap: balance;
+}
+
+.aside-line b {
+  margin-right: 4px;
+  color: var(--teal);
+}
+
+/* Over the road it needs a ground of its own. */
+.hud-say .aside-line {
+  max-width: min(var(--band-w), 100%);
+  padding: 4px 12px;
+  border: var(--edge) solid var(--night);
+  border-radius: var(--round-m);
+  background: var(--paper);
+  color: var(--ink);
+  text-align: center;
+}
+
+@media (height <= 440px) {
+  .hud-say .aside-line {
+    font-size: 0.875rem;
+    line-height: 1.35;
+  }
+}

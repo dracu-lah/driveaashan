@@ -1,0 +1,222 @@
+.vd-ui .title-screen {
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: var(--body);
+  transition: opacity 220ms var(--ease-out);
+}
+
+.vd-ui .title-screen:not([open]) {
+  display: none;
+}
+
+@starting-style {
+  .vd-ui .title-screen {
+    opacity: 0;
+  }
+}
+
+.title-screen::backdrop {
+  background: none;
+}
+
+.title-screen .post {
+  position: absolute;
+  right: calc(env(safe-area-inset-right, 0px) + 22px);
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 50px + var(--strip-extra, 0px) + var(--note-extra, 0px) + var(--text-extra, 0px));
+}
+
+.vd-ui .title-screen .post .btn {
+  min-width: 216px;
+  max-width: 256px;
+}
+
+/* A later visit has six ways on: two columns held sideways, one low stack upright. */
+@media (orientation: landscape) {
+  .title-screen .post:has(> :nth-child(5)) {
+    display: grid;
+    grid-template-columns: auto auto;
+    column-gap: 8px;
+  }
+
+  .vd-ui .title-screen .post:has(> :nth-child(5)) .btn {
+    min-width: 200px;
+  }
+}
+
+@media (orientation: portrait) and (height <= 700px) {
+  .title-screen .post:has(> :nth-child(5)) {
+    gap: 4px;
+  }
+
+  .vd-ui .title-screen .post:has(> :nth-child(5)) .btn {
+    min-height: 48px;
+    padding-block: 2px 4px;
+    font-size: 1.0625rem;
+    line-height: 1.2;
+  }
+}
+
+.title-screen .screen-start {
+  position: absolute;
+  inset: auto 0 0;
+  margin: 0;
+  padding: 5px 16px calc(env(safe-area-inset-bottom, 0px) + 4px);
+  /* Headless Chromium moves a canvas that an opaque strip partly hides. */
+  background: rgb(255 244 220 / 97%);
+  font: var(--label);
+  text-align: center;
+}
+
+@media (orientation: portrait) {
+  .title-screen .post {
+    right: auto;
+    left: 24px;
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 76px + var(--strip-extra, 0px) + var(--note-extra, 0px) + var(--text-extra, 0px));
+  }
+}
+
+.title-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  position: fixed;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 50px + var(--strip-extra, 0px) + var(--note-extra, 0px) + var(--text-extra, 0px));
+  left: calc(env(safe-area-inset-left, 0px) + 14px);
+}
+
+/* Upright, the signpost and the limit line fill the foot: the free band is above the post. */
+@media (orientation: portrait) {
+  .title-settings {
+    top: 40%;
+    bottom: auto;
+    right: calc(env(safe-area-inset-right, 0px) + 14px);
+    left: auto;
+  }
+}
+
+/* Larger text makes the strip at the foot taller too. */
+.vd-ui[data-text='large'] .title-screen {
+  --text-extra: 36px;
+}
+
+/* Both languages take a line more. */
+.title-screen:has(.limit-line) {
+  --strip-extra: 20px;
+}
+
+/* "Saved by a newer version" and the like is one or two lines more, under the limit line. */
+.title-screen:has(.screen-start [role='status']) {
+  --note-extra: 40px;
+}
+
+@media (orientation: portrait) {
+  .title-screen:has(.screen-start [role='status']) {
+    --note-extra: 60px;
+  }
+}
+
+/* A test build's notice makes the strip taller; what stands above it moves up. */
+.title-screen:has(.beta-line) {
+  --strip-extra: 56px;
+}
+
+.title-screen:has(.limit-line):has(.beta-line) {
+  --strip-extra: 64px;
+}
+
+.title-screen .limit-line {
+  display: block;
+}
+
+.title-screen .beta-line {
+  display: block;
+  font-size: 0.8125rem;
+  line-height: 1.3;
+}
+
+@media (orientation: portrait) {
+  .title-screen:has(.limit-line) {
+    --strip-extra: 36px;
+  }
+
+  .title-screen:has(.beta-line) {
+    --strip-extra: 80px;
+  }
+
+  .title-screen:has(.limit-line):has(.beta-line) {
+    --strip-extra: 116px;
+  }
+}
+
+/* The question sits clear of the name and the signpost: low beside the gear on its side, under the name upright. */
+.vd-ui .title-screen .consent {
+  position: absolute;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 36px + var(--strip-extra, 0px) + var(--note-extra, 0px));
+  left: calc(env(safe-area-inset-left, 0px) + 76px);
+  width: min(276px, calc(100% - 84px));
+}
+
+@media (orientation: portrait) {
+  .vd-ui .title-screen .consent {
+    top: calc(env(safe-area-inset-top, 0px) + 16px + 48vw);
+    bottom: auto;
+    left: 8px;
+  }
+}
+
+/* While the recording question is up, the name and the signpost draw together so it covers neither. */
+@media (orientation: portrait) and (height <= 820px) {
+  .title-screen:has(.consent) .logo {
+    top: 8px;
+    left: 18vw;
+    width: 64vw;
+  }
+
+  .vd-ui .title-screen .consent {
+    top: calc(env(safe-area-inset-top, 0px) + 8px + 38vw);
+    width: min(284px, calc(100% - 76px));
+    padding: 6px 8px 8px;
+  }
+
+  .vd-ui .title-screen .consent p {
+    margin-bottom: 4px;
+    line-height: 1.3;
+  }
+
+  .title-screen:has(.consent) .post {
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 58px + var(--strip-extra, 0px) + var(--note-extra, 0px) + var(--text-extra, 0px));
+    gap: 4px;
+  }
+
+  .vd-ui .title-screen:has(.consent) .post .btn {
+    min-height: 48px;
+    padding-block: 2px 4px;
+    font-size: 1.0625rem;
+    line-height: 1.2;
+  }
+}
+
+/* Held sideways the question stands under the name, so the name is smaller while it is up. */
+@media (orientation: landscape) and (height <= 440px) {
+  .title-screen:has(.consent) .logo {
+    width: 30vw;
+  }
+}
+
+/* Two columns of choices reach further left: the name draws in. */
+@media (orientation: landscape) and (height <= 440px) {
+  .title-screen:has(.post > :nth-child(5)) .logo {
+    width: 32vw;
+  }
+}

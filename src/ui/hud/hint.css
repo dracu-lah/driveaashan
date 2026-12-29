@@ -1,0 +1,114 @@
+.hud-hint {
+  width: fit-content;
+  max-width: min(var(--band-w), 100%);
+  padding: 4px 14px;
+  border: var(--edge) solid var(--night);
+  border-radius: var(--round-m);
+  background: var(--paper);
+  color: var(--ink);
+  text-align: center;
+  text-wrap: balance;
+  font-size: min(1.25rem, 26px);
+  line-height: var(--hint-line);
+  font-weight: 700;
+  transition:
+    opacity 180ms var(--ease-out),
+    translate 180ms var(--ease-out);
+}
+
+.hud[data-big-mirrors] .hud-hint {
+  font-size: min(1.625rem, 29px);
+}
+
+.hud-hint[data-empty] {
+  opacity: 0;
+  visibility: hidden;
+  translate: 0 -8px;
+  transition-duration: 120ms;
+}
+
+.hud-hint .short,
+.hud-hint[data-short] .long,
+.hud-hint[data-tight] .long {
+  display: none;
+}
+
+.hud-hint[data-short] .short,
+.hud-hint[data-tight] .short {
+  display: inline;
+}
+
+.hud-hint .wait-icon {
+  display: none;
+}
+
+.hud-hint[data-waiting] .wait-icon {
+  display: inline-block;
+  vertical-align: -5px;
+  margin-right: 8px;
+}
+
+.hud .tag {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 0 6px;
+  font-size: 1rem;
+  line-height: var(--label-line);
+  vertical-align: 2px;
+}
+
+.hud .tag:empty {
+  display: none;
+}
+
+.hud .tag[data-mark='law'] {
+  background: var(--law);
+  color: #fff;
+}
+
+/* No room beside the inside mirror on a narrow screen: a side mirror opens under the
+   top row, and the hint moves below it and shortens. */
+@media (width < 800px) and (orientation: landscape) {
+  .hud:is([data-open-leftMirror], [data-open-rightMirror]) .hud-hint .long {
+    display: none;
+  }
+
+  .hud:is([data-open-leftMirror], [data-open-rightMirror]) .hud-hint .short {
+    display: inline;
+  }
+}
+
+@media (orientation: portrait) and (width < 400px) {
+  .hud:is([data-open-leftMirror], [data-open-rightMirror], [data-open-insideMirror]) .hud-hint .long {
+    display: none;
+  }
+
+  .hud:is([data-open-leftMirror], [data-open-rightMirror], [data-open-insideMirror]) .hud-hint .short {
+    display: inline;
+  }
+}
+
+/* A height board comes down the middle of the picture, from the top to the roof of the lorry:
+   meanwhile the line stands aside, left of the road, under Pause. */
+@media (orientation: landscape) {
+  :root:has(canvas[data-board]) .hud:not([data-open-leftMirror], :has(.control-steer[data-off])) {
+    --band-l: calc(var(--l) + 84px);
+    --band-r: calc(50% + 40px);
+    --band-t: calc(var(--t) + 56px);
+  }
+}
+
+/* Held sideways on a short screen the line ends close over the road far ahead, where a hole or a
+   gate first shows: its own padding is all it can give up. */
+@media (height <= 440px) and (orientation: landscape) {
+  .hud .hud-hint {
+    padding-block: 1px;
+  }
+}
+
+/* On a short screen a waiting button needs the room under the line. */
+@media (height <= 440px) {
+  .hud .hud-say:has(.hud-offer:not([hidden])) .hud-hint {
+    font-size: 1rem;
+  }
+}

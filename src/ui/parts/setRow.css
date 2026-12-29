@@ -1,0 +1,18 @@
+/* One setting: its name, then the control. */
+.set-row {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+  min-height: 48px;
+  margin-bottom: 8px;
+  font: var(--heading);
+}
+
+/* A switch stays beside its name, however long the name is. */
+.set-row.switch {
+  flex-wrap: nowrap;
+}
+

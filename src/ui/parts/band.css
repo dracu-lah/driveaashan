@@ -1,0 +1,37 @@
+/* A banana-leaf band with the buttons on it. */
+.leaf-band {
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 10px;
+  padding: 16px 16px 8px;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 14' preserveAspectRatio='none'%3E%3Cpath d='M0 14V8C30 0 50 0 80 7S130 14 160 8V14Z' fill='%238ccb9b'/%3E%3C/svg%3E") 0 0 / 160px 14px repeat-x,
+    linear-gradient(transparent 13px, var(--leaf) 0);
+}
+
+/* Plants at the ends of the band. The buttons stay on plain ground between them. */
+.dressing {
+  position: absolute;
+  bottom: 0;
+  width: 150px;
+  height: 100px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.dressing.left { left: 0; }
+.dressing.right { right: 0; }
+
+.parked {
+  position: absolute;
+  left: 34px;
+  bottom: 2px;
+  width: 112px;
+}
+
+@media (width < 800px) {
+  .parked { display: none; }
+}

@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "id": "auto.2",
+  "title": "level.auto_2.title",
+  "errand": "level.auto_2.errand",
+  "cargo": "none",
+  "roads": [
+    "P05"
+  ],
+  "profile": {
+    "P05": {
+      "smooth": 5,
+      "width": 3.8,
+      "grade": [
+        [
+          0,
+          -4
+        ],
+        [
+          40,
+          -6
+        ],
+        [
+          150,
+          -6
+        ],
+        [
+          232,
+          -3
+        ]
+      ],
+      "shoulder": [
+        {
+          "side": "bendOutside",
+          "from": 45,
+          "to": 125,
+          "width": 1.4,
+          "surface": "firm"
+        }
+      ]
+    }
+  },
+  "blockers": [
+    {
+      "id": "bank",
+      "type": "bank",
+      "piece": "P05",
+      "from": 50,
+      "to": 135,
+      "side": "bendInside",
+      "back": 2.0,
+      "height": 2.6
+    }
+  ],
+  "props": [],
+  "defaults": {
+    "vehicle": "auto",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "auto"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P05"
+        }
+      ],
+      "start": {
+        "piece": "P05",
+        "s": 12,
+        "t": -0.75,
+        "kmh": 25
+      },
+      "restart": {
+        "piece": "P05",
+        "s": 12,
+        "t": -0.75,
+        "kmh": 25
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "at": {
+              "piece": "P05",
+              "s": 16
+            }
+          },
+          "do": [
+            {
+              "hint": "auto.slow_first"
+            },
+            {
+              "glow": "brake"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P05",
+              "s": 70
+            }
+          },
+          "do": [
+            {
+              "hint": "auto.no_brake_in_bend"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": [],
+          "load": "passengers"
+        }
+      ],
+      "end": {
+        "piece": "P05",
+        "s": 200
+      },
+      "bend": {
+        "piece": "P05",
+        "line": 72,
+        "exit": 118
+      }
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P05",
+          "rev": true
+        }
+      ],
+      "start": {
+        "piece": "P05",
+        "s": 54,
+        "t": -0.75,
+        "kmh": 20,
+        "rev": true
+      },
+      "restart": {
+        "piece": "P05",
+        "s": 54,
+        "t": -0.75,
+        "kmh": 20,
+        "rev": true
+      },
+      "camera": [],
+      "beats": [],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": [],
+          "load": "passengers"
+        },
+        {
+          "id": "waits",
+          "weight": 1,
+          "load": "passengers",
+          "actors": [
+            {
+              "id": "other",
+              "type": "car",
+              "heading": "oncoming",
+              "meetAt": {
+                "playerToBend": -16
+              },
+              "after": "stopAndWait"
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "P05",
+        "s": 210,
+        "rev": true
+      },
+      "bend": {
+        "piece": "P05",
+        "rev": true,
+        "line": 114,
+        "exit": 160
+      },
+      "holdOnSlope": true
+    }
+  ],
+  "rules": [
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "auto.touched"
+    },
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "auto.off_road"
+    },
+    {
+      "type": "wheelLift",
+      "then": "rewind",
+      "text": "auto.lifted"
+    },
+    {
+      "type": "harshBraking",
+      "then": "note",
+      "text": "auto.squeeze"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "speedAtMost",
+        "kmh": 20,
+        "zone": "bend"
+      },
+      {
+        "type": "noHarshBraking"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+{"schema":1,"id":"town-v-straight-street","blockers":[{"id":"town-v-straight-left0","type":"wall","piece":"town-v-straight","from":2,"to":448,"side":"left","back":1.1,"height":1.2},{"id":"town-v-straight-right0","type":"wall","piece":"town-v-straight","from":2,"to":448,"side":"right","back":1.4,"height":1.2}]}

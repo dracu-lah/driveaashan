@@ -1,0 +1,21 @@
+{
+  "level.town_8.title": {"text": "Overtaking", "approved": false},
+  "level.town_8.errand": {"text": "Follow the slow cart. No hurry.", "approved": false},
+  "town.solid_stay": {"text": "Solid line. Stay behind.", "short": "Stay behind.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.not_sure": {"text": "Not sure? Then don't.", "short": "Not sure? Wait.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.look_first": {"text": "To overtake: mirror, right signal, shoulder look. Signal left to come back. Or just wait.", "short": "Mirror, signal, shoulder", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.solid_pass": {"text": "Do not cross a solid line. Stay behind.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.bend_pass": {"text": "You could not see far enough. Stay behind.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.zebra_pass8": {"text": "Do not overtake at a crossing. Stay behind.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.cannot_see": {"text": "Someone was coming. Stay behind until it is clear.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.keep_left8": {"text": "Keep left of the middle.", "mark": "unconfirmed", "approved": false},
+  "town.pull_mirror": {"text": "Look in the right mirror before you move out.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.pull_shoulder": {"text": "Look over your right shoulder before you move out.", "mark": "unconfirmed", "approved": false},
+  "town.being_passed": {"text": "They were passing you. Keep left and do not speed up.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.stay_road": {"text": "Stay on the road.", "mark": "unconfirmed", "approved": false},
+  "town.passing_contact": {"text": "Too close. Keep left and give them room.", "mark": "unconfirmed", "approved": false},
+  "town.cart_contact": {"text": "Too close to the cart. Slow down early.", "mark": "unconfirmed", "approved": false},
+  "town.praise8": {"text": "You did not pass where it was not safe.", "kind": "hint", "short": "Well waited.", "approved": false},
+  "town.pull_signal": {"text": "Signal right before you move out.", "mark": "unconfirmed", "approved": false},
+  "town.back_signal": {"text": "Signal left before you come back.", "mark": "unconfirmed", "approved": false}
+}

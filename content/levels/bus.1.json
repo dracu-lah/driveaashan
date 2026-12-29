@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "id": "bus.1",
+  "title": "level.bus_1.title",
+  "errand": "level.bus_1.errand",
+  "cargo": "none",
+  "roads": [
+    "P02"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [
+    {
+      "id": "boxA",
+      "type": "stopBox",
+      "piece": "P02",
+      "s": 100,
+      "side": "left",
+      "passes": [
+        "A"
+      ]
+    },
+    {
+      "id": "boxB",
+      "type": "stopBox",
+      "piece": "P02",
+      "s": 220,
+      "side": "left",
+      "passes": [
+        "B"
+      ]
+    }
+  ],
+  "defaults": {
+    "vehicle": "bus",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "bus"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 40,
+        "t": -1.75,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 40,
+        "t": -1.75,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "hint": "bus.air"
+            }
+          ]
+        },
+        {
+          "when": {
+            "after": 8
+          },
+          "do": [
+            {
+              "hint": "bus.ready"
+            },
+            {
+              "glow": "mirrors"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P02",
+              "s": 75
+            }
+          },
+          "do": [
+            {
+              "hint": "bus.one_press"
+            },
+            {
+              "glow": "brake"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 125
+      },
+      "air": 4,
+      "doorOpen": true,
+      "limitKmh": 20,
+      "stopIn": {
+        "piece": "P02",
+        "from": 96,
+        "to": 102
+      },
+      "handbrake": true
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 160,
+        "t": -1.75,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 160,
+        "t": -1.75,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 245
+      },
+      "air": 5.6,
+      "limitKmh": 20,
+      "stopIn": {
+        "piece": "P02",
+        "from": 216,
+        "to": 222
+      },
+      "handbrake": true
+    }
+  ],
+  "rules": [
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "bus.touched"
+    },
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "bus.off_road",
+      "backText": "bus.off_road_back"
+    },
+    {
+      "type": "lowAir",
+      "then": "rewind",
+      "text": "bus.pumped"
+    },
+    {
+      "type": "doorOpenMoving",
+      "then": "rewind",
+      "text": "bus.door_open"
+    },
+    {
+      "type": "noLook",
+      "within": 8,
+      "looks": [
+        "leftMirror",
+        "rightMirror"
+      ],
+      "then": "note",
+      "text": "bus.look_first"
+    },
+    {
+      "type": "missedStopBox",
+      "passes": [
+        "A"
+      ],
+      "piece": "P02",
+      "from": 96,
+      "to": 102,
+      "then": "mention",
+      "text": "bus.missed_box",
+      "distance": 0
+    },
+    {
+      "type": "missedStopBox",
+      "passes": [
+        "B"
+      ],
+      "piece": "P02",
+      "from": 216,
+      "to": 222,
+      "then": "mention",
+      "text": "bus.missed_box",
+      "distance": 0
+    },
+    {
+      "type": "roughRide",
+      "then": "note",
+      "text": "bus.rough"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "lookedBefore",
+        "looks": [
+          "leftMirror",
+          "rightMirror"
+        ],
+        "within": 8
+      },
+      {
+        "type": "stoppedInBox"
+      },
+      {
+        "type": "noHarshBraking"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+.hud .control-gearKnob {
+  width: 56px;
+  height: 88px;
+  justify-content: space-between;
+  touch-action: none;
+}
+
+/* Nearest the pedals, on the same side. */
+.hud-knob {
+  position: absolute;
+  right: calc(var(--r) + var(--pedals-w) + 8px);
+  bottom: var(--b);
+}
+
+.hud[data-hand='left'] .hud-knob {
+  right: auto;
+  left: calc(var(--l) + var(--pedals-w) + 8px);
+}
+
+.hud:has(.hud-knob) .hud-middle {
+  right: calc(var(--r) + var(--pedals-w) + 80px);
+}
+
+.hud[data-hand='left']:has(.hud-knob) .hud-middle {
+  left: calc(var(--l) + var(--pedals-w) + 80px);
+  right: calc(var(--r) + var(--pad-w) + 8px);
+}
+
+@media (orientation: portrait) {
+  .hud:has(.hud-knob) .hud-middle,
+  .hud[data-hand='left']:has(.hud-knob) .hud-middle {
+    left: var(--l);
+    right: auto;
+  }
+
+  .hud-knob,
+  .hud[data-hand='left'] .hud-knob {
+    left: auto;
+    right: var(--r);
+    bottom: calc(var(--b) + var(--pedal-h) + 96px);
+  }
+}
+
+/* Drawn as a pedal: a ribbed foot bar at the end the foot pushes. */
+.hud .control-gearKnob.foot {
+  border-radius: var(--round-hud) var(--round-hud) 28px 28px;
+  border-bottom: 8px double var(--paper);
+}
+
+/* An auto's gears are in the left hand with the clutch lever: the two stand together. */
+@media (orientation: landscape) {
+  .hud[data-ride='auto'] .hud-knob {
+    top: min(var(--t) + 192px, 100% - var(--b) - var(--pad-h) - 84px);
+    right: auto;
+    bottom: auto;
+    left: calc(var(--l) + 112px);
+  }
+
+  .hud[data-ride='auto'][data-hand='left'] .hud-knob {
+    right: calc(var(--r) + 112px);
+    left: auto;
+  }
+
+  .hud[data-ride='auto'] .control-gearKnob {
+    height: 72px;
+  }
+
+  .hud[data-ride='auto']:has(.hud-knob) .hud-middle {
+    right: calc(var(--r) + var(--pedals-w) + 8px);
+  }
+
+  .hud[data-ride='auto'][data-hand='left']:has(.hud-knob) .hud-middle {
+    left: calc(var(--l) + var(--pedals-w) + 8px);
+  }
+}

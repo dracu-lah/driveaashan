@@ -1,0 +1,333 @@
+{
+  "schema": 1,
+  "id": "auto.5",
+  "title": "level.auto_5.title",
+  "errand": "level.auto_5.errand",
+  "cargo": "none",
+  "roads": [
+    "P16"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [],
+  "defaults": {
+    "vehicle": "auto",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "auto"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P16"
+        }
+      ],
+      "start": {
+        "piece": "P16",
+        "s": 261,
+        "t": -2.5,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P16",
+        "s": 261,
+        "t": -2.5,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {"when": {"clearOf": "rider"}, "do": [{"hint": "auto.they_in"}, {"glow": "mirrors"}]},
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "hint": "auto.stop_left"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P16",
+              "s": 275
+            }
+          },
+          "do": [
+            {
+              "hint": "auto.stop_clear"
+            }
+          ]
+        },
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "send": "bus",
+              "go": "passPlayer"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "waiting",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "walker",
+              "heading": "same",
+              "side": "left",
+              "parkedAt": {
+                "piece": "P16",
+                "s": 298
+              },
+              "after": "board",
+              "load": "passengers"
+            },
+            {
+              "id": "stand",
+              "type": "scooter",
+              "heading": "same",
+              "t": -4.3,
+              "parkedAt": {
+                "piece": "P16",
+                "s": 302
+              },
+              "after": "stopAndWait"
+            },
+            {
+              "id": "bus",
+              "type": "bus",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {
+                "piece": "P16",
+                "s": 350
+              },
+              "after": "passPlayer",
+              "speedKmh": 15
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "P16",
+        "s": 375
+      },
+      "limitKmh": 20
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P16"
+        }
+      ],
+      "start": {
+        "piece": "P16",
+        "s": 20,
+        "t": -2.5,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P16",
+        "s": 20,
+        "t": -2.5,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "send": "bike",
+              "go": "passPlayer"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "waiting",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "walker",
+              "heading": "same",
+              "side": "left",
+              "parkedAt": {
+                "piece": "P16",
+                "s": 70
+              },
+              "after": "board",
+              "load": "passengers"
+            },
+            {
+              "id": "stand",
+              "type": "scooter",
+              "heading": "same",
+              "t": -4.3,
+              "parkedAt": {
+                "piece": "P16",
+                "s": 74
+              },
+              "after": "stopAndWait"
+            },
+            {
+              "id": "bike",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {
+                "piece": "P16",
+                "s": 105
+              },
+              "after": "passPlayer",
+              "speedKmh": 15
+            }
+          ]
+        },
+        {
+          "id": "nobody",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "stand",
+              "type": "scooter",
+              "heading": "same",
+              "t": -4.3,
+              "parkedAt": {
+                "piece": "P16",
+                "s": 74
+              },
+              "after": "stopAndWait"
+            },
+            {
+              "id": "bike",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {
+                "piece": "P16",
+                "s": 105
+              },
+              "after": "passPlayer",
+              "speedKmh": 15
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "P16",
+        "s": 108
+      },
+      "limitKmh": 20
+    }
+  ],
+  "rules": [
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "auto.touched"
+    },
+    {
+      "type": "offRoad",
+      "then": "rewind",
+      "text": "auto.off_road",
+      "by": 0.2
+    },
+    {
+      "type": "stopTooFar",
+      "then": "note",
+      "text": "auto.too_far",
+      "passes": [
+        "A"
+      ],
+      "piece": "P16",
+      "from": 290,
+      "to": 308
+    },
+    {
+      "type": "stopTooFar",
+      "then": "note",
+      "text": "auto.too_far",
+      "passes": [
+        "B"
+      ],
+      "piece": "P16",
+      "from": 62,
+      "to": 80
+    },
+    {
+      "type": "blockedPlace",
+      "then": "note",
+      "text": "auto.bus_stop",
+      "passes": [
+        "A"
+      ],
+      "piece": "P16",
+      "from": 315,
+      "to": 345,
+      "actor": "rider",
+      "distance": 1
+    },
+    {
+      "type": "noLook",
+      "then": "note",
+      "text": "auto.look_first",
+      "within": 6,
+      "looks": [
+        "leftMirror",
+        "rightMirror"
+      ]
+    },
+    {
+      "type": "harshBraking",
+      "then": "note",
+      "text": "auto.squeeze"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "lookedBefore",
+        "looks": [
+          "leftMirror",
+          "rightMirror"
+        ],
+        "within": 6
+      },
+      {
+        "type": "noHarshBraking"
+      }
+    ]
+  }
+}

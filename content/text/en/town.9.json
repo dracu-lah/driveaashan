@@ -1,0 +1,14 @@
+{
+  "level.town_9.title": {"text": "Night", "approved": false},
+  "level.town_9.errand": {"text": "Bring a tired friend home after dark.", "approved": false},
+  "town.high_beam": {"text": "Empty dark road? High beam shows more.", "short": "High beam", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 31, p. 27; the 2020 amendment is not checked", "approved": false},
+  "town.dip": {"text": "Someone is coming. Keep your lights dipped.", "short": "Keep dipped", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 31, p. 27; the 2020 amendment is not checked", "approved": false},
+  "town.dazzled": {"text": "Blinded? Slow down. Look at the left edge.", "short": "Slow down", "mark": "unconfirmed", "approved": false},
+  "town.blinded": {"text": "Your high beam blinded them. Dip earlier.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 31, p. 27; the 2020 amendment is not checked", "approved": false},
+  "town.past_lights": {"text": "You drove faster than your lights reach.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 16(1), p. 22; the 2020 amendment is not checked", "approved": false},
+  "town.night_walker": {"text": "Someone was crossing beyond the glare. Go slowly until you can see.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.night_hole": {"text": "Too fast over the pothole. At night you see it late.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 16(1), p. 22; the 2020 amendment is not checked", "approved": false},
+  "town.night_edge": {"text": "You left the road. Slow down in the dark.", "mark": "unconfirmed", "approved": false},
+  "level.town_9.limit": {"text": "A real town needs more looking than a game can show.", "approved": false},
+  "town.night_speed": {"text": "Dark road. Keep at 30 km/h or less.", "approved": false, "short": "30 or less"}
+}

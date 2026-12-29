@@ -1,0 +1,7 @@
+{
+  "road": "P02",
+  "stands": [
+    { "piece": "P02", "s": 244.5, "t": -14.67, "turn": 45, "type": "walker", "look": "helper", "passes": ["A"] },
+    { "piece": "P02", "s": 244.5, "t": -14.2, "turn": -45, "type": "walker", "look": "helper", "passes": ["B"] }
+  ]
+}

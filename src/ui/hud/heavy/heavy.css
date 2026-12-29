@@ -1,0 +1,84 @@
+/*
+ * Standing shows D or R and the door; moving shows "Hold speed" in their place.
+ * An open door keeps its button, so it can be shut.
+ */
+.hud:is([data-ride='bus'], [data-ride='lorry']) {
+  &[data-moving] .control-gear,
+  &[data-moving]:not([data-door='open']) .control-door,
+  &:not([data-moving]) .control-holdSpeed {
+    display: none;
+  }
+
+  .door-shut,
+  &[data-door='open'] .door-open {
+    display: none;
+  }
+
+  &[data-door='open'] .door-shut {
+    display: inline;
+  }
+
+  .control[aria-pressed='true'] {
+    outline: 3px solid var(--action);
+    outline-offset: -3px;
+  }
+
+  /* Narrowed so that four fit between the steering pad and the brake. */
+  .hud-buttons {
+    .control {
+      min-width: 50px !important;
+      width: 54px;
+      padding-inline: 0;
+    }
+  }
+
+  /* Their words are long in Malayalam: the other three give them room. */
+  .hud-buttons :is(.control-holdSpeed, .control-door) {
+    width: 72px;
+    min-width: 72px !important;
+    line-height: 1.15;
+  }
+
+  /* "Hold speed" shows only moving, with two beside it: its word has room on both sides. */
+  .hud-buttons .control-holdSpeed {
+    width: auto;
+    padding-inline: 6px;
+  }
+
+  /* The Malayalam word for "open" is the widest. */
+  &:lang(ml) .hud-buttons .control-door {
+    width: 80px;
+    min-width: 80px !important;
+  }
+
+  /* The word would take a second line: its P says it. */
+  .control-handbrake .word {
+    display: none;
+  }
+
+  /* No shoulder look on this side: the signal goes straight under the mirror, one box. */
+  .hud-side-left:not(:has(.control-lookLeft)) {
+    grid-template-areas: 'mirror .' 'signal .';
+  }
+
+  /* Tall side glasses. */
+  --mirror-w: 80px;
+
+  .frame-leftMirror,
+  .frame-rightMirror {
+    width: var(--mirror-w);
+    height: 84px;
+  }
+
+  /* Both open is backing: larger, to judge the bay by. */
+  @media (orientation: landscape) {
+    &[data-open-leftMirror][data-open-rightMirror] {
+      --mirror-w: 112px;
+
+      .frame-leftMirror,
+      .frame-rightMirror {
+        height: 92px;
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "road": "P11",
+  "scenery": {
+    "seed": 33,
+    "poles": "right",
+    "houses": [
+      {
+        "s": 62,
+        "side": "right",
+        "kind": "tiled",
+        "back": 5,
+        "paint": "plasterCream"
+      },
+      {
+        "s": 150,
+        "side": "right",
+        "kind": "flat",
+        "back": 6,
+        "paint": "plasterGreen"
+      },
+      {
+        "s": 230,
+        "side": "left",
+        "kind": "tiled",
+        "back": 6,
+        "paint": "plasterPink"
+      }
+    ],
+    "clear": [
+      {
+        "from": 19,
+        "to": 33,
+        "side": "left"
+      },
+      {
+        "from": 99,
+        "to": 113,
+        "side": "left"
+      },
+      {
+        "from": 123,
+        "to": 137,
+        "side": "right"
+      }
+    ]
+  },
+  "landmarks": [
+    {
+      "kind": "busStop",
+      "label": "Bus shelter",
+      "s": 26,
+      "side": "left",
+      "back": 3,
+      "unconfirmed": true,
+      "question": "Is this how a village shelter looks?"
+    },
+    {
+      "kind": "busStop",
+      "label": "Bus shelter",
+      "s": 106,
+      "side": "left",
+      "back": 3,
+      "unconfirmed": true,
+      "question": "Is this how a village shelter looks?"
+    },
+    {
+      "kind": "teaStall",
+      "label": "Tea stall",
+      "s": 130,
+      "side": "right",
+      "back": 3,
+      "unconfirmed": true,
+      "question": "Is this how a roadside tea stall looks?"
+    }
+  ]
+}

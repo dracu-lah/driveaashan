@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "warmup",
+  "title": "drive.warmup_title",
+  "errand": "drive.warmup_title",
+  "cargo": "none",
+  "roads": ["P01"],
+  "profile": {},
+  "blockers": [],
+  "props": [{ "id": "box", "type": "stopBox", "piece": "P01", "s": 75, "side": "left" }],
+  "defaults": {
+    "vehicle": "small",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1.0,
+    "otherBrake": 3.5,
+    "vSafe": { "delay": 1.5, "brake": 3.5, "share": 0.5, "gap": 2 }
+  },
+  "passes": [
+    {
+      "id": "warm",
+      "prompted": true,
+      "path": [{ "piece": "P01" }],
+      "start": { "piece": "P01", "s": 20, "t": -1.2, "kmh": 0 },
+      "restart": { "piece": "P01", "s": 20, "t": -1.2, "kmh": 0 },
+      "camera": [{ "at": { "after": 0 }, "view": "tilted" }],
+      "beats": [
+        { "when": { "at": { "piece": "P01", "s": 27 } }, "do": [{ "hint": "drive.slide_to_steer" }] },
+        { "when": { "at": { "piece": "P01", "s": 46 } }, "do": [{ "hint": "drive.box_ahead" }] },
+        { "when": { "at": { "piece": "P01", "s": 60 } }, "do": [{ "hint": "drive.now_brake" }, { "glow": "brake" }] },
+        { "when": { "at": { "piece": "P01", "s": 77 } }, "do": [{ "hint": "drive.bit_far" }] }
+      ],
+      "variants": [{ "id": "empty", "weight": 1, "actors": [] }],
+      "end": { "piece": "P01", "s": 165 },
+      "mustStop": { "piece": "P01", "from": 72, "to": 80 }
+    }
+  ],
+  "rules": [],
+  "stars": { "safe": { "passes": [], "rewinds": 0 }, "careful": [] }
+}

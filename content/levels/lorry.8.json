@@ -1,0 +1,395 @@
+{
+  "schema": 1,
+  "id": "lorry.8",
+  "title": "level.lorry_8.title",
+  "errand": "level.lorry_8.errand",
+  "cargo": "none",
+  "roads": [
+    "P02",
+    "heavy-hill",
+    "P01"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [
+    {
+      "id": "low",
+      "type": "heightGate",
+      "piece": "P01",
+      "s": 146,
+      "side": "left",
+      "height": 2.5,
+      "passes": [
+        "C"
+      ]
+    },
+    {
+      "id": "boxC",
+      "type": "stopBox",
+      "piece": "P01",
+      "s": 140,
+      "side": "left",
+      "passes": [
+        "C"
+      ]
+    }
+  ],
+  "defaults": {
+    "vehicle": "lorry",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "lorry"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 40,
+        "t": -1.4,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 40,
+        "t": -1.4,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.1
+          },
+          "do": [
+            {
+              "send": "rider",
+              "go": "passPlayer"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "rider",
+          "weight": 1,
+          "load": "full",
+          "actors": [
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "same",
+              "t": -3.6,
+              "parkedAt": {
+                "piece": "P02",
+                "s": 34
+              },
+              "after": "passPlayer",
+              "speedKmh": 8
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "weight": 1,
+          "load": "full",
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 80
+      }
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "heavy-hill"
+        }
+      ],
+      "start": {
+        "piece": "heavy-hill",
+        "s": 40,
+        "t": -1.5,
+        "kmh": 22
+      },
+      "restart": {
+        "piece": "heavy-hill",
+        "s": 40,
+        "t": -1.5,
+        "kmh": 22
+      },
+      "camera": [],
+      "beats": [],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "load": "full",
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "heavy-hill",
+        "s": 200
+      }
+    },
+    {
+      "id": "C",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P01"
+        }
+      ],
+      "start": {
+        "piece": "P01",
+        "s": 100,
+        "t": -1.3,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P01",
+        "s": 100,
+        "t": -1.3,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "load": "full",
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P01",
+        "s": 175
+      },
+      "limitKmh": 15,
+      "stopIn": {
+        "piece": "P01",
+        "from": 134,
+        "to": 140
+      }
+    },
+    {
+      "id": "D",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 240,
+        "t": -10,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 240,
+        "t": -10,
+        "kmh": 0
+      },
+      "camera": [
+        {
+          "at": {
+            "selector": "R"
+          },
+          "view": "reverse"
+        }
+      ],
+      "beats": [],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "load": "full",
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 320
+      },
+      "yard": {
+        "piece": "P02",
+        "from": 200,
+        "to": 290
+      },
+      "endOnHandbrake": true,
+      "ground": {
+        "shape": "garage",
+        "piece": "P02",
+        "s": 240,
+        "m": 0.8,
+        "mirror": true
+      }
+    }
+  ],
+  "rules": [
+    {"type": "reverseSpeed", "kmh": 10, "hold": 0.5, "then": "rewind", "text": "lorry.reverse_fast"},
+    {
+      "type": "movedIntoRoadUser",
+      "then": "rewind",
+      "text": "lorry.rider_left",
+      "passes": [
+        "A"
+      ],
+      "within": 2
+    },
+    {
+      "type": "noLook",
+      "then": "note",
+      "text": "bus.look_first",
+      "within": 8,
+      "looks": [
+        "leftMirror",
+        "rightMirror"
+      ],
+      "passes": [
+        "A"
+      ]
+    },
+    {
+      "type": "lowAir",
+      "then": "rewind",
+      "text": "bus.pumped",
+      "passes": [
+        "B"
+      ]
+    },
+    {
+      "type": "noHoldSpeed",
+      "then": "rewind",
+      "text": "lorry.hold_late",
+      "passes": [
+        "B"
+      ],
+      "piece": "heavy-hill",
+      "kmh": 5,
+      "from": 100,
+      "to": 190,
+      "elseText": "lorry.hold_gear"
+    },
+    {
+      "type": "brakesFaded",
+      "then": "rewind",
+      "text": "bus.faded",
+      "passes": [
+        "B"
+      ]
+    },
+    {
+      "type": "zoneSpeed",
+      "then": "rewind",
+      "text": "bus.too_fast",
+      "passes": [
+        "B"
+      ],
+      "piece": "heavy-hill",
+      "kmh": 30,
+      "hold": 0.5,
+      "from": 60,
+      "to": 200
+    },
+    {
+      "type": "lowGate",
+      "then": "rewind",
+      "text": "lorry.too_tall",
+      "passes": [
+        "C"
+      ],
+      "piece": "P01",
+      "from": 142
+    },
+    {
+      "type": "reversedWithoutLook",
+      "then": "note",
+      "text": "lorry.look_back",
+      "looks": [
+        "leftMirror",
+        "rightMirror"
+      ],
+      "passes": [
+        "D"
+      ]
+    },
+    {
+      "type": "zoneSpeed",
+      "then": "note",
+      "text": "bus.walking",
+      "passes": [
+        "D"
+      ],
+      "zone": "yard",
+      "piece": "P02",
+      "kmh": 10,
+      "hold": 1,
+      "from": 200,
+      "to": 290
+    },
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "bus.touched"
+    },
+    {
+      "type": "offRoad", "then": "rewind", "text": "bus.off_road", "by": 0.2, "passes": ["A", "B", "C"],
+      "backText": "lorry.off_road_back"
+    },
+    {
+      "type": "offRoad", "then": "rewind", "text": "bus.off_road", "by": 0.2, "passes": ["D"],
+      "backText": "lorry.yard_back"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "lookedBefore",
+        "looks": [
+          "leftMirror",
+          "rightMirror"
+        ],
+        "within": 8,
+        "passes": [
+          "A",
+          "D"
+        ]
+      },
+      {
+        "type": "noHarshBraking"
+      }
+    ]
+  }
+}

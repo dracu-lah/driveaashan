@@ -1,0 +1,26 @@
+.screen-about article {
+  max-width: 70ch;
+  margin-inline: auto;
+  padding: 12px 8px;
+  overflow-wrap: anywhere;
+}
+
+.screen-about ul {
+  padding-inline-start: 20px;
+}
+
+.screen-about li {
+  margin-bottom: 8px;
+}
+
+.screen-about summary {
+  min-height: 48px;
+  display: list-item;
+  align-content: center;
+  cursor: pointer;
+}
+
+.screen-about pre {
+  white-space: pre-wrap;
+  font-size: 0.875rem;
+}

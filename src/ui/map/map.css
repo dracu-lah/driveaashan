@@ -1,0 +1,508 @@
+/* Route map */
+.vd-ui .route-map {
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: #b5dba4;
+  color: var(--ink);
+  font: var(--body);
+}
+
+.route-map:not([open]) {
+  display: none;
+}
+
+.land {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.land.tall {
+  display: none;
+}
+
+.land .far { fill: #8fd0c0; }
+.land .low { fill: #93c57f; }
+.land .field { fill: #cfe08c; }
+.land .roof { fill: var(--tile); }
+.land .roof-line { stroke: var(--tile-deep); stroke-width: 2.5; }
+.land .door { fill: #7a4a35; }
+.land :is(.soil, .tar, .mid) { fill: none; stroke-linecap: round; }
+.land .soil { stroke: #dd9468; stroke-width: 34; }
+.land .tar { stroke: #595664; stroke-width: 24; }
+.land .mid { stroke: var(--paper); stroke-width: 2.5; stroke-dasharray: 12 11; }
+
+.route-map header {
+  position: absolute;
+  inset: 10px 14px auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 4;
+}
+
+.route-map .count {
+  margin-inline-start: auto;
+}
+
+/* Shorter stones for locked stops, so the rows of the road stay apart. */
+.route-map .stop.locked .stone {
+  height: 50px;
+  padding-top: 14px;
+}
+
+/* A long name wraps, so that neighbours stay apart. */
+.route-map .stop .tag {
+  box-sizing: border-box;
+  max-width: 152px;
+  text-align: center;
+}
+
+.route-map .car {
+  position: absolute;
+  z-index: 0;
+  left: calc(var(--wx) + var(--ws) * 82px);
+  top: calc(var(--wy) + 8px);
+  width: 80px;
+  translate: -50% -50%;
+  pointer-events: none;
+}
+
+.route-map :is(.vehicle, .page) {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 48px;
+  padding: 2px 10px;
+  border: var(--edge) solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: inset 0 -4px 0 var(--paper-lip);
+  font: var(--label);
+  cursor: pointer;
+}
+
+.route-map .vehicle img {
+  width: 40px;
+  height: 28px;
+  object-fit: cover;
+}
+
+.route-map .vehicle .icon {
+  width: 16px;
+  height: 16px;
+}
+
+.route-map .foot {
+  position: absolute;
+  z-index: 4;
+  inset: auto 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  pointer-events: none;
+}
+
+.route-map .foot > :not(.corner),
+.route-map .corner > * {
+  pointer-events: auto;
+}
+
+.route-map .corner {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+/* Beside "More": the other corner holds the last stop's name. */
+.route-map .corner .fullscreen-button {
+  margin: 0 auto 0 4px;
+}
+
+.vd-ui .route-map .map-more {
+  margin-left: 12px;
+}
+
+/*
+ * Seven or eight stops: the winding places have no room for their names on a
+ * phone, so the stones stand in a grid between the header and the note.
+ */
+.vd-ui .route-map.full[open] {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 1fr 1fr auto;
+  justify-items: center;
+  align-items: center;
+  padding-top: 62px;
+}
+
+.route-map.full .stop {
+  position: relative;
+  inset: auto;
+  translate: none;
+}
+
+.route-map.full .stone,
+.route-map.full .stop.locked .stone {
+  width: 48px;
+  height: 40px;
+  padding-top: 16px;
+  font-size: 1.25rem;
+}
+
+.route-map.full .stop.next .stone {
+  width: 56px;
+  height: 46px;
+  font-size: 1.5rem;
+}
+
+.route-map.full .stop .cap {
+  height: 16px;
+}
+
+.route-map.full .stop .tag,
+.route-map.full .stop.next .tag {
+  max-width: 154px;
+  font-size: 1rem;
+  line-height: 1.15;
+  /* No tilt, so the stars can be placed against the stop. */
+  rotate: none;
+}
+
+/* Beside the stone too: a name of four lines has no room for a row under it. */
+.route-map.full .stop .stars {
+  position: absolute;
+  top: 10px;
+  right: calc(50% + 27px);
+  gap: 0;
+}
+
+.route-map.full .stop .stars svg {
+  width: 17px;
+  height: 17px;
+}
+
+/* Beside the stone, so it takes no height. */
+.route-map.full .stop .flag {
+  position: absolute;
+  top: 8px;
+  left: calc(50% + 34px);
+  margin: 0;
+}
+
+.route-map.full .car {
+  display: none;
+}
+
+.route-map.full .foot {
+  position: static;
+  grid-area: -2 / 1 / -1 / -1;
+  justify-self: stretch;
+}
+
+/* The lower corner has stops and their names, so "More" joins the header. */
+@media (orientation: landscape) {
+  .vd-ui .route-map .map-more {
+    position: fixed;
+    inset: 10px 200px auto auto;
+    margin: 0;
+  }
+
+  /* The full screen button stands in the header too, beside the settings. */
+  .vd-ui .route-map .corner .fullscreen-button {
+    position: fixed;
+    inset: 9px 74px auto auto;
+    margin: 0;
+  }
+
+  .route-map:has(.fullscreen-button) header .gear-button:last-child {
+    margin-left: 60px;
+  }
+
+  .vd-ui .route-map:has(.fullscreen-button) .map-more {
+    right: 260px;
+  }
+}
+
+@media (orientation: portrait) {
+  .vd-ui .route-map.full[open] {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 1fr) auto;
+  }
+
+  .route-map.full .stop .tag,
+  .route-map.full .stop.next .tag {
+    max-width: 170px;
+  }
+
+  /* Four rows, "More" and the note must all fit: lower stones. */
+  .route-map.full .stone,
+  .route-map.full .stop.locked .stone,
+  .route-map.full .stop.next .stone {
+    height: 32px;
+    padding-top: 12px;
+    font-size: 1.125rem;
+  }
+
+  .route-map.full .stop .cap {
+    height: 11px;
+  }
+
+  .route-map.full .stop .flag {
+    top: 0;
+    left: calc(50% + 30px);
+    padding-inline: 8px;
+  }
+}
+
+.route-map .strip {
+  align-self: stretch;
+  margin: 0;
+  padding: 3px 16px calc(env(safe-area-inset-bottom, 0px) + 4px);
+  background: rgb(255 244 220 / 97%);
+  font: var(--label);
+  text-align: center;
+}
+
+@media (orientation: portrait) {
+  .route-map .stop .tag {
+    max-width: 176px;
+  }
+
+  /* A long name on the next stone would reach the stone two rows down. */
+  .route-map .stop.next .tag {
+    font-size: 1rem;
+  }
+
+  .route-map header {
+    inset-inline: 10px;
+    gap: 7px;
+  }
+
+  /* A long vehicle name must leave the settings button on the screen. */
+  .route-map .vehicle img {
+    width: 30px;
+  }
+
+  .route-map .car {
+    left: calc(var(--tx) + var(--ts) * 82px);
+    top: calc(var(--ty) + 8px);
+  }
+
+  .route-map .land.wide {
+    display: none;
+  }
+
+  .route-map .land.tall {
+    display: block;
+  }
+}
+
+/* The stars */
+.route-map .count {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 48px;
+  padding: 2px 16px 0 10px;
+  border-radius: 999px;
+  background: var(--paper);
+  font: 700 1.25rem/1 var(--font);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+@media (orientation: portrait) {
+  .route-map .count {
+    gap: 4px;
+    padding-inline: 6px 8px;
+    font-size: 1.0625rem;
+  }
+
+  .route-map .vehicle {
+    padding-inline: 8px;
+    gap: 4px;
+  }
+}
+
+/* At the larger text size the foot keeps its height, or "More" covers a stop's name. */
+.vd-ui[data-text='large'] .route-map :is(.strip, .map-more) {
+  font-size: 16px;
+}
+
+@media (orientation: portrait) {
+  .vd-ui[data-text='large'] .route-map:not(.full) .map-more {
+    min-height: 44px;
+    padding-block: 0;
+  }
+}
+
+/* Ten stops: five to a row lying, five rows upright. */
+@media (orientation: landscape) {
+  .vd-ui .route-map.ten[open] {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .route-map.ten .stop .tag,
+  .route-map.ten .stop.next .tag {
+    max-width: 122px;
+  }
+
+  /* Narrower columns: the stars stand one over another against the stone. */
+  .route-map.full.ten .stop .stars {
+    flex-direction: column;
+    top: 2px;
+    right: calc(50% + 26px);
+  }
+
+  .route-map.full.ten .stop .stars svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .route-map.full.ten .stop.next .stars {
+    right: calc(50% + 30px);
+  }
+
+  /* Over the stone's own cap, or it would lie on the next stop. */
+  .route-map.full.ten .stop .flag {
+    top: -15px;
+    left: 50%;
+    translate: -50% 0;
+    padding-inline: 8px;
+    z-index: 1;
+  }
+}
+
+@media (orientation: portrait) {
+  .vd-ui .route-map.ten[open] {
+    grid-template-rows: repeat(5, 1fr) auto;
+  }
+}
+
+/* The page button takes its room from the vehicle's picture and arrow: the header stays clear of the second stop. */
+.route-map.paged .vehicle img,
+.route-map.paged .vehicle .icon {
+  display: none;
+}
+
+/* The town button reaches where the second stop stands: that stop moves aside, and the rows clear "More". */
+@media (orientation: landscape) {
+  .route-map.paged:not(.full) .stop:nth-of-type(2) {
+    translate: calc(-50% + 36px) -34px;
+  }
+
+  /* Moved towards the third stop, so a wrapped name may not keep its whole width. */
+  .route-map.paged:not(.full) .stop:nth-of-type(2) .tag {
+    max-width: 116px;
+  }
+
+  /* With that stop aside, "More" has no room beside it in the header: it keeps the lower corner, clear on these pages. */
+  .vd-ui .route-map.paged:not(.full) .map-more {
+    position: static;
+    margin: 0 0 0 12px;
+  }
+
+  .vd-ui .route-map.full.ten[open] {
+    padding-top: 74px;
+  }
+
+  .route-map.full.ten .stop .flag {
+    top: -10px;
+  }
+}
+
+/* One line each, so the header's buttons stand level. */
+.route-map :is(.vehicle, .page) {
+  white-space: nowrap;
+}
+
+/* A phone upright: the page button leaves the header little room, so all in it draw closer. */
+@media (orientation: portrait) and (width < 480px) {
+  .route-map :is(.vehicle, .page) {
+    padding-inline: 6px;
+    font-size: 0.875rem;
+  }
+
+  .route-map.paged header {
+    gap: 5px;
+  }
+
+  .route-map.paged .page {
+    gap: 4px;
+  }
+
+  .route-map.paged .page .icon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .route-map.paged .count {
+    gap: 3px;
+    padding-inline: 4px 6px;
+    font-size: 1rem;
+  }
+
+  .route-map.paged .count svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  /* A long vehicle name takes a second line rather than push the settings off the screen. */
+  .route-map.paged .vehicle {
+    flex-shrink: 1;
+    min-width: 0;
+    line-height: 1.15;
+    white-space: normal;
+  }
+}
+
+/* Lying, "More" stands in this header too: the vehicle's name takes a second line to leave it room. */
+@media (orientation: landscape) and (width < 700px) {
+  .route-map.paged header {
+    gap: 8px;
+  }
+
+  .route-map.paged :is(.vehicle, .page) {
+    padding-inline: 8px;
+  }
+
+  .route-map.paged .vehicle {
+    max-width: 104px;
+    line-height: 1.15;
+    white-space: normal;
+  }
+}
+
+/* Lying, the drawn road comes back along the lower row from the right, and so do the numbers. */
+@media (orientation: landscape) {
+  .route-map.full .stop:nth-of-type(n + 5) {
+    grid-row: 2;
+  }
+
+  .route-map.full .stop:nth-of-type(5) { grid-column: 4; }
+  .route-map.full .stop:nth-of-type(6) { grid-column: 3; }
+  .route-map.full .stop:nth-of-type(7) { grid-column: 2; }
+  .route-map.full .stop:nth-of-type(8) { grid-column: 1; }
+
+  /* Ten stops: five to a row. */
+  .route-map.full.ten .stop:nth-of-type(5) { grid-row: 1; grid-column: 5; }
+  .route-map.full.ten .stop:nth-of-type(6) { grid-column: 5; }
+  .route-map.full.ten .stop:nth-of-type(7) { grid-column: 4; }
+  .route-map.full.ten .stop:nth-of-type(8) { grid-column: 3; }
+  .route-map.full.ten .stop:nth-of-type(9) { grid-row: 2; grid-column: 2; }
+  .route-map.full.ten .stop:nth-of-type(10) { grid-row: 2; grid-column: 1; }
+}

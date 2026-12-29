@@ -1,0 +1,596 @@
+{
+  "schema": 1,
+  "id": "park.2",
+  "title": "level.park_2.title",
+  "errand": "level.park_2.errand",
+  "cargo": "none",
+  "roads": [
+    "P02"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [],
+  "defaults": {
+    "vehicle": "small",
+    "otherSpeedKmh": 10,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 1,
+      "gap": 2
+    }
+  },
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 49.5,
+        "t": -11.5,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 49.5,
+        "t": -11.5,
+        "kmh": 0
+      },
+      "camera": [
+        {
+          "at": {
+            "at": {
+              "piece": "P02",
+              "s": 49.5
+            }
+          },
+          "view": "tilted"
+        },
+        {
+          "at": {
+            "handbrake": true
+          },
+          "view": "top"
+        }
+      ],
+      "beats": [
+        {
+          "when": {
+            "at": {
+              "piece": "P02",
+              "s": 50.5
+            }
+          },
+          "do": [
+            {
+              "hint": "park.sixty.wide"
+            },
+            {
+              "glow": "mirror"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P02",
+              "s": 57.5
+            }
+          },
+          "do": [
+            {
+              "hint": "park.sixty.turn"
+            },
+            {
+              "glow": "look"
+            }
+          ],
+          "chain": true
+        },
+        {
+          "when": {
+            "handbrake": true
+          },
+          "do": [
+            {
+              "hint": "park.fix"
+            }
+          ],
+          "chain": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "between",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "next-a",
+              "type": "car",
+              "heading": "same",
+              "t": -16.7,
+              "angle": -60,
+              "parkedAt": {
+                "piece": "P02",
+                "s": 60
+              },
+              "after": "stopAndWait"
+            },
+            {
+              "id": "next-c",
+              "type": "car",
+              "heading": "same",
+              "t": -16.7,
+              "angle": -60,
+              "parkedAt": {
+                "piece": "P02",
+                "s": 67
+              },
+              "after": "stopAndWait"
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 200
+      },
+      "yard": {
+        "piece": "P02",
+        "from": 14,
+        "to": 145
+      },
+      "endOnHandbrake": true,
+      "parkIn": {
+        "piece": "P02",
+        "s": 63.5,
+        "t": -16.7,
+        "angle": -60,
+        "width": 3,
+        "length": 4.4
+      }
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 49.5,
+        "t": -11.5,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 49.5,
+        "t": -11.5,
+        "kmh": 0
+      },
+      "camera": [
+        {
+          "at": {
+            "at": {
+              "piece": "P02",
+              "s": 49.5
+            }
+          },
+          "view": "tilted"
+        },
+        {
+          "at": {
+            "handbrake": true
+          },
+          "view": "top"
+        }
+      ],
+      "beats": [],
+      "variants": [
+        {
+          "id": "between",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "next-a",
+              "type": "car",
+              "heading": "same",
+              "t": -6.4,
+              "angle": 60,
+              "parkedAt": {
+                "piece": "P02",
+                "s": 60
+              },
+              "after": "stopAndWait"
+            },
+            {
+              "id": "next-c",
+              "type": "car",
+              "heading": "same",
+              "t": -6.4,
+              "angle": 60,
+              "parkedAt": {
+                "piece": "P02",
+                "s": 67
+              },
+              "after": "stopAndWait"
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 200
+      },
+      "yard": {
+        "piece": "P02",
+        "from": 14,
+        "to": 145
+      },
+      "endOnHandbrake": true,
+      "parkIn": {
+        "piece": "P02",
+        "s": 63.5,
+        "t": -6.4,
+        "angle": 60,
+        "width": 3,
+        "length": 4.4
+      }
+    },
+    {
+      "id": "C",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 77,
+        "t": -11.5,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 77,
+        "t": -11.5,
+        "kmh": 0
+      },
+      "camera": [
+        {
+          "at": {
+            "at": {
+              "piece": "P02",
+              "s": 77
+            }
+          },
+          "view": "tilted"
+        },
+        {
+          "at": {
+            "handbrake": true
+          },
+          "view": "top"
+        }
+      ],
+      "beats": [
+        {
+          "when": {
+            "at": {
+              "piece": "P02",
+              "s": 78
+            }
+          },
+          "do": [
+            {
+              "hint": "park.square.wide"
+            },
+            {
+              "glow": "mirror"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P02",
+              "s": 85
+            }
+          },
+          "do": [
+            {
+              "hint": "park.square.turn"
+            },
+            {
+              "glow": "look"
+            }
+          ],
+          "chain": true
+        },
+        {
+          "when": {
+            "handbrake": true
+          },
+          "do": [
+            {
+              "hint": "park.fix"
+            }
+          ],
+          "chain": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "between",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "next-a",
+              "type": "car",
+              "heading": "same",
+              "t": -17,
+              "angle": -90,
+              "parkedAt": {
+                "piece": "P02",
+                "s": 88
+              },
+              "after": "stopAndWait"
+            },
+            {
+              "id": "next-c",
+              "type": "car",
+              "heading": "same",
+              "t": -17,
+              "angle": -90,
+              "parkedAt": {
+                "piece": "P02",
+                "s": 94
+              },
+              "after": "stopAndWait"
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 200
+      },
+      "yard": {
+        "piece": "P02",
+        "from": 14,
+        "to": 145
+      },
+      "endOnHandbrake": true,
+      "parkIn": {
+        "piece": "P02",
+        "s": 91,
+        "t": -17,
+        "angle": -90,
+        "width": 3,
+        "length": 4.6
+      }
+    },
+    {
+      "id": "D",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 77,
+        "t": -11.5,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 77,
+        "t": -11.5,
+        "kmh": 0
+      },
+      "camera": [
+        {
+          "at": {
+            "at": {
+              "piece": "P02",
+              "s": 77
+            }
+          },
+          "view": "tilted"
+        },
+        {
+          "at": {
+            "handbrake": true
+          },
+          "view": "top"
+        }
+      ],
+      "beats": [],
+      "variants": [
+        {
+          "id": "between",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "next-a",
+              "type": "car",
+              "heading": "same",
+              "t": -6.3,
+              "angle": 90,
+              "parkedAt": {
+                "piece": "P02",
+                "s": 88
+              },
+              "after": "stopAndWait"
+            },
+            {
+              "id": "next-c",
+              "type": "car",
+              "heading": "same",
+              "t": -6.3,
+              "angle": 90,
+              "parkedAt": {
+                "piece": "P02",
+                "s": 94
+              },
+              "after": "stopAndWait"
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 200
+      },
+      "yard": {
+        "piece": "P02",
+        "from": 14,
+        "to": 145
+      },
+      "endOnHandbrake": true,
+      "parkIn": {
+        "piece": "P02",
+        "s": 91,
+        "t": -6.3,
+        "angle": 90,
+        "width": 3,
+        "length": 4.6
+      }
+    }
+  ],
+  "rules": [
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "park.front_touched",
+      "rearText": "park.back_touched",
+      "sideText": "park.side_touched"
+    },
+    {
+      "type": "zoneSpeed",
+      "zone": "yard",
+      "piece": "P02",
+      "from": 14,
+      "to": 145,
+      "kmh": 10,
+      "hold": 1,
+      "then": "note",
+      "text": "park.walking_pace"
+    },
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "park.off_road"
+    },
+    {
+      "type": "notInBay",
+      "passes": [
+        "A"
+      ],
+      "bay": {
+        "piece": "P02",
+        "s": 63.5,
+        "t": -16.7,
+        "angle": -60,
+        "width": 3,
+        "length": 4.4
+      },
+      "then": "mention",
+      "text": "park.not_in"
+    },
+    {
+      "type": "notInBay",
+      "passes": [
+        "B"
+      ],
+      "bay": {
+        "piece": "P02",
+        "s": 63.5,
+        "t": -6.4,
+        "angle": 60,
+        "width": 3,
+        "length": 4.4
+      },
+      "then": "mention",
+      "text": "park.not_in"
+    },
+    {
+      "type": "notInBay",
+      "passes": [
+        "C"
+      ],
+      "bay": {
+        "piece": "P02",
+        "s": 91,
+        "t": -17,
+        "angle": -90,
+        "width": 3,
+        "length": 4.6
+      },
+      "then": "mention",
+      "text": "park.not_in"
+    },
+    {
+      "type": "notInBay",
+      "passes": [
+        "D"
+      ],
+      "bay": {
+        "piece": "P02",
+        "s": 91,
+        "t": -6.3,
+        "angle": 90,
+        "width": 3,
+        "length": 4.6
+      },
+      "then": "mention",
+      "text": "park.not_in"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B",
+        "D"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "lookedBefore",
+        "looks": [
+          "leftMirror",
+          "leftShoulder",
+          "rightMirror",
+          "rightShoulder",
+          "rear"
+        ],
+        "within": 6,
+        "before": "moving"
+      },
+      {
+        "type": "speedAtMost",
+        "kmh": 10,
+        "at": {
+          "piece": "P02",
+          "from": 14,
+          "to": 145
+        }
+      },
+      {"type": "parkedTrue", "degrees": 5, "metres": 0.3}
+    ]
+  }
+}

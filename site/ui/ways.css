@@ -1,0 +1,44 @@
+.ways {
+  background: var(--sand);
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--round-m);
+  }
+
+  h3 {
+    margin: 8px 0 4px;
+    font-size: 1.25rem;
+    line-height: var(--heading-line);
+  }
+
+  p {
+    margin: 0;
+    font-size: 1.0625rem;
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    font-weight: 700;
+  }
+}
+
+@media (width >= 900px) {
+  .ways ul {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px 24px;
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "schema": 1,
+  "id": "auto.1",
+  "title": "level.auto_1.title",
+  "errand": "level.auto_1.errand",
+  "cargo": "none",
+  "roads": [
+    "P01"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [
+    {
+      "id": "boxA",
+      "type": "stopBox",
+      "piece": "P01",
+      "s": 70,
+      "side": "left",
+      "passes": [
+        "A"
+      ]
+    },
+    {
+      "id": "boxB",
+      "type": "stopBox",
+      "piece": "P01",
+      "s": 160,
+      "side": "left",
+      "passes": [
+        "B"
+      ]
+    }
+  ],
+  "defaults": {
+    "vehicle": "auto",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "auto"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P01"
+        }
+      ],
+      "start": {
+        "piece": "P01",
+        "s": 10,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P01",
+        "s": 10,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "hint": "auto.look"
+            },
+            {
+              "glow": "mirrors"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P01",
+              "s": 16
+            }
+          },
+          "do": [
+            {
+              "hint": "auto.hands"
+            }
+          ]
+        },
+        {
+          "manualOnly": true,
+          "when": {
+            "after": 4
+          },
+          "do": [
+            {
+              "hint": "auto.grip"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P01",
+              "s": 44
+            }
+          },
+          "do": [
+            {
+              "hint": "auto.foot_brake"
+            },
+            {
+              "glow": "brake"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P01",
+              "s": 54
+            }
+          },
+          "manualOnly": true,
+          "do": [
+            {
+              "hint": "auto.clutch_stop"
+            },
+            {
+              "glow": "brake"
+            }
+          ]
+        },
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "send": "bus",
+              "go": "passPlayer"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "stand",
+              "type": "scooter",
+              "heading": "same",
+              "t": -3.5,
+              "parkedAt": {
+                "piece": "P01",
+                "s": 76
+              },
+              "after": "stopAndWait"
+            },
+            {
+              "id": "bus",
+              "type": "bus",
+              "heading": "oncoming",
+              "t": -1.3,
+              "parkedAt": {
+                "piece": "P01",
+                "s": 130
+              },
+              "after": "passPlayer",
+              "speedKmh": 15
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "P01",
+        "s": 90
+      },
+      "stopIn": {
+        "piece": "P01",
+        "from": 66,
+        "to": 72
+      },
+      "limitKmh": 20
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P01"
+        }
+      ],
+      "start": {
+        "piece": "P01",
+        "s": 100,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P01",
+        "s": 100,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "send": "bike",
+              "go": "passPlayer"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "stand",
+              "type": "scooter",
+              "heading": "same",
+              "t": -3.5,
+              "parkedAt": {
+                "piece": "P01",
+                "s": 166
+              },
+              "after": "stopAndWait"
+            },
+            {
+              "id": "bike",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.3,
+              "parkedAt": {
+                "piece": "P01",
+                "s": 182
+              },
+              "after": "passPlayer",
+              "speedKmh": 15
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "P01",
+        "s": 180
+      },
+      "stopIn": {
+        "piece": "P01",
+        "from": 156,
+        "to": 162
+      },
+      "limitKmh": 20
+    }
+  ],
+  "rules": [
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "auto.touched"
+    },
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "auto.off_road"
+    },
+    {
+      "type": "noLook",
+      "within": 6,
+      "looks": [
+        "leftMirror",
+        "rightMirror"
+      ],
+      "then": "note",
+      "text": "auto.look_first"
+    },
+    {
+      "type": "missedStopBox",
+      "passes": [
+        "A"
+      ],
+      "piece": "P01",
+      "from": 68,
+      "to": 70,
+      "then": "note",
+      "text": "auto.missed_box"
+    },
+    {
+      "type": "missedStopBox",
+      "passes": [
+        "B"
+      ],
+      "piece": "P01",
+      "from": 158,
+      "to": 160,
+      "then": "note",
+      "text": "auto.missed_box"
+    },
+    {
+      "type": "harshBraking",
+      "then": "note",
+      "text": "auto.squeeze"
+    },
+    {
+      "type": "stalled",
+      "then": "note",
+      "text": "auto.stalled"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "lookedBefore",
+        "looks": [
+          "leftMirror",
+          "rightMirror"
+        ],
+        "within": 6
+      },
+      {
+        "type": "stoppedInBox"
+      },
+      {
+        "type": "noHarshBraking"
+      }
+    ]
+  }
+}

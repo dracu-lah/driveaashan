@@ -1,0 +1,23 @@
+{
+  "A/auto-ahead/pilot": "03045a10 done 26.9s 120.0m 0 rewinds",
+  "A/auto-ahead/small": "a48229f0 done 24.5s 120.1m 0 rewinds",
+  "A/auto-ahead/larger": "d0237b6a done 24.5s 120.0m 0 rewinds",
+  "B/school/pilot": "b5ac28c9 done 17.1s 99.9m 0 rewinds",
+  "B/school/small": "aed8a9b8 done 23.5s 99.9m 0 rewinds",
+  "B/school/larger": "cf2e99b3 done 23.5s 99.9m 0 rewinds",
+  "C/shade/pilot": "ff0656b7 done 12.2s 167.9m 0 rewinds",
+  "C/shade/small": "9975ad8e done 15.4s 167.9m 0 rewinds",
+  "C/shade/larger": "664edca2 done 15.4s 167.9m 0 rewinds",
+  "C/scooter/pilot": "960d21ff done 12.2s 167.9m 0 rewinds",
+  "C/scooter/small": "85cb3d4d done 15.4s 167.9m 0 rewinds",
+  "C/scooter/larger": "693174c5 done 15.4s 167.9m 0 rewinds",
+  "C/low-sun/pilot": "ff0656b7 done 12.2s 167.9m 0 rewinds",
+  "C/low-sun/small": "9975ad8e done 15.4s 167.9m 0 rewinds",
+  "C/low-sun/larger": "664edca2 done 15.4s 167.9m 0 rewinds",
+  "C/shade-no-hump/pilot": "ff0656b7 done 12.2s 167.9m 0 rewinds",
+  "C/shade-no-hump/small": "9975ad8e done 15.4s 167.9m 0 rewinds",
+  "C/shade-no-hump/larger": "664edca2 done 15.4s 167.9m 0 rewinds",
+  "D/arrive/pilot": "584a3544 driving 90.0s 433.2m 0 rewinds",
+  "D/arrive/small": "d57443ca done 74.9s 438.8m 0 rewinds",
+  "D/arrive/larger": "f5c77dd1 done 74.9s 438.8m 0 rewinds"
+}

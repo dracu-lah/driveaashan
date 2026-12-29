@@ -1,0 +1,347 @@
+{
+  "schema": 1,
+  "id": "auto.6",
+  "title": "level.auto_6.title",
+  "errand": "level.auto_6.errand",
+  "cargo": "none",
+  "roads": [
+    "heavy-hill"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [
+    {
+      "id": "boxA",
+      "type": "stopBox",
+      "piece": "heavy-hill",
+      "s": 180,
+      "side": "left",
+      "passes": [
+        "A"
+      ]
+    },
+    {
+      "id": "boxB",
+      "type": "stopBox",
+      "piece": "heavy-hill",
+      "s": 200,
+      "side": "left",
+      "passes": [
+        "B"
+      ]
+    }
+  ],
+  "defaults": {
+    "vehicle": "auto",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "auto"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "heavy-hill"
+        }
+      ],
+      "start": {
+        "piece": "heavy-hill",
+        "s": 30,
+        "t": -2,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "heavy-hill",
+        "s": 30,
+        "t": -2,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {"when": {"clearOf": "three"}, "do": [{"hint": "auto.all_sit"}, {"glow": "mirrors"}]},
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "hint": "auto.three_behind"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "heavy-hill",
+              "s": 90
+            }
+          },
+          "do": [
+            {
+              "hint": "auto.brake_earlier"
+            }
+          ]
+        },
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "send": "bike",
+              "go": "passPlayer"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "three",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "one",
+              "type": "walker",
+              "heading": "same",
+              "side": "left",
+              "parkedAt": {
+                "piece": "heavy-hill",
+                "s": 31.2
+              },
+              "after": "board"
+            },
+            {
+              "id": "two",
+              "type": "walker", "look": "umbrellaElder",
+              "heading": "same",
+              "side": "left",
+              "parkedAt": {
+                "piece": "heavy-hill",
+                "s": 29.8
+              },
+              "after": "board"
+            },
+            {
+              "id": "three",
+              "type": "walker", "look": "phoneWalker",
+              "heading": "same",
+              "side": "left",
+              "parkedAt": {
+                "piece": "heavy-hill",
+                "s": 28.4
+              },
+              "after": "board",
+              "load": "passengers"
+            },
+            {
+              "id": "bike",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.5,
+              "parkedAt": {
+                "piece": "heavy-hill",
+                "s": 150
+              },
+              "after": "passPlayer",
+              "speedKmh": 15
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "heavy-hill",
+        "s": 230
+      },
+      "limitKmh": 20,
+      "stopIn": {
+        "piece": "heavy-hill",
+        "from": 178,
+        "to": 180
+      }
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "heavy-hill",
+          "rev": true
+        }
+      ],
+      "start": {
+        "piece": "heavy-hill",
+        "s": 120,
+        "t": -2,
+        "kmh": 0,
+        "rev": true
+      },
+      "restart": {
+        "piece": "heavy-hill",
+        "s": 120,
+        "t": -2,
+        "kmh": 0,
+        "rev": true
+      },
+      "camera": [],
+      "handbrake": true,
+      "beats": [
+        {"when": {"after": 0.5}, "do": [{"hint": "auto.hill_start"}, {"glow": "handbrake"}]},
+        {"when": {"after": 0.5}, "manualOnly": true, "do": [{"hint": "auto.hill_start_gears"}]},
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "send": "scoot",
+              "go": "passPlayer"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "three",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "scoot",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.5,
+              "parkedAt": {
+                "piece": "heavy-hill",
+                "s": 215
+              },
+              "after": "passPlayer",
+              "speedKmh": 15
+            }
+          ],
+          "load": "passengers"
+        },
+        {
+          "id": "empty",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "scoot",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.5,
+              "parkedAt": {
+                "piece": "heavy-hill",
+                "s": 215
+              },
+              "after": "passPlayer",
+              "speedKmh": 15
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "heavy-hill",
+        "s": 230,
+        "rev": true
+      },
+      "limitKmh": 20,
+      "stopIn": {
+        "piece": "heavy-hill",
+        "from": 198,
+        "to": 200,
+        "rev": true
+      }
+    }
+  ],
+  "rules": [
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "auto.touched"
+    },
+    {
+      "type": "offRoad",
+      "then": "rewind",
+      "text": "auto.off_road",
+      "by": 0.2
+    },
+    {
+      "type": "missedStopBox",
+      "then": "note",
+      "text": "auto.missed_box",
+      "passes": [
+        "A"
+      ],
+      "piece": "heavy-hill",
+      "from": 178,
+      "to": 180
+    },
+    {
+      "type": "missedStopBox",
+      "then": "note",
+      "text": "auto.missed_box",
+      "passes": [
+        "B"
+      ],
+      "piece": "heavy-hill",
+      "from": 198,
+      "to": 200
+    },
+    {"type": "rolledBack", "then": "note", "text": "auto.rolled_back", "distance": 0.3},
+    {"type": "rolledBack", "then": "rewind", "text": "auto.rolled_far", "distance": 1},
+    {
+      "type": "wheelLift",
+      "then": "rewind",
+      "text": "auto.lifted"
+    },
+    {
+      "type": "noLook",
+      "then": "note",
+      "text": "auto.look_first",
+      "within": 6,
+      "looks": [
+        "leftMirror",
+        "rightMirror"
+      ]
+    },
+    {
+      "type": "harshBraking",
+      "then": "note",
+      "text": "auto.squeeze"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "stoppedInBox"
+      },
+      {
+        "type": "lookedBefore",
+        "looks": [
+          "leftMirror",
+          "rightMirror"
+        ],
+        "within": 6
+      },
+      {
+        "type": "noHarshBraking"
+      }
+    ]
+  }
+}

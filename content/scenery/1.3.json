@@ -1,0 +1,54 @@
+{
+  "road": "P04",
+  "landmarks": [],
+  "walkers": [],
+  "widePlaces": [{ "piece": "P04", "from": 56, "to": 76 }],
+  "stopBands": [{ "piece": "P04", "s": 92, "passes": ["B"] }],
+  "scenery": {
+    "seed": 13,
+    "poles": "right",
+    "houses": [
+      {
+        "s": 44,
+        "side": "left",
+        "kind": "tiled",
+        "paint": "plasterCream",
+        "back": 6
+      },
+      {
+        "s": 142,
+        "side": "left",
+        "kind": "flat",
+        "paint": "plasterGreen",
+        "back": 5
+      },
+      {
+        "s": 262,
+        "side": "left",
+        "kind": "tiled",
+        "paint": "plasterPink",
+        "back": 6
+      }
+    ],
+    "clear": [
+      {
+        "from": 0,
+        "to": 437,
+        "side": "right",
+        "beyond": 1.5
+      },
+      {
+        "from": 50,
+        "to": 90,
+        "side": "left",
+        "beyond": 2
+      },
+      {
+        "from": 300,
+        "to": 345,
+        "side": "left",
+        "beyond": 2
+      }
+    ]
+  }
+}

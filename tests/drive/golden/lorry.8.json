@@ -1,0 +1,12 @@
+{
+  "A/rider/pilot": "1c500cc6 done 9.2s 80.1m 0 rewinds",
+  "A/rider/lorry": "43ce8755 done 38.6s 80.1m 0 rewinds",
+  "A/clear/pilot": "c139c8a7 done 9.2s 80.1m 0 rewinds",
+  "A/clear/lorry": "45d3aa37 done 9.3s 80.1m 0 rewinds",
+  "B/clear/pilot": "3975ad8b rewind 54.8s 102.3m 4 rewinds",
+  "B/clear/lorry": "baeae936 done 30.1s 200.0m 0 rewinds",
+  "C/clear/pilot": "afbf057b rewind 45.8s 136.8m 4 rewinds",
+  "C/clear/lorry": "f44db478 done 10.9s 130.5m 0 rewinds",
+  "D/clear/pilot": "c8aa1d01 rewind 41.2s 287.0m 4 rewinds",
+  "D/clear/lorry": "e9d49f63 done 39.0s 255.3m 0 rewinds"
+}

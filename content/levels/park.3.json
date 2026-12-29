@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "id": "park.3",
+  "title": "level.park_3.title",
+  "errand": "level.park_3.errand",
+  "cargo": "none",
+  "roads": [
+    "slope"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [{
+      "id": "box",
+      "type": "stopBox",
+      "piece": "slope",
+      "s": 42,
+      "side": "left",
+      "passes": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }],
+  "defaults": {
+    "vehicle": "small",
+    "otherSpeedKmh": 10,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 1,
+      "gap": 2
+    }
+  },
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "slope"
+        }
+      ],
+      "start": {
+        "piece": "slope",
+        "s": 8,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "slope",
+        "s": 8,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0
+          },
+          "do": [
+            {
+              "hint": "park.slope.stop"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "alone",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "slope",
+        "s": 76
+      }
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "slope"
+        }
+      ],
+      "start": {
+        "piece": "slope",
+        "s": 8,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "slope",
+        "s": 8,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [],
+      "variants": [
+        {
+          "id": "alone",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "slope",
+        "s": 76
+      }
+    },
+    {
+      "id": "C",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "slope"
+        }
+      ],
+      "start": {
+        "piece": "slope",
+        "s": 8,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "slope",
+        "s": 8,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0
+          },
+          "do": [
+            {
+              "hint": "park.slope.up"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "alone",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "slope",
+        "s": 76
+      },
+      "stopIn": {
+        "piece": "slope",
+        "from": 38,
+        "to": 46
+      },
+      "endOnHandbrake": true
+    },
+    {
+      "id": "D",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "slope",
+          "rev": true
+        }
+      ],
+      "start": {
+        "piece": "slope",
+        "s": 8,
+        "t": -1.2,
+        "kmh": 0,
+        "rev": true
+      },
+      "restart": {
+        "piece": "slope",
+        "s": 8,
+        "t": -1.2,
+        "kmh": 0,
+        "rev": true
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0
+          },
+          "do": [
+            {
+              "hint": "park.slope.down"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "alone",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "slope",
+        "s": 76,
+        "rev": true
+      },
+      "stopIn": {
+        "piece": "slope",
+        "from": 38,
+        "to": 46,
+        "rev": true
+      },
+      "endOnHandbrake": true
+    }
+  ],
+  "rules": [
+    {"type": "rolledBack", "distance": 1, "then": "rewind", "text": "park.rolled"},
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "park.off_road"
+    },
+    {
+      "type": "rolledBack",
+      "distance": 0.3,
+      "then": "mention",
+      "text": "park.rolled"
+    },
+    {
+      "type": "missedStopBox",
+      "passes": [
+        "A",
+        "B"
+      ],
+      "piece": "slope",
+      "from": 38,
+      "to": 42,
+      "distance": 0,
+      "then": "mention",
+      "text": "park.slope.no_stop"
+    },
+    {
+      "type": "wheelsWrong",
+      "passes": [
+        "C"
+      ],
+      "turn": "right",
+      "then": "mention",
+      "text": "park.wheels.up"
+    },
+    {
+      "type": "wheelsWrong",
+      "passes": [
+        "D"
+      ],
+      "turn": "left",
+      "then": "mention",
+      "text": "park.wheels.down"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B",
+        "C",
+        "D"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "noRollBack",
+        "metres": 0.1
+      },
+      {
+        "type": "stoppedInBox",
+        "passes": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "type": "parkedWheels",
+        "turn": "right",
+        "passes": [
+          "C"
+        ]
+      },
+      {
+        "type": "parkedWheels",
+        "turn": "left",
+        "passes": [
+          "D"
+        ]
+      }
+    ]
+  }
+}

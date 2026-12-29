@@ -1,0 +1,82 @@
+/* The name on a bending road. */
+.logo {
+  position: absolute;
+  top: 8px;
+  left: 12px;
+  width: min(48vw, 90dvh, 440px);
+  margin: 0;
+}
+
+.logo svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+
+.logo .road {
+  fill: none;
+  stroke: #45424f;
+  stroke-width: 30;
+}
+
+.logo .dash {
+  fill: none;
+  stroke: var(--paper);
+  stroke-width: 3.5;
+  stroke-dasharray: 17 13;
+}
+
+.logo text {
+  font-family: var(--font);
+  text-anchor: middle;
+}
+
+.logo .name {
+  fill: var(--paper);
+  stroke: var(--teal-deep);
+  stroke-width: 13;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  font-size: 96px;
+  font-weight: 800;
+}
+
+.logo .under {
+  fill: var(--laterite);
+  stroke: var(--laterite);
+}
+
+.vd-ui:lang(ml) .logo .name {
+  font-size: 80px;
+}
+
+.vd-ui:lang(ml) .logo .second {
+  font-size: 27px;
+}
+
+.logo .plate {
+  fill: var(--laterite);
+  stroke: var(--paper);
+  stroke-width: 4;
+  stroke-linejoin: round;
+}
+
+.logo .plate-line {
+  fill: none;
+  stroke: rgb(255 244 220 / 60%);
+  stroke-width: 1.5;
+}
+
+.logo .second {
+  fill: var(--paper);
+  font-size: 32px;
+  font-weight: 700;
+}
+
+@media (orientation: portrait) {
+  .logo {
+    top: 24px;
+    left: 5vw;
+    width: 88vw;
+  }
+}

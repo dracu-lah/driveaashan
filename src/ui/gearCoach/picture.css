@@ -1,0 +1,36 @@
+.coach-picture {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 168 / 104;
+  container-type: inline-size;
+}
+
+/* The names stand in a row under their pedals, in the order of the pedals. */
+.coach-pedals {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 3px;
+}
+
+.coach-pedal {
+  padding: 0 2px;
+  border-radius: 4px;
+  background: rgb(15 42 43 / 80%);
+  color: var(--paper);
+  font: 600 16px/1.3 var(--font);
+  white-space: nowrap;
+}
+
+/* The Malayalam names are wider; three of them must stay inside the picture. */
+.vd-ui:lang(ml) .coach-pedal {
+  padding: 0;
+  font-size: 16px;
+  letter-spacing: -0.02em;
+}
+
+.coach-pedal[data-lit] {
+  background: var(--action);
+  color: var(--ink);
+}

@@ -1,0 +1,12 @@
+{
+  "about.unreadable": {"text": "ഈ ഫയൽ വായിക്കാനായില്ല.", "mark": "unconfirmed", "approved": false},
+  "limits.feel": {"text": "ക്ലച്ച് പിടിക്കുന്ന സ്ഥാനം, ബ്രേക്ക് എത്ര അമർത്തണം, സ്റ്റിയറിങ്ങിന്റെ ഭാരം. സ്ക്രീനിലോ കീകളിലോ ഇത് അനുഭവിക്കാനാവില്ല.", "mark": "unconfirmed", "approved": false},
+  "limits.size": {"text": "ശരിക്കുള്ള കാറിന്റെ വീതിയും നീളവും, സീറ്റിൽ നിന്ന് ഏത് അടയാളം നോക്കണം എന്നതും. ഓരോ കാറിലും സീറ്റിലും ഇത് വ്യത്യാസമാണ്.", "mark": "unconfirmed", "approved": false},
+  "limits.parking": {"text": "ശരിക്കുള്ള കാർ പാർക്ക് ചെയ്യൽ.", "mark": "unconfirmed", "approved": false},
+  "limits.looks": {"text": "ശരിക്കുള്ള കണ്ണാടി നോക്കലും തല തിരിക്കലും. ബട്ടൺ അമർത്തുന്നത് കഴുത്ത് തിരിക്കുന്നതല്ല.", "mark": "unconfirmed", "approved": false},
+  "limits.judging": {"text": "ശരിക്കുള്ള വേഗവും ദൂരവും കണക്കാക്കൽ. കണ്ണ് കാണുന്നത് പോലെ ചെറിയ സ്ക്രീൻ കാണിക്കില്ല.", "mark": "unconfirmed", "approved": false},
+  "limits.traffic": {"text": "എല്ലാ വശത്തുനിന്നുമുള്ള ശരിക്കുള്ള ഗതാഗതം, പേടി, ക്ഷീണം. ഇവിടത്തെ വണ്ടികൾ കുറവും മര്യാദയുള്ളവയുമാണ്.", "mark": "unconfirmed", "approved": false},
+  "limits.not_here": {"text": "ശരിക്കുള്ള ജങ്ഷനുകളും ഓവർടേക്കിങ്ങും രാത്രി ഡ്രൈവിങ്ങും. ടൗൺ പാഠങ്ങൾ ചെയ്യേണ്ട ക്രമം കാണിക്കുന്നു, സാങ്കൽപ്പിക റോഡുകളിൽ, കുറച്ചു വണ്ടികളോടെ.", "mark": "unconfirmed", "approved": false},
+  "limits.proof": {"text": "കളിക്കുന്നത് അപകടസാധ്യത കുറയ്ക്കുമെന്നോ ഡ്രൈവിങ് ടെസ്റ്റിൽ സഹായിക്കുമെന്നോ തെളിവില്ല. നക്ഷത്രം എന്നാൽ ഈ ഗെയിമിൽ ശരിയായത് ചെയ്തു എന്നു മാത്രം.", "mark": "unconfirmed", "approved": false},
+  "about.english_only": {"text": "ഈ വിവരങ്ങൾ ഇംഗ്ലീഷിൽ മാത്രമാണ്.", "mark": "unconfirmed", "approved": false}
+}

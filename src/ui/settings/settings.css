@@ -1,0 +1,100 @@
+.screen-settings .screen-body {
+  padding: 12px 4px 0;
+}
+
+/* One column, the comfort choices first. */
+.screen-settings .list {
+  max-width: 520px;
+  margin-inline: auto;
+}
+
+.screen-settings section {
+  margin-bottom: 24px;
+}
+
+.screen-settings .volume {
+  padding-inline: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+  flex-wrap: wrap;
+  cursor: pointer;
+}
+
+.screen-settings .volume input {
+  flex: 1 1 80px;
+  min-width: 0;
+  max-width: 200px;
+  min-height: 48px;
+  accent-color: var(--teal);
+}
+
+/* One under the other and as wide as each other, so no word is broken. */
+.screen-settings .buttons {
+  display: flex;
+  flex-direction: column;
+  max-width: 360px;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.vd-ui .screen-settings .btn.danger {
+  border-color: var(--stop);
+  background: var(--stop);
+  color: #fff;
+}
+
+/* A phone on its side: a low footer leaves the list the height. */
+@media (orientation: landscape) and (max-height: 420px) {
+  .vd-ui .screen-settings .screen-body {
+    padding-top: 4px;
+  }
+
+  .vd-ui .screen-settings .screen-actions {
+    padding-block: 4px;
+  }
+
+  .vd-ui .screen-settings {
+    gap: 2px;
+    padding-top: 8px;
+  }
+
+  .vd-ui .screen-settings .board {
+    min-height: 28px;
+    font-size: 1rem;
+  }
+
+  .vd-ui .screen.screen-settings > .screen-body::after {
+    height: 1.5em;
+    margin-top: -1.25em;
+  }
+
+  /* Two settings abreast, read across and then down: twice as many show at once. */
+  .screen-settings .list {
+    max-width: none;
+  }
+
+  .screen-settings section {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    column-gap: 16px;
+    margin-bottom: 8px;
+  }
+
+  .screen-settings section > h2 {
+    grid-column: 1 / -1;
+  }
+
+  .screen-settings h2 {
+    margin-bottom: 2px;
+  }
+}
+
+.screen-settings .company-sample {
+  padding: 4px 12px;
+  border-radius: var(--round-m);
+  background: var(--sand);
+}

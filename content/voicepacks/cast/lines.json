@@ -1,0 +1,110 @@
+[
+  {"id":"aasan","lines":[
+    {"ml":"നിർത്ത്! രണ്ടാളും!","en":"Stop! Both of you!","approved":false},
+    {"ml":"ചേട്ടാ, റോഡിന് രണ്ട് വശമുണ്ട്.","en":"Brother, the road has two sides.","approved":false},
+    {"ml":"ഒന്ന് നോക്കിയിട്ട് വന്നൂടേ?","en":"Couldn't you look first?","approved":false},
+    {"ml":"നീ പേടിക്കണ്ട. ശ്വാസം വിട്.","en":"Don't be scared. Breathe.","approved":false},
+    {"ml":"നീ എന്താ കണ്ടത്?","en":"What did you see?","approved":false},
+    {"ml":"ഞാനും പേടിച്ചു.","en":"I was scared too.","approved":false},
+    {"ml":"ഇനി ഞാൻ ചവിട്ടില്ല. നീ നോക്ക്.","en":"I won't brake now. You look.","approved":false},
+    {"ml":"ഇത് എനിക്കാ. ഞാൻ പറയാൻ വൈകി.","en":"This one's mine. I told you late.","approved":false},
+    {"ml":"ഇറങ്ങി നോക്ക്. ആരും ചിരിക്കില്ല.","en":"Get down and look. Nobody will laugh.","approved":false},
+    {"ml":"ഞാനും രണ്ടു തവണ തോറ്റതാ.","en":"I failed twice too.","approved":false}
+  ]},
+  {"id":"sayippu","lines":[
+    {"en":"Entammo! Did I say that correctly?","approved":false},
+    {"en":"At home I keep right. Today my hands forgot.","approved":false},
+    {"en":"One umbrella and a half. Plenty, no?","approved":false},
+    {"en":"I heard the lorry before you! A good day.","approved":false},
+    {"en":"Please do not eat me. I am still parking.","approved":false},
+    {"en":"One minute, my friend. I will get down and see.","approved":false},
+    {"en":"I wrote it down. Now where is the notebook?","approved":false},
+    {"en":"You saw it first. May I copy?","approved":false},
+    {"en":"That card is mine. I accept it with tea.","approved":false},
+    {"ml":"ശരി, ഗുരോ.","en":"Yes, teacher.","approved":false}
+  ]},
+  {"id":"bittu","lines":[
+    {"hi":"अरे बाप रे!","en":"Oh my!","approved":false},
+    {"hi":"मुझे लगा वो रुकेगा।","en":"I thought he would stop.","approved":false},
+    {"hi":"एक बार और, प्लीज़।","en":"Once more, please.","approved":false},
+    {"hi":"Entammo... ठीक बोला?","en":"Did I say it right?","approved":false},
+    {"hi":"Horn बोला \"मैं हूँ\". बस इतना।","en":"The horn said \"I am here\". Only that.","approved":false},
+    {"hi":"हाथ हिलाया, मतलब?","en":"He waved, meaning what?","approved":false},
+    {"hi":"मैंने तो देखा ही नहीं।","en":"I did not even see.","approved":false},
+    {"hi":"तुम्हारा कार्ड हरा है! वाह!","en":"Your card is green! Wow!","approved":false},
+    {"hi":"गलती मेरी, चाय भी मेरी।","en":"My mistake, so my tea.","approved":false},
+    {"hi":"धीरे धीरे सीखेंगे।","en":"We'll learn slowly.","approved":false}
+  ]},
+  {"id":"lorry-owner","lines":[
+    {"ml":"രണ്ട് മിനിറ്റ്!","en":"Two minutes!","approved":false},
+    {"ml":"ഇത് അഞ്ചാമത്തെ ചായ.","en":"This is the fifth tea.","approved":false},
+    {"ml":"ഞാൻ മാറ്റാം... പോയോ?","en":"I'll move it... you've gone?","approved":false},
+    {"ml":"അയ്യോ, വെറുതെ എണീറ്റു.","en":"Ayyo, got up for nothing.","approved":false},
+    {"ml":"ലോറിക്കും വിശ്രമം വേണ്ടേ?","en":"Doesn't a lorry need rest too?","approved":false},
+    {"ml":"ഇരിക്ക്, ചായ കുടിച്ചിട്ട് പോകാം.","en":"Sit, go after tea.","approved":false},
+    {"ml":"താക്കോൽ എവിടെ വെച്ചു?","en":"Where did I put the key?","approved":false},
+    {"ml":"ഗ്ലാസ് തീരട്ടെ.","en":"Let the glass finish.","approved":false},
+    {"ml":"നിങ്ങൾ കാത്തുനിന്നല്ലോ, നന്ദി.","en":"You waited, thank you.","approved":false},
+    {"ml":"ദാ, ഇപ്പൊ മാറ്റി.","en":"There, moved it now.","approved":false}
+  ]},
+  {"id":"reckless-rider","lines":[
+    {"ml":"ചോറ് അടുപ്പത്താ!","en":"The rice is on the stove!","approved":false},
+    {"ml":"ഇന്ന് കറിയും അടുപ്പത്താ.","en":"Today the curry is too.","approved":false},
+    {"ml":"ഇപ്പൊ അടുക്കള മൊത്തം അടുപ്പത്താ.","en":"Now the whole kitchen is.","approved":false},
+    {"ml":"ഹെൽമെറ്റ് ഇതാ, ഇടുവാ.","en":"Here's the helmet, putting it on.","approved":false},
+    {"ml":"ശരിയാ, തെറ്റ് എന്റേതാ.","en":"True, my fault.","approved":false},
+    {"ml":"സോറി, സോറി.","en":"Sorry, sorry.","approved":false},
+    {"ml":"ഞാൻ കണ്ടില്ല, സത്യം.","en":"I didn't see, truly.","approved":false},
+    {"ml":"ഇനി പതുക്കെ.","en":"Slowly from now.","approved":false},
+    {"ml":"അമ്മോ, വല്ലാത്ത ബ്രേക്ക്!","en":"What a brake!","approved":false},
+    {"ml":"ചോറ് കരിഞ്ഞു. സാരമില്ല.","en":"The rice burnt. Never mind.","approved":false}
+  ]},
+  {"id":"bus-driver","lines":[
+    {"ml":"ശരിയാ, ആ തെറ്റ് എന്റേതാ.","en":"True, that was my mistake.","approved":false},
+    {"ml":"ഇവിടുന്ന് നിന്നെ കണ്ടില്ല.","en":"I couldn't see you from here.","approved":false},
+    {"ml":"ബസ്സ് പെട്ടെന്ന് നിൽക്കില്ല.","en":"A bus doesn't stop at once.","approved":false},
+    {"ml":"ഇടം തന്നതിന് നന്ദി.","en":"Thanks for the room.","approved":false},
+    {"ml":"എന്റമ്മോ, എന്റെ വെണ്ടയ്ക്ക!","en":"My okra!, a passenger's bag","approved":false},
+    {"ml":"ഞാൻ ഹോൺ അടിച്ചു, നോക്കി പറഞ്ഞില്ല.","en":"I honked but never looked.","approved":false},
+    {"ml":"താങ്ക്സ്, മോനേ/മോളേ.","en":"Thanks, child.","approved":false},
+    {"ml":"അങ്ങനെ വേണം.","en":"That's the way.","approved":false},
+    {"ml":"ഇത്തവണ ഞാൻ കാത്തു, കണ്ടോ?","en":"This time I waited, see?","approved":false},
+    {"ml":"പച്ച കാർഡ് എനിക്കോ?","en":"A green card, for me?","approved":false}
+  ]},
+  {"id":"ammachi","lines":[
+    {"ml":"എന്റെ അച്ചാർ!","en":"My pickle!","approved":false},
+    {"ml":"ഒരു തുള്ളി പോയില്ല!","en":"Not one drop lost!","approved":false},
+    {"ml":"അച്ചാർ പോട്ടെ, ആള് പ്രധാനം.","en":"Forget pickle, people matter.","approved":false},
+    {"ml":"ബ്രേക്ക് ചവിട്ടിയത് നന്നായി.","en":"Good that you braked.","approved":false},
+    {"ml":"മോനേ/മോളേ, ധൃതി എന്തിനാ?","en":"Child, why the hurry?","approved":false},
+    {"ml":"ഒരു മാങ്ങ സ്റ്റിക്കർ, എടുത്തോ.","en":"A mango sticker, take it.","approved":false},
+    {"ml":"സാരി രക്ഷപ്പെട്ടു.","en":"My saree survived.","approved":false},
+    {"ml":"നേരത്തെ നോക്കിയാൽ ഭരണി അനങ്ങില്ല.","en":"Look early and the jar stays still.","approved":false},
+    {"ml":"ഇനി ഭരണി നിറയ്ക്കാം.","en":"Now I can fill the jar.","approved":false},
+    {"ml":"ഞാനും പണ്ട് പഠിച്ചതാ.","en":"I learned once too.","approved":false}
+  ]},
+  {"id":"conductor","lines":[
+    {"ml":"ടിങ് ടിങ്!","en":"Ding ding!","approved":false},
+    {"ml":"സ്റ്റോപ്പ് എത്തി, സ്റ്റോപ്പ്!","en":"Our stop!","approved":false},
+    {"ml":"ചില്ലറ ഉണ്ടോ?","en":"Got change?","approved":false},
+    {"ml":"മൂന്ന് സ്റ്റാർ, ഫുൾ ലോഡ്!","en":"Three stars, full load!","approved":false},
+    {"ml":"കാത്തിരിക്ക്, കാത്തിരിക്ക്.","en":"Wait, wait.","approved":false},
+    {"ml":"വണ്ടി നിന്നു!","en":"The car stalled!","approved":false},
+    {"ml":"ഒന്നൂടെ, ഒന്നൂടെ!","en":"Once more!","approved":false},
+    {"ml":"ടിക്കറ്റ് വേണ്ട, ഇത് കാറാ.","en":"No ticket, this is a car.","approved":false},
+    {"ml":"അകത്തോട്ട് കേറി നിൽക്ക്... ആരുമില്ലല്ലോ.","en":"Move inside... nobody there.","approved":false},
+    {"ml":"പിന്നേം വന്നോ? ടിങ്!","en":"Back again? Ding!","approved":false}
+  ]},
+  {"id":"ammavan","lines":[
+    {"ml":"വാ... വാ... വാ...","en":"Come... come... come...","approved":false},
+    {"ml":"ഞാൻ ചായ കുടിക്കുവായിരുന്നു.","en":"I was having tea.","approved":false},
+    {"ml":"എന്റമ്മോ, നിർത്തിയോ? നന്നായി.","en":"You stopped? Good.","approved":false},
+    {"ml":"സമയം ഉണ്ട്.","en":"There is time.","approved":false},
+    {"ml":"ഞാൻ ഉറങ്ങിയിട്ടില്ല, കണ്ണടച്ചതാ.","en":"Not asleep, eyes shut.","approved":false},
+    {"ml":"ഇതാണോ പ്ലാൻ?","en":"Was this the plan?","approved":false},
+    {"ml":"എങ്ങനെയുണ്ടായിരുന്നു?","en":"How was that?","approved":false},
+    {"ml":"പതുക്കെ മതി. ചായ തണുത്തോട്ടെ.","en":"Slowly. Let the tea cool.","approved":false},
+    {"ml":"ശരി.","en":"Correct.","approved":false},
+    {"ml":"നാളെയും വരാം.","en":"I can come tomorrow too.","approved":false}
+  ]}
+]

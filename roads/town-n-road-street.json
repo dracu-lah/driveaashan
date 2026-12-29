@@ -1,0 +1,1 @@
+{"schema":1,"id":"town-n-road-street","blockers":[{"id":"town-n-road-left0","type":"wall","piece":"town-n-road","from":2,"to":378,"side":"left","back":1.35,"height":1.2},{"id":"town-n-road-right0","type":"wall","piece":"town-n-road","from":2,"to":378,"side":"right","back":1.65,"height":1.2}]}

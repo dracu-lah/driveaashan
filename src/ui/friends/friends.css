@@ -1,0 +1,319 @@
+.vd-ui .screen-friends .screen-body {
+  padding-top: 10px;
+}
+
+.vd-ui .screen-friends .screen-actions {
+  flex-wrap: wrap;
+  gap: 8px;
+
+  .btn:first-child {
+    margin-inline-end: auto;
+  }
+}
+
+.friend-line,
+.friend-input {
+  max-width: 560px;
+  margin: 0 auto 8px !important;
+  text-align: center;
+}
+
+.friend-input {
+  display: block;
+
+  textarea {
+    box-sizing: border-box;
+    width: 100%;
+    font: inherit;
+    user-select: text;
+  }
+}
+
+.screen .friend-picks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 8px;
+  max-width: 560px;
+  margin: 0 auto 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.vd-ui .btn.friend-pick {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  min-height: 64px;
+
+  &[aria-pressed='true'] {
+    outline: 3px solid var(--ink);
+  }
+}
+
+.vd-ui .btn.friend-hold {
+  touch-action: none;
+  user-select: none;
+
+  &.holding {
+    filter: brightness(0.85);
+  }
+}
+
+.friend-plan {
+  max-width: 560px;
+  margin: 0 auto 8px;
+
+  > svg {
+    display: block;
+    width: 100%;
+    max-height: 190px;
+  }
+
+  figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 16px;
+
+    svg {
+      width: 40px;
+      margin-inline-end: 6px;
+      vertical-align: middle;
+    }
+  }
+}
+
+.plan-solid {
+  fill: var(--muted);
+}
+
+.plan-bay {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 0.15;
+}
+
+.plan-way {
+  fill: none;
+  stroke-width: 0.3;
+}
+
+figcaption .plan-way {
+  stroke-width: 3;
+}
+
+.plan-way-0 {
+  stroke: #1b6ca8;
+}
+
+.plan-way-1 {
+  stroke: #b23a48;
+  stroke-dasharray: 1.2 0.6;
+}
+
+.plan-way-2 {
+  stroke: #2f7d4a;
+  stroke-dasharray: 0.3 0.45;
+}
+
+.plan-way-3 {
+  stroke: #6b4a9b;
+  stroke-dasharray: 1.6 0.4 0.3 0.4;
+}
+
+figcaption .plan-way-1 {
+  stroke-dasharray: 12 6;
+}
+
+figcaption .plan-way-2 {
+  stroke-dasharray: 3 4;
+}
+
+figcaption .plan-way-3 {
+  stroke-dasharray: 16 4 3 4;
+}
+
+.plan-end {
+  stroke-dasharray: none;
+  stroke-width: 0.25;
+  fill: none;
+}
+
+.friend-follow {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.plan-car {
+  fill-opacity: 0.25;
+  stroke-width: 0.12;
+}
+
+.plan-car.plan-way-0 {
+  fill: #1b6ca8;
+}
+
+.plan-car.plan-way-1 {
+  fill: #b23a48;
+}
+
+.plan-place {
+  font-size: 2.6px;
+  font-weight: 700;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: var(--paper);
+  stroke-width: 0.5;
+}
+
+.plan-place.plan-way-0 {
+  fill: #1b6ca8;
+}
+
+.plan-place.plan-way-1 {
+  fill: #b23a48;
+}
+
+.friend-qr {
+  display: block;
+  width: min(240px, 100%);
+  margin: 0 auto 8px;
+  background: #fff;
+}
+
+.friend-table {
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  /* Long names and row words break inside the card. */
+  table-layout: fixed;
+  overflow-wrap: anywhere;
+
+  thead th:first-child {
+    width: 34%;
+  }
+
+  th,
+  td {
+    padding: 3px 6px;
+    border-bottom: 1px solid var(--muted);
+    text-align: center;
+  }
+
+  tbody th {
+    text-align: start;
+  }
+}
+
+.friend-stop {
+  position: fixed;
+  top: calc(8px + env(safe-area-inset-top));
+  left: 50%;
+  translate: -50% 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: max-content;
+  max-width: min(320px, 56vw);
+  pointer-events: none;
+
+  .btn {
+    pointer-events: auto;
+  }
+
+  p {
+    margin: 0;
+    padding: 2px 10px;
+    border-radius: var(--round-l);
+    background: rgb(255 244 220 / 95%);
+    font: var(--label);
+    text-align: center;
+  }
+}
+
+/* Lying, Pause stands in the top row left of the middle: the column starts clear of it. */
+@media (orientation: landscape) {
+  .friend-stop {
+    left: calc(50% - 72px);
+    translate: none;
+    align-items: flex-start;
+    max-width: min(280px, 44vw);
+  }
+}
+
+/* The drawing comes before the words and buttons of an upright screen. */
+@media (orientation: portrait) {
+  .friend-cols:has(.friend-side) {
+    display: flex;
+    flex-direction: column;
+
+    .friend-side {
+      order: -1;
+    }
+  }
+}
+
+.friend-winner {
+  max-width: 560px;
+  margin: 0 auto 8px;
+  padding: 10px 14px;
+  border: var(--edge) solid var(--ink);
+  border-radius: var(--round-l);
+  background: var(--paper);
+  font: var(--heading);
+  text-align: center;
+}
+
+/* A modal card leaves it dead, so it is not drawn. */
+body:has(dialog:modal) .friend-stop {
+  display: none;
+}
+
+/* A short screen: the picture stands beside the words, clear of the buttons. */
+@media (height <= 440px) and (orientation: landscape) {
+  .friend-cols > div:empty {
+    display: none;
+  }
+
+  .friend-cols:has(.friend-side) {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+
+    > div {
+      flex: 1;
+      min-width: 0;
+    }
+  }
+
+  /* A table needs more of the width than its picture. */
+  .friend-cols:has(.friend-table) > .friend-side {
+    flex: 0 0 34%;
+  }
+
+  .friend-plan > svg {
+    max-height: 140px;
+  }
+
+  .friend-qr {
+    width: min(100%, 100dvh - 160px);
+  }
+}
+
+/* Six bays in two rows, clear of the buttons. */
+@media (height <= 440px) and (orientation: landscape) {
+  .screen .friend-picks {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 720px;
+    gap: 6px;
+  }
+
+  .vd-ui .btn.friend-pick {
+    min-height: 56px;
+  }
+}

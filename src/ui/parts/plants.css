@@ -1,0 +1,7 @@
+:is(.land, .dressing) .shade { fill: rgb(47 107 77 / 28%); }
+:is(.land, .dressing) .bush-low { fill: #4f9a5c; }
+:is(.land, .dressing) .bush { fill: #6db863; }
+:is(.land, .dressing) .bush-lit { fill: #a4d870; }
+:is(.land, .dressing) .trunk { fill: none; stroke: #94694a; stroke-width: 5; stroke-linecap: round; }
+:is(.land, .dressing) .frond { fill: #3f8f58; }
+:is(.land, .dressing) .frond-lit { fill: #7cc262; }

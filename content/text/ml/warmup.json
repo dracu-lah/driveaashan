@@ -1,0 +1,21 @@
+{
+  "drive.warmup_title": {"text": "ചായവണ്ടിയുടെ അടുത്ത് നിർത്തൂ", "mark": "unconfirmed", "approved": false},
+  "drive.touch_to_start": {"text": "ഓടിക്കാൻ ഒരു ബട്ടൺ തൊടൂ.", "kind": "hint", "short": "തൊട്ട് തുടങ്ങൂ.", "mark": "unconfirmed", "approved": false},
+  "drive.press_to_go": {"text": "മുന്നോട്ട് പോകാൻ ഗ്യാസ് അമർത്തിപ്പിടിക്കൂ.", "kind": "hint", "short": "ഗ്യാസ് ചവിട്ടൂ.", "mark": "unconfirmed", "approved": false},
+  "drive.slide_to_steer": {"text": "വിരൽ നീക്കി തിരിക്കൂ.", "kind": "hint", "short": "നീക്കി തിരിക്കൂ.", "mark": "unconfirmed", "approved": false},
+  "drive.turn_to_steer": {"text": "വളയം തിരിക്കൂ.", "kind": "hint", "short": "വളയം തിരിക്കൂ.", "mark": "unconfirmed", "approved": false},
+  "drive.now_brake": {"text": "ബ്രേക്ക് ചവിട്ടി കള്ളിയിൽ നിർത്തൂ.", "kind": "hint", "short": "കള്ളിയിൽ നിർത്തൂ.", "mark": "unconfirmed", "approved": false},
+  "drive.nice_stop": {"text": "നന്നായി നിർത്തി.", "kind": "hint", "short": "നന്നായി.", "mark": "unconfirmed", "approved": false},
+  "drive.bit_far": {"text": "അല്പം കൂടിപ്പോയി. അടുത്ത തവണ കുറച്ചുകൂടി നേരത്തേ ബ്രേക്ക് ചവിട്ടൂ.", "kind": "hint", "short": "അല്പം കൂടി.", "mark": "unconfirmed", "approved": false},
+  "road.right_half": {"text": "നിങ്ങൾ എതിരെ വരുന്നവരുടെ വശത്തായിരുന്നു.", "mark": "unconfirmed", "approved": false},
+  "road.keep_left": {"text": "ഇടത്തോട്ട് ചേർന്ന് പോകൂ.", "mark": "unconfirmed", "approved": false},
+  "drive.keys": {"text": "{go} മുന്നോട്ട്, {brake} ബ്രേക്ക്, {left}, {right} തിരിക്കാൻ.", "kind": "hint", "short": "{go} അമർത്തൂ.", "mark": "unconfirmed", "approved": false},
+  "drive.keys_manual": {"text": "{clutch} പിടിച്ച് {up}, പിന്നെ {go}. {clutch} വിടൂ. {brake} ബ്രേക്ക്.", "kind": "hint", "short": "{clutch}, {up}, {go}.", "mark": "unconfirmed", "approved": false},
+  "drive.keys_steer": {"text": "{left}, {right} തിരിക്കാൻ.", "kind": "hint", "short": "{left}, {right} തിരിക്കാൻ.", "mark": "unconfirmed", "approved": false},
+  "drive.rolling": {"text": "വണ്ടി ഓടുന്നുണ്ട്. തുടരാൻ ഗ്യാസ് അമർത്തൂ.", "kind": "hint", "short": "ഗ്യാസ് അമർത്തൂ.", "mark": "unconfirmed", "approved": false},
+  "drive.drive_on": {"text": "നന്നായി. ഇനി മുന്നോട്ട് പോകൂ.", "kind": "hint", "short": "പോകാം.", "mark": "unconfirmed", "approved": false},
+  "drive.stalled_stop": {"text": "നിർത്തി, പക്ഷേ എൻജിൻ ഓഫായി. നിൽക്കും മുമ്പ് ക്ലച്ച് ചവിട്ടൂ.", "kind": "hint", "short": "എൻജിൻ ഓഫായി.", "mark": "unconfirmed", "approved": false},
+  "drive.stop_here": {"text": "കള്ളിയിൽ നിർത്തൂ.", "kind": "hint", "short": "നിർത്തൂ.", "mark": "unconfirmed", "approved": false},
+  "drive.more_forward": {"text": "കുറച്ചുകൂടി മുന്നോട്ട്, കള്ളിയിലേക്ക് പോകൂ.", "kind": "hint", "short": "കുറച്ചുകൂടി മുന്നോട്ട്.", "mark": "unconfirmed", "approved": false},
+  "drive.box_ahead": {"text": "മുന്നിലെ കള്ളിയിൽ നിർത്തൂ.", "kind": "hint", "short": "കള്ളിയിൽ നിർത്തൂ.", "mark": "unconfirmed", "approved": false}
+}

@@ -1,0 +1,155 @@
+{
+  "roads": {
+    "town-x-stem": {
+      "seed": 3
+    },
+    "town-x1-w": {
+      "seed": 5
+    },
+    "town-x1-e": {
+      "seed": 7
+    },
+    "town-x1-n": {
+      "seed": 9
+    },
+    "town-x2-w": {
+      "seed": 11
+    },
+    "town-x2-e": {
+      "seed": 13
+    },
+    "town-x2-n": {
+      "seed": 15
+    }
+  },
+  "paint": [
+    {
+      "piece": "town-x-stem",
+      "kind": "broken",
+      "from": 0,
+      "to": 67
+    },
+    {
+      "piece": "town-x-stem",
+      "kind": "solid",
+      "from": 68,
+      "to": 79
+    },
+    {
+      "piece": "town-x1-w",
+      "kind": "solid",
+      "from": 1,
+      "to": 12
+    },
+    {
+      "piece": "town-x1-w",
+      "kind": "broken",
+      "from": 13,
+      "to": 79
+    },
+    {
+      "piece": "town-x1-e",
+      "kind": "solid",
+      "from": 1,
+      "to": 12
+    },
+    {
+      "piece": "town-x1-e",
+      "kind": "broken",
+      "from": 13,
+      "to": 79
+    },
+    {
+      "piece": "town-x1-n",
+      "kind": "solid",
+      "from": 1,
+      "to": 12
+    },
+    {
+      "piece": "town-x1-n",
+      "kind": "broken",
+      "from": 13,
+      "to": 67
+    },
+    {
+      "piece": "town-x1-n",
+      "kind": "solid",
+      "from": 68,
+      "to": 79
+    },
+    {
+      "piece": "town-x2-w",
+      "kind": "solid",
+      "from": 1,
+      "to": 12
+    },
+    {
+      "piece": "town-x2-w",
+      "kind": "broken",
+      "from": 13,
+      "to": 79
+    },
+    {
+      "piece": "town-x2-e",
+      "kind": "solid",
+      "from": 1,
+      "to": 12
+    },
+    {
+      "piece": "town-x2-e",
+      "kind": "broken",
+      "from": 13,
+      "to": 79
+    },
+    {
+      "piece": "town-x2-n",
+      "kind": "solid",
+      "from": 1,
+      "to": 12
+    },
+    {
+      "piece": "town-x2-n",
+      "kind": "broken",
+      "from": 13,
+      "to": 79
+    }
+  ],
+  "street": [
+    {
+      "piece": "town-x-stem",
+      "kind": "teaStall",
+      "s": 40,
+      "side": "left"
+    },
+    {
+      "piece": "town-x-stem",
+      "kind": "wires",
+      "s": 30
+    },
+    {
+      "piece": "town-x1-n",
+      "kind": "shop",
+      "s": 30,
+      "side": "left",
+      "look": 0
+    },
+    {
+      "piece": "town-x1-n",
+      "kind": "shop",
+      "s": 46,
+      "side": "right",
+      "look": 2
+    },
+    {
+      "piece": "town-x1-n",
+      "kind": "wires",
+      "s": 36
+    },
+    {
+      "piece": "town-x2-n",
+      "kind": "busStop",
+      "s": 24,
+      "side": "left"
+    }
+  ]
+}

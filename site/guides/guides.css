@@ -1,0 +1,55 @@
+.guide {
+  .trail {
+    margin-bottom: 8px;
+    font-size: 1rem;
+  }
+
+  .from {
+    display: block;
+    margin-top: 4px;
+    color: var(--muted);
+    font-size: 0.875rem;
+    font-weight: 400;
+  }
+
+  table {
+    width: 100%;
+    margin-bottom: 16px;
+    border-collapse: collapse;
+    text-align: left;
+  }
+
+  th,
+  td {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--muted);
+    vertical-align: top;
+  }
+
+  th {
+    font-weight: 600;
+    text-align: left;
+  }
+
+  td {
+    width: 35%;
+    padding-left: 16px;
+    font-weight: 700;
+  }
+}
+
+.guide .signs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+  gap: 16px 8px;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+
+  img {
+    display: block;
+    width: 72px;
+    height: auto;
+    margin: 0 auto 8px;
+  }
+}

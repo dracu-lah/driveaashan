@@ -1,0 +1,33 @@
+{
+  "id": "conductor",
+  "name": "Bus conductor",
+  "who": "A conductor who runs the little car like a packed bus: bell, tickets, loose change.",
+  "sound": "Loud, fast and clipped, rising at the end. A spoken \"ting\" for the bell. Hardly any pause.",
+  "lines": [
+    {"event":"stall","file":"conductor-slip-1.ogg","maxSeconds":4.5,"restMinutes":30,"ml":"ടിങ്! എൻജിൻ കഴിഞ്ഞ സ്റ്റോപ്പിൽ ഇറങ്ങി!","meaning":"Ting! The engine got off at the last stop!","en":"Ting! The engine got off at the last stop!","approved":false},
+    {"event":"stall","file":"conductor-slip-2.ogg","maxSeconds":3,"restMinutes":30,"ml":"വണ്ടി നിന്നു! ചായ കുടിക്കാനുള്ളവർ വേഗം!","meaning":"We've stopped! Anyone for tea, be quick!","en":"We stopped! Tea, anyone? Be quick!","approved":false},
+    {"event":"stall","file":"conductor-slip-3.ogg","maxSeconds":4,"restMinutes":30,"ml":"ആ ശബ്ദത്തിന് ടിക്കറ്റില്ല! ഇറക്കിവിട്!","meaning":"That noise has no ticket! Put it off!","en":"That noise has no ticket! Off it goes!","approved":false},
+    {"event":"stall","file":"conductor-slip-4.ogg","maxSeconds":3,"restMinutes":30,"ml":"ഒന്നുമില്ല, ഒന്നുമില്ല... വണ്ടി ഒന്ന് തുമ്മിയതാ!","meaning":"Nothing, nothing... the bus just sneezed!","en":"Nothing, nothing. She only sneezed!","approved":false},
+    {"event":"stall","file":"conductor-slip-5.ogg","maxSeconds":3.5,"restMinutes":30,"ml":"ആ ഗിയർ നമ്മുടെ റൂട്ടിലില്ല!","meaning":"That gear is not on our route!","en":"That gear is not on our route!","approved":false},
+    {"event":"wait","file":"conductor-wait-1.ogg","maxSeconds":3.5,"restMinutes":20,"ml":"കാത്തുനിന്നു! ചില്ലറ തരുന്ന ആളെപ്പോലെ അപൂർവം!","meaning":"You waited! As rare as a passenger with exact change!","en":"You waited! Rare as exact change!","approved":false},
+    {"event":"wait","file":"conductor-wait-2.ogg","maxSeconds":3,"restMinutes":20,"ml":"ഈ ക്ഷമയ്ക്ക് ഒരു ഫുൾ ടിക്കറ്റ് ഫ്രീ!","meaning":"This patience earns one full ticket free!","en":"That patience earns a free ticket!","approved":false},
+    {"event":"wait","file":"conductor-wait-3.ogg","maxSeconds":3.5,"restMinutes":20,"ml":"ഡബിൾ ബെല്ലടിക്കാൻ കൈ തരിക്കുന്നു... പക്ഷേ ഞാനും കാത്തു!","meaning":"My hand itches for the double bell... but I waited too!","en":"My bell hand itched. I waited too!","approved":false},
+    {"event":"wait","file":"conductor-wait-4.ogg","maxSeconds":3,"restMinutes":20,"ml":"സമയമുണ്ട്! ഞാൻ ബാക്കി എണ്ണിത്തീർന്നിട്ടില്ല!","meaning":"There's time! I haven't finished counting the change!","en":"Plenty of time! Still counting change!","approved":false},
+    {"event":"wait","file":"conductor-wait-5.ogg","maxSeconds":3,"restMinutes":20,"ml":"എന്തൊരു ശാന്തത... എന്റെ വിസിൽ ഉറങ്ങിപ്പോയി!","meaning":"Such calm... my whistle fell asleep!","en":"So calm, my whistle fell asleep!","approved":false},
+    {"event":"slow","file":"conductor-slow-1.ogg","maxSeconds":4,"restMinutes":20,"ml":"എന്ത് സ്മൂത്ത്! കമ്പിയിൽ പിടിക്കാതെ നിൽക്കാം!","meaning":"So smooth! You could stand without holding the rail!","en":"So smooth! No need to hold the rail!","approved":false},
+    {"event":"slow","file":"conductor-slow-2.ogg","maxSeconds":2.5,"restMinutes":20,"ml":"ഒരാളും മുന്നോട്ട് ആഞ്ഞില്ല! ചരിത്രം!","meaning":"Not one person lurched forward! History!","en":"Nobody lurched! This is history!","approved":false},
+    {"event":"slow","file":"conductor-slow-3.ogg","maxSeconds":3,"restMinutes":20,"ml":"ഈ ബ്രേക്കിന്റെ ഓർമ്മയ്ക്ക് ഒരു ടിക്കറ്റ് കീറുന്നു!","meaning":"Tearing off a ticket in memory of that braking!","en":"A souvenir ticket for that braking!","approved":false},
+    {"event":"slow","file":"conductor-slow-4.ogg","maxSeconds":3.5,"restMinutes":20,"ml":"ഒരു നാണയം പോലും ചാടിയില്ല! ചില്ലറ സേഫ്!","meaning":"Not one coin jumped! The change is safe!","en":"Not one coin jumped! Change is safe!","approved":false},
+    {"event":"park","file":"conductor-park-1.ogg","maxSeconds":3,"restMinutes":30,"ml":"കൃത്യം സ്റ്റോപ്പിൽ! ഇത് പതിവില്ലാത്തതാണല്ലോ!","meaning":"Exactly at the stop! Now that is unusual!","en":"Right on the stop! Most unusual!","approved":false},
+    {"event":"park","file":"conductor-park-2.ogg","maxSeconds":3.5,"restMinutes":30,"ml":"ഇറങ്ങാനുള്ളവർ ഇറങ്ങിക്കോ... പാർക്കിങ് കണ്ടിട്ട് ഇറങ്ങിക്കോ!","meaning":"Getting off? Get off... but admire the parking first!","en":"Getting off? Admire the parking first!","approved":false},
+    {"event":"park","file":"conductor-park-3.ogg","maxSeconds":3.5,"restMinutes":30,"ml":"ആ വര, ഈ ചക്രം, എന്താ ഒരു ചേർച്ച!","meaning":"That line, this wheel, what a match!","en":"That line, this wheel. What a match!","approved":false},
+    {"event":"park","file":"conductor-park-4.ogg","maxSeconds":4,"restMinutes":30,"ml":"ഇത്തിരി അങ്ങോട്ട് മാറി... നമ്മുടെ ബസ് എന്നും അങ്ങനെയാ!","meaning":"A little off... our bus is like that every day!","en":"A bit off. Our bus does that daily!","approved":false},
+    {"event":"stars","file":"conductor-stars-1.ogg","maxSeconds":3.5,"restMinutes":60,"ml":"നക്ഷത്രം കിട്ടി! ഇതിന് ബാക്കി ചില്ലറ തരാനില്ല!","meaning":"A star! I have no change to give for this!","en":"A star! Sorry, I can't make change!","approved":false},
+    {"event":"stars","file":"conductor-stars-2.ogg","maxSeconds":3.5,"restMinutes":60,"ml":"മൂന്നും കിട്ടി! ഡബിൾ ബെല്ലല്ല, ട്രിപ്പിൾ!","meaning":"All three! Not a double bell, a triple!","en":"All three! That is a triple bell!","approved":false},
+    {"event":"almost","file":"conductor-stars-3.ogg","maxSeconds":4,"restMinutes":60,"ml":"ഒരു നക്ഷത്രം സീറ്റിനടിയിൽ വീണു. അടുത്ത ട്രിപ്പിൽ നോക്കാം!","meaning":"One star fell under the seat. We'll look next trip!","en":"One star is under a seat. Next trip!","approved":false},
+    {"event":"stars","file":"conductor-stars-4.ogg","maxSeconds":3,"restMinutes":60,"ml":"ഇത് ഓർഡിനറി അല്ല, ഡീലക്സ് പ്രകടനം!","meaning":"Not ordinary class: a deluxe performance!","en":"Not Ordinary class. Pure Deluxe!","approved":false},
+    {"event":"return","file":"conductor-return-1.ogg","maxSeconds":4,"restMinutes":720,"ml":"തിരിച്ചെത്തി! സീറ്റിൽ ഞാൻ തൂവാല ഇട്ടുവെച്ചിരുന്നു!","meaning":"You are back! I had saved your seat with a towel!","en":"Back! I saved your seat with a towel!","approved":false},
+    {"event":"return","file":"conductor-return-2.ogg","maxSeconds":3.5,"restMinutes":720,"ml":"എവിടെയായിരുന്നു? രണ്ട് രൂപ ബാക്കി ഇപ്പോഴും എന്റെ കയ്യിലാ!","meaning":"Where were you? I still have your two rupees change!","en":"I still have your two rupees change!","approved":false},
+    {"event":"return","file":"conductor-return-3.ogg","maxSeconds":3,"restMinutes":720,"ml":"ടിങ് ടിങ്! നമ്മുടെ സ്ഥിരം ആള് കയറി!","meaning":"Ting ting! Our regular is aboard!","en":"Ting ting! Our regular is aboard!","approved":false}
+  ]
+}

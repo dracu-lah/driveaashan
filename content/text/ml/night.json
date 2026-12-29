@@ -1,0 +1,6 @@
+{
+  "hud.beam": {"text": "ഹെഡ്‌ലൈറ്റ്: ഡിപ്പ് അല്ലെങ്കിൽ ഹൈ", "mark": "unconfirmed", "approved": false},
+  "hud.beam_dip": {"text": "ഡിപ്പ്", "mark": "unconfirmed", "approved": false},
+  "hud.beam_high": {"text": "ഹൈ", "mark": "unconfirmed", "approved": false},
+  "settings.bright_night": {"text": "രാത്രി തെളിച്ചം കൂട്ടൂ", "mark": "unconfirmed", "approved": false}
+}

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "id": "clutch-4",
+  "title": "drill.4.title",
+  "errand": "drill.4.errand",
+  "cargo": "none",
+  "roads": [
+    "drill-hill"
+  ],
+  "profile": {
+    "drill-hill": {
+      "width": 5.5,
+      "grade": [
+        [
+          0,
+          10
+        ]
+      ]
+    }
+  },
+  "blockers": [],
+  "props": [],
+  "defaults": {
+    "vehicle": "small",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1.0,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 2
+    }
+  },
+  "drill": {
+    "goal": "climb",
+    "metres": 40,
+    "handbrake": [
+      "A"
+    ]
+  },
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "drill-hill"
+        }
+      ],
+      "start": {
+        "piece": "drill-hill",
+        "s": 30,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "drill-hill",
+        "s": 30,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0
+          },
+          "do": [
+            {
+              "hint": "drill.4.start"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "alone",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "behind",
+              "type": "car",
+              "heading": "same",
+              "t": -1.2,
+              "parkedAt": {
+                "piece": "drill-hill",
+                "s": 24
+              },
+              "after": "stopAndWait"
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "drill-hill",
+        "s": 100
+      }
+    }
+  ],
+  "rules": [],
+  "stars": {
+    "safe": {
+      "passes": [
+        "A"
+      ],
+      "rewinds": 0
+    },
+    "careful": []
+  }
+}

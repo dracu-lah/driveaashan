@@ -1,0 +1,82 @@
+.drill-panel {
+  position: absolute;
+  box-sizing: border-box;
+  top: calc(var(--t, 0px) + 64px);
+  right: var(--r, 8px);
+  width: 160px;
+  padding: 2px 6px;
+  font: 600 1rem/1.2 var(--font);
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--paper);
+  text-align: center;
+  pointer-events: auto;
+}
+
+.drill-panel[hidden] {
+  display: none;
+}
+
+/* Upright the line is at the top: the gauge stands below it and the open mirrors,
+   on the edge away from the pedals, clear of the car. */
+@media (orientation: portrait) {
+  .drill-panel {
+    top: 296px;
+    right: auto;
+    left: var(--l, 12px);
+    width: 120px;
+  }
+
+  .vd-ui:has(.hud[data-hand='left']) .drill-panel {
+    right: var(--r, 12px);
+    left: auto;
+  }
+}
+
+/* Held sideways: under the line, inside the column of the look buttons, the horn and the sound labels. */
+@media (orientation: landscape) {
+  .drill-panel {
+    top: calc(var(--t, 0px) + 150px);
+    right: calc(var(--r, 8px) + 108px);
+  }
+
+  .vd-ui:has(.hud[data-hand='left']) .drill-panel {
+    right: auto;
+    left: calc(var(--l, 8px) + 108px);
+  }
+}
+
+.drill-panel p {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  white-space: pre-line;
+}
+
+.drill-panel p:empty {
+  display: none;
+}
+
+/* Rolling, with nothing to count. */
+.drill-panel:not(:has(p:not(:empty), .clutch-plates:not([hidden]))) {
+  visibility: hidden;
+}
+
+/* Done: over "Carry on", which stands in the lower right corner. */
+.drill-actions {
+  position: absolute;
+  right: 16px;
+  bottom: 80px;
+  display: flex;
+  gap: 8px;
+}
+
+.vd-ui .drill-actions .btn {
+  min-height: 48px;
+  padding: 2px 14px 5px;
+  font-size: 1.125rem;
+}
+
+/* The knob is not in the list of hidden controls, so it is put away here. */
+.vd-ui:has(.drill-actions) .hud-knob {
+  display: none;
+}

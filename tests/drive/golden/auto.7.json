@@ -1,0 +1,10 @@
+{
+  "A/waiting/pilot": "8843493e rewind 44.5s 67.6m 4 rewinds",
+  "A/waiting/auto": "55130510 done 29.8s 109.9m 0 rewinds",
+  "B/loaded/pilot": "f1c2d374 done 38.1s 197.3m 0 rewinds",
+  "B/loaded/auto": "fdc4667d done 33.4s 197.3m 0 rewinds",
+  "C/riding/pilot": "ce5552a0 done 18.5s 150.0m 0 rewinds",
+  "C/riding/auto": "e6326339 done 29.6s 150.0m 0 rewinds",
+  "D/clear/pilot": "42e9ee05 done 14.9s 175.0m 0 rewinds",
+  "D/clear/auto": "da87ad68 done 14.8s 174.9m 0 rewinds"
+}

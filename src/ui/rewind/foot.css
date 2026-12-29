@@ -1,0 +1,23 @@
+.vd-ui .foot-mark {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.vd-ui .foot-mark .shoe {
+  fill: var(--action);
+}
+
+/* Lifted off the pedal, or down on it. */
+.vd-ui .foot-mark.lift .shoe {
+  translate: 0 -2px;
+}
+
+.vd-ui .foot-mark.brake .shoe {
+  translate: 0 4px;
+}

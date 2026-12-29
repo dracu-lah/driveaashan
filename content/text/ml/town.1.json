@@ -1,0 +1,15 @@
+{
+  "level.town_1.title": {"text": "ആദ്യത്തെ തിരിവ്", "mark": "unconfirmed", "approved": false},
+  "level.town_1.errand": {"text": "റോഡ് തീരുന്നിടത്ത് തിരിയുക.", "mark": "unconfirmed", "approved": false},
+  "town.kerb": {"text": "റോഡിൽ തന്നെ നിൽക്കുക. വളവ് ചുറ്റി പോകുക, മുകളിലൂടെ അല്ല.", "mark": "unconfirmed", "approved": false},
+  "town.made_brake": {"text": "അവർക്ക് നിങ്ങൾക്കായി ബ്രേക്ക് ചെയ്യേണ്ടി വന്നു. റോഡ് ഒഴിയുംവരെ കാത്തുനിൽക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 7(2), p. 18; the 2020 amendment is not checked", "approved": false},
+  "town.made_cycle_brake": {"text": "ഇടതുവശത്തെ സൈക്കിളിന് ബ്രേക്ക് ചെയ്യേണ്ടി വന്നു. ആദ്യം അത് പോകാൻ അനുവദിക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 8(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.stop_line": {"text": "റോഡ് ഒഴിഞ്ഞതായി തോന്നിയാലും വരയ്ക്ക് മുമ്പ് നിർത്തൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 7(1), p. 18; the 2020 amendment is not checked", "approved": false},
+  "town.slow_mouth": {"text": "റോഡ് ഒഴിഞ്ഞതായി തോന്നിയാലും കവലയ്ക്ക് മുമ്പ് വേഗം കുറയ്ക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 9(1), pp. 19-20; the 2020 amendment is not checked", "approved": false},
+  "town.signal_left": {"text": "തിരിയുന്നതിന് മുമ്പ് ഇടത്തേക്ക് സിഗ്നൽ ഇടൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 8(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.signal_slow": {"text": "ഇടത്തേക്ക് സിഗ്നൽ ഇടൂ. വേഗം 15-ലേക്ക് കുറയ്ക്കൂ.", "short": "സിഗ്നൽ. 15-ൽ പോകൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 8(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.look_sides": {"text": "വലത്, ഇടത്, വലത് നോക്കൂ. വഴി കൊടുക്കൂ.", "short": "ഇരുവശവും നോക്കൂ", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 7(2), p. 18; the 2020 amendment is not checked", "approved": false},
+  "town.left_cycle": {"text": "ഇടതുവശം നോക്കൂ. അവിടെ സൈക്കിൾ ഉണ്ടാകാം.", "short": "ഇടത് നോക്കൂ", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 8(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.wall_right": {"text": "വലതുവശത്ത് മതിൽ. നിർത്തൂ, എന്നിട്ട് നോക്കൂ.", "short": "നിർത്തി നോക്കൂ", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 7(1), p. 18; the 2020 amendment is not checked", "approved": false},
+  "level.town_1.limit": {"text": "ശരിക്കുള്ള കവലയിൽ തിരക്കും കാത്തുനിൽക്കാത്ത ഡ്രൈവർമാരും കൂടും. ഈ കവല സാങ്കൽപ്പികമാണ്.", "mark": "unconfirmed", "approved": false}
+}

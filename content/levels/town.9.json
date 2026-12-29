@@ -1,0 +1,472 @@
+{
+ "schema": 1,
+ "id": "town.9",
+ "title": "level.town_9.title",
+ "errand": "level.town_9.errand",
+ "cargo": "none",
+ "roads": [
+  "town-n-road"
+ ],
+ "unconfirmed": [
+  "Sizes of the road and its walls, the other traffic and the pothole are our own choice.",
+  "How far the beams reach, how much glare takes away, and the 34 km/h allowed on this road at night are our choice.",
+  "Regulation 31 of G.S.R. 634(E), 2017, is not checked against the 2020 amendment, so no line has a law mark. \"In good time\" is taken as 2 s.",
+  "What to do when dazzled is advice (instructor's question I5)."
+ ],
+ "potholes": [
+  {
+   "piece": "town-n-road",
+   "s": 130,
+   "t": -1.15,
+   "length": 1.4,
+   "width": 1,
+   "passes": [
+    "C"
+   ]
+  }
+ ],
+ "props": [],
+ "profile": {},
+ "blockers": [
+  {
+   "id": "town-n-road-left0",
+   "type": "wall",
+   "piece": "town-n-road",
+   "from": 2,
+   "to": 378,
+   "side": "left",
+   "back": 1.35,
+   "height": 1.2
+  },
+  {
+   "id": "town-n-road-right0",
+   "type": "wall",
+   "piece": "town-n-road",
+   "from": 2,
+   "to": 378,
+   "side": "right",
+   "back": 1.65,
+   "height": 1.2
+  }
+ ],
+ "defaults": {
+  "vehicle": "small",
+  "otherSpeedKmh": 20,
+  "otherDelay": 1,
+  "otherBrake": 3.5,
+  "vSafe": {
+   "delay": 1.5,
+   "brake": 3.5,
+   "share": 0.5,
+   "gap": 2
+  }
+ },
+ "vehicles": [
+  "small",
+  "larger",
+  "scooter",
+  "motorcycle",
+  "auto"
+ ],
+ "passes": [
+  {
+   "id": "A",
+   "prompted": true,
+   "path": [
+    {
+     "piece": "town-n-road"
+    }
+   ],
+   "start": {
+    "piece": "town-n-road",
+    "s": 20,
+    "t": -1,
+    "kmh": 15
+   },
+   "restart": {
+    "piece": "town-n-road",
+    "s": 100,
+    "t": -1,
+    "kmh": 10
+   },
+   "camera": [],
+   "beats": [
+    {
+     "when": {
+      "at": {
+       "piece": "town-n-road",
+       "s": 22
+      }
+     },
+     "do": [
+      {
+       "hint": "town.night_speed"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "town-n-road",
+       "s": 45
+      }
+     },
+     "do": [
+      {
+       "hint": "town.high_beam"
+      },
+      {
+       "glow": "beam"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "town-n-road",
+       "s": 125
+      }
+     },
+     "do": [
+      {
+       "send": "car",
+       "go": "passPlayer"
+      },
+      {
+       "hint": "town.dip"
+      },
+      {
+       "glow": "beam"
+      }
+     ]
+    },
+    {
+     "when": {
+      "above": 31
+     },
+     "do": [
+      {
+       "hint": "town.night_speed"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "car",
+     "weight": 3,
+     "light": "night",
+     "actors": [
+      {
+       "id": "car",
+       "type": "car",
+       "heading": "oncoming",
+       "t": -1.4,
+       "parkedAt": {
+        "piece": "town-n-road",
+        "s": 300
+       },
+       "speedKmh": 25,
+       "after": "passPlayer"
+      }
+     ]
+    },
+    {
+     "id": "nothing",
+     "weight": 1,
+     "light": "night",
+     "actors": []
+    }
+   ],
+   "end": {
+    "piece": "town-n-road",
+    "s": 340
+   }
+  },
+  {
+   "id": "B",
+   "prompted": true,
+   "path": [
+    {
+     "piece": "town-n-road"
+    }
+   ],
+   "start": {
+    "piece": "town-n-road",
+    "s": 20,
+    "t": -1,
+    "kmh": 15
+   },
+   "restart": {
+    "piece": "town-n-road",
+    "s": 130,
+    "t": -1,
+    "kmh": 10
+   },
+   "camera": [],
+   "beats": [
+    {
+     "when": {
+      "at": {
+       "piece": "town-n-road",
+       "s": 22
+      }
+     },
+     "do": [
+      {
+       "hint": "town.night_speed"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "town-n-road",
+       "s": 140
+      }
+     },
+     "do": [
+      {
+       "send": "car",
+       "go": "passPlayer"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "town-n-road",
+       "s": 165
+      }
+     },
+     "do": [
+      {
+       "hint": "town.dazzled"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "town-n-road",
+       "s": 222
+      }
+     },
+     "do": [
+      {
+       "send": "walker",
+       "go": "walkOn"
+      }
+     ]
+    },
+    {
+     "when": {
+      "above": 31
+     },
+     "do": [
+      {
+       "hint": "town.night_speed"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "glare",
+     "weight": 3,
+     "light": "night",
+     "actors": [
+      {
+       "id": "car",
+       "type": "car",
+       "heading": "oncoming",
+       "t": -1.4,
+       "parkedAt": {
+        "piece": "town-n-road",
+        "s": 320
+       },
+       "speedKmh": 25,
+       "after": "passPlayer",
+       "beam": "high"
+      },
+      {
+       "id": "walker",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "left",
+       "parkedAt": {
+        "piece": "town-n-road",
+        "s": 250
+       },
+       "speedKmh": 4,
+       "after": "walkOn"
+      }
+     ]
+    },
+    {
+     "id": "nothing",
+     "weight": 1,
+     "light": "night",
+     "actors": []
+    }
+   ],
+   "end": {
+    "piece": "town-n-road",
+    "s": 340
+   }
+  },
+  {
+   "id": "C",
+   "prompted": false,
+   "path": [
+    {
+     "piece": "town-n-road"
+    }
+   ],
+   "start": {
+    "piece": "town-n-road",
+    "s": 20,
+    "t": -1,
+    "kmh": 15
+   },
+   "restart": {
+    "piece": "town-n-road",
+    "s": 100,
+    "t": -1,
+    "kmh": 10
+   },
+   "camera": [],
+   "beats": [
+    {
+     "when": {
+      "at": {
+       "piece": "town-n-road",
+       "s": 235
+      }
+     },
+     "do": [
+      {
+       "send": "cycle",
+       "go": "passPlayer"
+      }
+     ]
+    },
+    {
+     "when": {
+      "above": 31
+     },
+     "do": [
+      {
+       "hint": "town.night_speed"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "dark",
+     "weight": 3,
+     "light": "night",
+     "actors": [
+      {
+       "id": "lorry",
+       "type": "lorry",
+       "heading": "same",
+       "t": -3.2,
+       "parkedAt": {
+        "piece": "town-n-road",
+        "s": 190
+       },
+       "after": "stopAndWait",
+       "beam": "none"
+      },
+      {
+       "id": "cycle",
+       "type": "cycle",
+       "heading": "same",
+       "t": -1.4,
+       "parkedAt": {
+        "piece": "town-n-road",
+        "s": 292
+       },
+       "speedKmh": 10,
+       "after": "passPlayer",
+       "beam": "none"
+      }
+     ]
+    },
+    {
+     "id": "nothing",
+     "weight": 1,
+     "light": "night",
+     "actors": []
+    }
+   ],
+   "end": {
+    "piece": "town-n-road",
+    "s": 340
+   }
+  }
+ ],
+ "rules": [
+  {
+   "type": "highBeamAtOthers",
+   "then": "rewind",
+   "text": "town.blinded"
+  },
+  {
+   "type": "zoneSpeed",
+   "kmh": 34,
+   "hold": 1,
+   "then": "rewind",
+   "text": "town.past_lights"
+  },
+  {
+   "type": "walkerNotGivenWay",
+   "piece": "town-n-road",
+   "from": 249,
+   "to": 251,
+   "then": "rewind",
+   "text": "town.night_walker",
+   "passes": [
+    "B"
+   ]
+  },
+  {
+   "type": "potholeSpeed",
+   "then": "note",
+   "text": "town.night_hole",
+   "passes": [
+    "C"
+   ]
+  },
+  {
+   "type": "offRoad",
+   "by": 0.2,
+   "then": "rewind",
+   "text": "town.night_edge"
+  },
+  {
+   "type": "contact",
+   "then": "rewind",
+   "text": "contact.generic"
+  }
+ ],
+ "stars": {
+  "safe": {
+   "passes": [
+    "C"
+   ],
+   "rewinds": 0
+  },
+  "careful": [
+   {
+    "type": "atMostVSafe"
+   },
+   {
+    "type": "noHornOveruse"
+   }
+  ],
+  "carefulAtLeast": 2
+ }
+}

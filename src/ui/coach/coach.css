@@ -1,0 +1,110 @@
+.vd-ui .screen-coach {
+  width: min(640px, 100%);
+  background: var(--paper);
+}
+
+.screen-coach .screen-body,
+.screen-coach-late .screen-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.screen-coach p,
+.screen-coach-late p {
+  margin: 0;
+}
+
+.screen-coach .signal,
+.screen-coach .note,
+.screen-coach-late .job,
+.screen-coach-late .next-time {
+  font-weight: 700;
+}
+
+/* A sheet at the foot, so the frozen road stays in sight. */
+.vd-ui .screen-coach-late {
+  width: min(720px, 100%);
+  height: fit-content;
+  max-height: 75dvh;
+  margin-bottom: 0;
+  border-radius: var(--round-l) var(--round-l) 0 0;
+  background: var(--paper);
+}
+
+.screen-coach-late::backdrop {
+  background: none;
+}
+
+.screen-coach .reasons,
+.screen-coach .choices {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.screen-coach .reason {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-height: 48px;
+  padding: 8px;
+  border: var(--edge) solid var(--night);
+  border-radius: var(--round-m);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+
+.screen-coach .reason[aria-pressed='true'] {
+  outline: 4px solid var(--teal);
+  outline-offset: -4px;
+}
+
+.reason-picture {
+  width: 100%;
+  max-height: 110px;
+}
+
+.reason-picture .road {
+  fill: #8b9096;
+}
+
+.reason-picture .ours {
+  fill: var(--teal);
+}
+
+.reason-picture .bank {
+  fill: #4f7d3a;
+}
+
+.reason-picture .hidden-road {
+  fill: var(--night);
+  opacity: 0.55;
+}
+
+.reason-picture .other {
+  fill: var(--night);
+}
+
+.reason-picture .other-line {
+  fill: none;
+  stroke: var(--night);
+  stroke-width: 3;
+}
+
+@media (orientation: portrait) {
+  .screen-coach .reasons,
+  .screen-coach .choices {
+    grid-template-columns: 1fr;
+  }
+
+  .screen-coach .reason {
+    flex-direction: row;
+  }
+
+  .screen-coach .reason .reason-picture {
+    width: 96px;
+  }
+}

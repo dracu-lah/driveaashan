@@ -1,0 +1,131 @@
+{
+  "road": "P02",
+  "paint": [
+    {"piece": "town-z-market", "kind": "broken", "from": 40, "to": 134, "passes": ["zebra"]},
+    {"piece": "town-z-market", "kind": "solid", "from": 134, "to": 147, "passes": ["zebra"]},
+    {"piece": "town-z-market", "kind": "zebra", "s": 150, "passes": ["zebra"]},
+    {"piece": "town-z-market", "kind": "solid", "from": 153, "to": 166, "passes": ["zebra"]},
+    {"piece": "town-z-market", "kind": "broken", "from": 167, "to": 250, "passes": ["zebra"]}
+  ],
+  "scenery": {
+    "seed": 22,
+    "poles": "right",
+    "houses": [
+      {"s": 18, "side": "left", "kind": "tiled", "paint": "plasterCream", "back": 4},
+      {"s": 46, "side": "left", "kind": "flat", "paint": "plasterBlue", "back": 5},
+      {"s": 72, "side": "left", "kind": "tiled", "paint": "plasterPink", "back": 6},
+      {"s": 134, "side": "left", "kind": "flat", "paint": "plasterGreen", "back": 1},
+      {"s": 143, "side": "left", "kind": "flat", "paint": "plasterCream", "back": 1},
+      {"s": 178, "side": "left", "kind": "tiled", "paint": "plasterBlue", "back": 4},
+      {"s": 236, "side": "left", "kind": "flat", "paint": "plasterPink", "back": 5},
+      {"s": 292, "side": "left", "kind": "tiled", "paint": "plasterGreen", "back": 4},
+      {"s": 346, "side": "left", "kind": "flat", "paint": "plasterCream", "back": 3},
+      {"s": 372, "side": "left", "kind": "tiled", "paint": "plasterBlue", "back": 5},
+      {"s": 428, "side": "left", "kind": "flat", "paint": "plasterPink", "back": 1},
+      {"s": 437, "side": "left", "kind": "flat", "paint": "plasterGreen", "back": 1},
+      {"s": 458, "side": "left", "kind": "tiled", "paint": "plasterCream", "back": 2},
+      {"s": 30, "side": "right", "kind": "flat", "paint": "plasterPink", "back": 5},
+      {"s": 60, "side": "right", "kind": "tiled", "paint": "plasterGreen", "back": 4},
+      {"s": 122, "side": "right", "kind": "tiled", "paint": "plasterCream", "back": 5},
+      {"s": 156, "side": "right", "kind": "flat", "paint": "plasterBlue", "back": 1},
+      {"s": 214, "side": "right", "kind": "tiled", "paint": "plasterPink", "back": 4},
+      {"s": 254, "side": "right", "kind": "flat", "paint": "plasterGreen", "back": 5},
+      {"s": 310, "side": "right", "kind": "flat", "paint": "plasterCream", "back": 1},
+      {"s": 319, "side": "right", "kind": "flat", "paint": "plasterBlue", "back": 1},
+      {"s": 360, "side": "right", "kind": "tiled", "paint": "plasterPink", "back": 5},
+      {"s": 408, "side": "right", "kind": "tiled", "paint": "plasterGreen", "back": 4},
+      {"s": 452, "side": "right", "kind": "flat", "paint": "plasterCream", "back": 2},
+      {"s": 470, "side": "right", "kind": "tiled", "paint": "plasterBlue", "back": 4}
+    ],
+    "clear": [
+      {"from": 100, "to": 121, "side": "left"},
+      {"from": 196, "to": 217, "side": "right"},
+      {"from": 334, "to": 355, "side": "right"},
+      {"from": 466, "to": 482, "side": "left"},
+      {"from": 90, "to": 100, "side": "left"}
+    ]
+  },
+  "landmarks": [
+    {
+      "kind": "busStop",
+      "s": 110,
+      "label": "busStop",
+      "side": "left",
+      "back": 1.6,
+      "toDriver": 12,
+      "unconfirmed": true,
+      "question": "Does this look right for a town edge?"
+    },
+    {
+      "kind": "teaStall",
+      "s": 206,
+      "label": "teaStall",
+      "side": "right",
+      "back": 2.6,
+      "toDriver": 30,
+      "unconfirmed": true,
+      "question": "Does this look right for a town edge?"
+    },
+    {
+      "kind": "busStop",
+      "s": 344,
+      "label": "busStop",
+      "side": "right",
+      "back": 1.6,
+      "toDriver": 12,
+      "unconfirmed": true,
+      "question": "Does this look right for a town edge?"
+    },
+    {
+      "kind": "teaStall",
+      "s": 478,
+      "label": "teaStall",
+      "side": "left",
+      "back": 2.6,
+      "toDriver": 35,
+      "unconfirmed": true,
+      "question": "Does this look right for a town edge?"
+    }
+  ],
+  "walkers": [
+    {"look": 1, "s": 34, "side": "left", "out": 2.6, "reach": 9},
+    {"look": 5, "s": 66, "side": "right", "out": 2.8, "reach": 8},
+    {"look": 3, "s": 104, "side": "left", "out": 3.2, "reach": 7},
+    {"look": 2, "s": 142, "side": "right", "out": 2.6, "reach": 10},
+    {"look": 4, "s": 184, "side": "left", "out": 2.8, "reach": 8},
+    {"look": 0, "s": 234, "side": "right", "out": 3, "reach": 9},
+    {"look": 1, "s": 282, "side": "left", "out": 2.6, "reach": 8},
+    {"look": 3, "s": 318, "side": "right", "out": 2.4, "reach": 7},
+    {"look": 5, "s": 366, "side": "left", "out": 2.8, "reach": 9},
+    {"look": 2, "s": 412, "side": "right", "out": 2.6, "reach": 8},
+    {"look": 4, "s": 440, "side": "left", "out": 2.4, "reach": 6}
+  ],
+  "stands": [
+    {"piece": "P02", "s": 24, "t": 6, "turn": 0, "type": "scooter"},
+    {"piece": "P02", "s": 40, "t": -5.4, "turn": 100, "type": "walker", "look": "umbrellaElder"},
+    {"piece": "P02", "s": 52, "t": 5.6, "turn": -90, "type": "animal"},
+    {"piece": "P02", "s": 84, "t": 6.2, "turn": 0, "type": "car"},
+    {"piece": "P02", "s": 118, "t": -5.6, "turn": 90, "type": "walker", "look": "headLoad"},
+    {"piece": "P02", "s": 128, "t": 5.6, "turn": 0, "type": "auto"},
+    {"piece": "P02", "s": 131, "t": 5.6, "turn": 0, "type": "auto"},
+    {"piece": "P02", "s": 150, "t": -5.2, "turn": 0, "type": "scooter"},
+    {"piece": "P02", "s": 152, "t": -5.2, "turn": 0, "type": "scooter"},
+    {"piece": "P02", "s": 166, "t": 6, "turn": -60, "type": "walker", "look": "phoneWalker"},
+    {"piece": "P02", "s": 196, "t": 5.8, "turn": 180, "type": "lorry", "look": "tipper"},
+    {"piece": "P02", "s": 206, "t": -5.2, "turn": 70, "type": "walker", "look": "umbrellaElder"},
+    {"piece": "P02", "s": 228, "t": 6.4, "turn": 30, "type": "animal", "look": "cow"},
+    {"piece": "P02", "s": 270, "t": -5.6, "turn": 0, "type": "auto", "look": "goodsAuto"},
+    {"piece": "P02", "s": 276, "t": 6, "turn": 0, "type": "walker", "look": "pushcart"},
+    {"piece": "P02", "s": 300, "t": -5.4, "turn": 90, "type": "walker", "look": "roadWorker"},
+    {"piece": "P02", "s": 330, "t": 6, "turn": 180, "type": "car"},
+    {"piece": "P02", "s": 352, "t": 5.4, "turn": 0, "type": "scooter"},
+    {"piece": "P02", "s": 386, "t": -6.2, "turn": 40, "type": "animal", "look": "cow"},
+    {"piece": "P02", "s": 396, "t": 5.8, "turn": -90, "type": "walker", "look": "phoneWalker"},
+    {"piece": "P02", "s": 420, "t": -5.4, "turn": 0, "type": "scooter"},
+    {"piece": "P02", "s": 424, "t": -5.4, "turn": 0, "type": "scooter"},
+    {"piece": "P02", "s": 444, "t": 6, "turn": 180, "type": "auto"},
+    {"piece": "P02", "s": 447, "t": 6, "turn": 180, "type": "auto"},
+    {"piece": "P02", "s": 462, "t": -5.6, "turn": 0, "type": "car"},
+    {"piece": "P02", "s": 468, "t": 5.6, "turn": -90, "type": "walker", "look": "headLoad"}
+  ]
+}

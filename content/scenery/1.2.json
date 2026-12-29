@@ -1,0 +1,104 @@
+{
+  "landmarks": "P16",
+  "roads": {
+    "P03": {
+      "seed": 12,
+      "poles": "right",
+      "houses": [
+        {
+          "s": 40,
+          "side": "right",
+          "kind": "tiled"
+        },
+        {
+          "s": 118,
+          "side": "left",
+          "kind": "flat",
+          "paint": "plasterGreen"
+        }
+      ]
+    },
+    "P03-b": {
+      "seed": 21,
+      "poles": "left",
+      "rev": true,
+      "houses": [
+        {
+          "s": 40,
+          "side": "right",
+          "kind": "flat",
+          "paint": "plasterBlue"
+        }
+      ]
+    },
+    "join-1.2": {
+      "seed": 18,
+      "poles": "right"
+    }
+  },
+  "paintedHumps": [
+    {
+      "piece": "P03",
+      "s": 90
+    },
+    {
+      "piece": "P03-b",
+      "s": 111.374
+    },
+    {
+      "piece": "P03-b",
+      "s": 86.374
+    }
+  ],
+  "school": {
+    "piece": "P03-b",
+    "rev": true,
+    "from": 40,
+    "to": 95,
+    "side": "left",
+    "fence": true,
+    "children": "standing behind the fence"
+  },
+  "scrapedRoad": [
+    {
+      "piece": "P03-b",
+      "rev": true,
+      "from": 143,
+      "to": 150
+    }
+  ],
+  "shade": [
+    {
+      "piece": "P03-b",
+      "rev": true,
+      "from": 110,
+      "to": 158,
+      "variants": [
+        "shade",
+        "scooter",
+        "low-sun"
+      ]
+    },
+    {
+      "piece": "P03-b",
+      "rev": true,
+      "from": 108,
+      "to": 124,
+      "variants": [
+        "shade-no-hump"
+      ]
+    },
+    {
+      "piece": "P03-b",
+      "rev": true,
+      "from": 136,
+      "to": 158,
+      "variants": [
+        "shade-no-hump"
+      ]
+    }
+  ],
+  "lowSun": [
+    "low-sun"
+  ]
+}

@@ -1,0 +1,1 @@
+{"schema":1,"id":"town-r-road-street","blockers":[{"id":"town-r-road-left0","type":"wall","piece":"town-r-road","from":2,"to":358,"side":"left","back":1.1,"height":1.2},{"id":"town-r-road-right0","type":"wall","piece":"town-r-road","from":2,"to":358,"side":"right","back":1.4,"height":1.2}],"crossings":[{"piece":"town-r-road","s":140},{"piece":"town-r-road","s":280}]}

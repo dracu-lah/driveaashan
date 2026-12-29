@@ -1,0 +1,837 @@
+{
+  "schema": 1,
+  "id": "bus.6",
+  "title": "level.bus_6.title",
+  "errand": "level.bus_6.errand",
+  "cargo": "none",
+  "roads": [
+    "heavy-hill"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [],
+  "defaults": {
+    "vehicle": "bus",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "bus"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "heavy-hill"
+        }
+      ],
+      "start": {
+        "piece": "heavy-hill",
+        "s": 100,
+        "t": -1.35,
+        "kmh": 15
+      },
+      "restart": {
+        "piece": "heavy-hill",
+        "s": 100,
+        "t": -1.35,
+        "kmh": 15
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "hint": "bus.uphill_first"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "heavy-hill",
+              "s": 105
+            }
+          },
+          "do": [
+            {
+              "send": "up",
+              "go": "passPlayer"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "heavy-hill",
+              "s": 120
+            }
+          },
+          "do": [
+            {
+              "hint": "bus.wait_here"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "meeting",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "van",
+              "type": "car",
+              "heading": "same",
+              "t": -2.2,
+              "parkedAt": {
+                "piece": "heavy-hill",
+                "s": 166
+              },
+              "after": "halt"
+            },
+            {
+              "id": "up",
+              "type": "lorry",
+              "heading": "oncoming",
+              "parkedAt": {
+                "piece": "heavy-hill",
+                "s": 220
+              },
+              "after": "passPlayer",
+              "speedKmh": 15
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "heavy-hill",
+        "s": 230
+      },
+      "limitKmh": 15
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "heavy-hill"
+        }
+      ],
+      "start": {
+        "piece": "heavy-hill",
+        "s": 260,
+        "t": -1.35,
+        "kmh": 15
+      },
+      "restart": {
+        "piece": "heavy-hill",
+        "s": 260,
+        "t": -1.35,
+        "kmh": 15
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "at": {
+              "piece": "heavy-hill",
+              "s": 265
+            }
+          },
+          "do": [
+            {
+              "send": "up",
+              "go": "passPlayer"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "meeting",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "van",
+              "type": "car",
+              "heading": "same",
+              "t": -2.2,
+              "parkedAt": {
+                "piece": "heavy-hill",
+                "s": 326
+              },
+              "after": "halt"
+            },
+            {
+              "id": "up",
+              "type": "lorry",
+              "heading": "oncoming",
+              "parkedAt": {
+                "piece": "heavy-hill",
+                "s": 380
+              },
+              "after": "passPlayer",
+              "speedKmh": 15
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "van",
+              "type": "car",
+              "heading": "same",
+              "t": -2.2,
+              "parkedAt": {
+                "piece": "heavy-hill",
+                "s": 326
+              },
+              "after": "halt"
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "heavy-hill",
+        "s": 390
+      },
+      "limitKmh": 15
+    }
+  ],
+  "rules": [
+    {
+      "type": "droveIntoNarrow",
+      "then": "note",
+      "text": "bus.wait_first",
+      "passes": [
+        "A"
+      ],
+      "piece": "heavy-hill",
+      "from": 138,
+      "to": 158
+    },
+    {
+      "type": "outsidePath",
+      "then": "note",
+      "text": "bus.touched",
+      "passes": [
+        "A"
+      ],
+      "piece": "heavy-hill",
+      "distance": 9,
+      "course": [
+        [
+          140,
+          -1.35
+        ],
+        [
+          141,
+          -1.35
+        ],
+        [
+          142,
+          -1.35
+        ],
+        [
+          143,
+          -1.35
+        ],
+        [
+          144,
+          -1.35
+        ],
+        [
+          145,
+          -1.35
+        ],
+        [
+          146,
+          -1.34
+        ],
+        [
+          147,
+          -1.3
+        ],
+        [
+          148,
+          -1.23
+        ],
+        [
+          149,
+          -1.15
+        ],
+        [
+          150,
+          -1.05
+        ],
+        [
+          151,
+          -0.94
+        ],
+        [
+          152,
+          -0.81
+        ],
+        [
+          153,
+          -0.68
+        ],
+        [
+          154,
+          -0.54
+        ],
+        [
+          155,
+          -0.41
+        ],
+        [
+          156,
+          -0.27
+        ],
+        [
+          157,
+          -0.14
+        ],
+        [
+          158,
+          -0.01
+        ],
+        [
+          159,
+          0.1
+        ],
+        [
+          160,
+          0.2
+        ],
+        [
+          161,
+          0.28
+        ],
+        [
+          162,
+          0.35
+        ],
+        [
+          163,
+          0.39
+        ],
+        [
+          164,
+          0.4
+        ],
+        [
+          165,
+          0.4
+        ],
+        [
+          166,
+          0.4
+        ],
+        [
+          167,
+          0.4
+        ],
+        [
+          168,
+          0.4
+        ],
+        [
+          169,
+          0.4
+        ],
+        [
+          170,
+          0.4
+        ],
+        [
+          171,
+          0.4
+        ],
+        [
+          172,
+          0.4
+        ],
+        [
+          173,
+          0.4
+        ],
+        [
+          174,
+          0.4
+        ],
+        [
+          175,
+          0.4
+        ],
+        [
+          176,
+          0.4
+        ],
+        [
+          177,
+          0.4
+        ],
+        [
+          178,
+          0.4
+        ],
+        [
+          179,
+          0.4
+        ],
+        [
+          180,
+          0.4
+        ],
+        [
+          181,
+          0.4
+        ],
+        [
+          182,
+          0.4
+        ],
+        [
+          183,
+          0.4
+        ],
+        [
+          184,
+          0.4
+        ],
+        [
+          185,
+          0.4
+        ],
+        [
+          186,
+          0.4
+        ],
+        [
+          187,
+          0.4
+        ],
+        [
+          188,
+          0.39
+        ],
+        [
+          189,
+          0.37
+        ],
+        [
+          190,
+          0.33
+        ],
+        [
+          191,
+          0.28
+        ],
+        [
+          192,
+          0.22
+        ],
+        [
+          193,
+          0.15
+        ],
+        [
+          194,
+          0.08
+        ],
+        [
+          195,
+          0
+        ],
+        [
+          196,
+          -0.08
+        ],
+        [
+          197,
+          -0.15
+        ],
+        [
+          198,
+          -0.22
+        ],
+        [
+          199,
+          -0.29
+        ],
+        [
+          200,
+          -0.35
+        ],
+        [
+          201,
+          -0.4
+        ],
+        [
+          202,
+          -0.44
+        ],
+        [
+          203,
+          -0.47
+        ],
+        [
+          204,
+          -0.48
+        ],
+        [
+          205,
+          -0.48
+        ]
+      ]
+    },
+    {
+      "type": "droveIntoNarrow",
+      "then": "note",
+      "text": "bus.wait_first",
+      "passes": [
+        "B"
+      ],
+      "piece": "heavy-hill",
+      "from": 298,
+      "to": 318
+    },
+    {
+      "type": "outsidePath",
+      "then": "note",
+      "text": "bus.touched",
+      "passes": [
+        "B"
+      ],
+      "piece": "heavy-hill",
+      "distance": 9,
+      "course": [
+        [
+          300,
+          -1.35
+        ],
+        [
+          301,
+          -1.35
+        ],
+        [
+          302,
+          -1.35
+        ],
+        [
+          303,
+          -1.35
+        ],
+        [
+          304,
+          -1.35
+        ],
+        [
+          305,
+          -1.35
+        ],
+        [
+          306,
+          -1.34
+        ],
+        [
+          307,
+          -1.3
+        ],
+        [
+          308,
+          -1.23
+        ],
+        [
+          309,
+          -1.15
+        ],
+        [
+          310,
+          -1.05
+        ],
+        [
+          311,
+          -0.94
+        ],
+        [
+          312,
+          -0.81
+        ],
+        [
+          313,
+          -0.68
+        ],
+        [
+          314,
+          -0.54
+        ],
+        [
+          315,
+          -0.41
+        ],
+        [
+          316,
+          -0.27
+        ],
+        [
+          317,
+          -0.14
+        ],
+        [
+          318,
+          -0.01
+        ],
+        [
+          319,
+          0.1
+        ],
+        [
+          320,
+          0.2
+        ],
+        [
+          321,
+          0.28
+        ],
+        [
+          322,
+          0.35
+        ],
+        [
+          323,
+          0.39
+        ],
+        [
+          324,
+          0.4
+        ],
+        [
+          325,
+          0.4
+        ],
+        [
+          326,
+          0.4
+        ],
+        [
+          327,
+          0.4
+        ],
+        [
+          328,
+          0.4
+        ],
+        [
+          329,
+          0.4
+        ],
+        [
+          330,
+          0.4
+        ],
+        [
+          331,
+          0.4
+        ],
+        [
+          332,
+          0.4
+        ],
+        [
+          333,
+          0.4
+        ],
+        [
+          334,
+          0.4
+        ],
+        [
+          335,
+          0.4
+        ],
+        [
+          336,
+          0.4
+        ],
+        [
+          337,
+          0.4
+        ],
+        [
+          338,
+          0.4
+        ],
+        [
+          339,
+          0.4
+        ],
+        [
+          340,
+          0.4
+        ],
+        [
+          341,
+          0.4
+        ],
+        [
+          342,
+          0.4
+        ],
+        [
+          343,
+          0.4
+        ],
+        [
+          344,
+          0.4
+        ],
+        [
+          345,
+          0.4
+        ],
+        [
+          346,
+          0.4
+        ],
+        [
+          347,
+          0.4
+        ],
+        [
+          348,
+          0.39
+        ],
+        [
+          349,
+          0.37
+        ],
+        [
+          350,
+          0.33
+        ],
+        [
+          351,
+          0.28
+        ],
+        [
+          352,
+          0.22
+        ],
+        [
+          353,
+          0.15
+        ],
+        [
+          354,
+          0.08
+        ],
+        [
+          355,
+          0
+        ],
+        [
+          356,
+          -0.08
+        ],
+        [
+          357,
+          -0.15
+        ],
+        [
+          358,
+          -0.22
+        ],
+        [
+          359,
+          -0.29
+        ],
+        [
+          360,
+          -0.35
+        ],
+        [
+          361,
+          -0.4
+        ],
+        [
+          362,
+          -0.44
+        ],
+        [
+          363,
+          -0.47
+        ],
+        [
+          364,
+          -0.48
+        ],
+        [
+          365,
+          -0.48
+        ]
+      ]
+    },
+    {
+      "type": "rightHalf",
+      "then": "note",
+      "text": "bus.keep_left_van",
+      "distance": 2
+    },
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "bus.touched_meet"
+    },
+    {
+      "type": "offRoad",
+      "then": "rewind",
+      "text": "bus.off_road",
+      "by": 0.2,
+      "backText": "bus.off_road_back"
+    },
+    {
+      "type": "noLook",
+      "then": "note",
+      "text": "bus.look_first",
+      "within": 8,
+      "looks": [
+        "leftMirror",
+        "rightMirror"
+      ]
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "speedAtMost",
+        "kmh": 25
+      },
+      {
+        "type": "noHarshBraking"
+      }
+    ]
+  }
+}

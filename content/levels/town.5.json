@@ -1,0 +1,915 @@
+{
+  "schema": 1,
+  "id": "town.5",
+  "title": "level.town_5.title",
+  "errand": "level.town_5.errand",
+  "cargo": "pressureCooker",
+  "roads": [
+    "town-l-stem",
+    "town-l1-e",
+    "town-l1-e-n",
+    "town-l1-e-s",
+    "town-l1-e-w",
+    "town-l1-n",
+    "town-l1-n-e",
+    "town-l1-n-s",
+    "town-l1-n-w",
+    "town-l1-s-e",
+    "town-l1-s-n",
+    "town-l1-s-w",
+    "town-l1-w",
+    "town-l1-w-e",
+    "town-l1-w-n",
+    "town-l1-w-s",
+    "town-l2-e",
+    "town-l2-e-n",
+    "town-l2-e-s",
+    "town-l2-e-w",
+    "town-l2-n",
+    "town-l2-n-e",
+    "town-l2-n-s",
+    "town-l2-n-w",
+    "town-l2-s-e",
+    "town-l2-s-n",
+    "town-l2-s-w",
+    "town-l2-w",
+    "town-l2-w-e",
+    "town-l2-w-n",
+    "town-l2-w-s",
+    "town-l3-e",
+    "town-l3-e-n",
+    "town-l3-e-s",
+    "town-l3-e-w",
+    "town-l3-n",
+    "town-l3-n-e",
+    "town-l3-n-s",
+    "town-l3-n-w",
+    "town-l3-s-e",
+    "town-l3-s-n",
+    "town-l3-s-w",
+    "town-l3-w",
+    "town-l3-w-e",
+    "town-l3-w-n",
+    "town-l3-w-s"
+  ],
+  "boxes": [
+    "town-l1-box",
+    "town-l2-box",
+    "town-l3-box"
+  ],
+  "unconfirmed": [
+    "Times of the lights, sizes of the junctions and the other traffic are our own choice.",
+    "A road user has been made to brake when it needs more than half of its full braking: the half is our choice.",
+    "Regulations 8(2) and 12(1) of G.S.R. 634(E), 2017, are not checked against the 2020 amendment, so no line has a law mark.",
+    "At amber one stops if there is room to stop gently: how much room is our choice.",
+    "A queue that leaves no room past the junction is our reading of 12(1): it is noted, not rewound."
+  ],
+  "blockers": [],
+  "props": [
+    {
+      "id": "signals1",
+      "type": "sign.signals",
+      "piece": "town-l-stem",
+      "s": 48,
+      "side": "left"
+    },
+    {
+      "id": "signals2",
+      "type": "sign.signals",
+      "piece": "town-l1-n",
+      "s": 48,
+      "side": "left"
+    },
+    {
+      "id": "signals3",
+      "type": "sign.signals",
+      "piece": "town-l2-e",
+      "s": 48,
+      "side": "left"
+    }
+  ],
+  "profile": {},
+  "defaults": {
+    "vehicle": "small",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1.0,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 2
+    }
+  },
+  "vehicles": [
+    "small",
+    "larger",
+    "scooter",
+    "motorcycle",
+    "auto"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "town-l-stem"
+        },
+        {
+          "piece": "town-l1-s-n"
+        },
+        {
+          "piece": "town-l1-n"
+        },
+        {
+          "piece": "town-l2-s-e"
+        },
+        {
+          "piece": "town-l2-e"
+        },
+        {
+          "piece": "town-l3-s-n"
+        },
+        {
+          "piece": "town-l3-n"
+        }
+      ],
+      "start": {
+        "piece": "town-l-stem",
+        "s": 20,
+        "t": -1.1,
+        "kmh": 15
+      },
+      "restart": {
+        "piece": "town-l-stem",
+        "s": 35,
+        "t": -1.1,
+        "kmh": 10
+      },
+      "restarts": [
+        {
+          "piece": "town-l1-n",
+          "s": 42,
+          "t": -1.1,
+          "kmh": 10
+        },
+        {
+          "piece": "town-l2-e",
+          "s": 42,
+          "t": -1.1,
+          "kmh": 10
+        }
+      ],
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "at": {
+              "piece": "town-l-stem",
+              "s": 30
+            }
+          },
+          "do": [
+            {
+              "hint": "town.stop_at_line"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "town-l-stem",
+              "s": 68
+            }
+          },
+          "do": [
+            {
+              "send": "cycle",
+              "go": "passPlayer"
+            }
+          ]
+        },
+        {
+          "when": {
+            "green": "s1",
+            "front": {
+              "piece": "town-l-stem",
+              "from": 60,
+              "to": 76
+            }
+          },
+          "do": [
+            {
+              "hint": "town.look_then_go"
+            },
+            {
+              "glow": "look"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "town-l1-n",
+              "s": 35
+            }
+          },
+          "do": [
+            {
+              "hint": "town.lane_right"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "busy",
+          "weight": 3,
+          "actors": [
+            {
+              "id": "cycle",
+              "type": "cycle",
+              "heading": "same",
+              "track": "across",
+              "order": "first",
+              "t": -1.5,
+              "parkedAt": {
+                "piece": "town-l1-w",
+                "rev": true,
+                "s": 60
+              },
+              "speedKmh": 7,
+              "after": "passPlayer"
+            }
+          ]
+        },
+        {
+          "id": "nothing",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "town-l3-n",
+        "s": 35
+      },
+      "lines": [
+        {
+          "id": "l1",
+          "at": {
+            "piece": "town-l-stem",
+            "s": 76
+          },
+          "kind": "signal",
+          "clear": {
+            "piece": "town-l1-n",
+            "s": 1
+          },
+          "lamp": "s1"
+        },
+        {
+          "id": "l2",
+          "at": {
+            "piece": "town-l1-n",
+            "s": 76
+          },
+          "kind": "signal",
+          "clear": {
+            "piece": "town-l2-e",
+            "s": 1
+          },
+          "lamp": "s2"
+        },
+        {
+          "id": "l3",
+          "at": {
+            "piece": "town-l2-e",
+            "s": 76
+          },
+          "kind": "signal",
+          "clear": {
+            "piece": "town-l3-n",
+            "s": 1
+          },
+          "lamp": "s3"
+        }
+      ],
+      "lamps": [
+        {
+          "id": "s1",
+          "kind": "signal",
+          "first": "red",
+          "change": {
+            "piece": "town-l-stem",
+            "s": 45
+          },
+          "steps": [
+            {
+              "state": "red",
+              "seconds": 13
+            },
+            {
+              "state": "green",
+              "seconds": 600
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "kind": "signal",
+          "first": "green",
+          "change": {
+            "piece": "town-l1-n",
+            "s": 50
+          },
+          "steps": [
+            {
+              "state": "green",
+              "seconds": 600
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "kind": "signal",
+          "first": "red",
+          "change": {
+            "piece": "town-l2-e",
+            "s": 50
+          },
+          "steps": [
+            {
+              "state": "red",
+              "seconds": 9
+            },
+            {
+              "state": "green",
+              "seconds": 600
+            }
+          ]
+        }
+      ],
+      "tracks": {
+        "across": [
+          {
+            "piece": "town-l1-w",
+            "rev": true
+          },
+          {
+            "piece": "town-l1-w-e"
+          },
+          {
+            "piece": "town-l1-e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "B",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "town-l-stem"
+        },
+        {
+          "piece": "town-l1-s-n"
+        },
+        {
+          "piece": "town-l1-n"
+        },
+        {
+          "piece": "town-l2-s-e"
+        },
+        {
+          "piece": "town-l2-e"
+        },
+        {
+          "piece": "town-l3-s-n"
+        },
+        {
+          "piece": "town-l3-n"
+        }
+      ],
+      "start": {
+        "piece": "town-l-stem",
+        "s": 20,
+        "t": -1.1,
+        "kmh": 15
+      },
+      "restart": {
+        "piece": "town-l-stem",
+        "s": 35,
+        "t": -1.1,
+        "kmh": 10
+      },
+      "restarts": [
+        {
+          "piece": "town-l1-n",
+          "s": 42,
+          "t": -1.1,
+          "kmh": 10
+        },
+        {
+          "piece": "town-l2-e",
+          "s": 42,
+          "t": -1.1,
+          "kmh": 10
+        }
+      ],
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "at": {
+              "piece": "town-l-stem",
+              "s": 30
+            }
+          },
+          "do": [
+            {
+              "hint": "town.green_look"
+            },
+            {
+              "glow": "look"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "town-l1-n",
+              "s": 30
+            }
+          },
+          "do": [
+            {
+              "hint": "town.lane_right"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "town-l1-n",
+              "s": 55
+            }
+          },
+          "do": [
+            {
+              "hint": "town.amber_stop"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "busy",
+          "weight": 3,
+          "actors": []
+        },
+        {
+          "id": "nothing",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "town-l3-n",
+        "s": 35
+      },
+      "lines": [
+        {
+          "id": "l1",
+          "at": {
+            "piece": "town-l-stem",
+            "s": 76
+          },
+          "kind": "signal",
+          "clear": {
+            "piece": "town-l1-n",
+            "s": 1
+          },
+          "lamp": "s1"
+        },
+        {
+          "id": "l2",
+          "at": {
+            "piece": "town-l1-n",
+            "s": 76
+          },
+          "kind": "signal",
+          "clear": {
+            "piece": "town-l2-e",
+            "s": 1
+          },
+          "lamp": "s2"
+        },
+        {
+          "id": "l3",
+          "at": {
+            "piece": "town-l2-e",
+            "s": 76
+          },
+          "kind": "signal",
+          "clear": {
+            "piece": "town-l3-n",
+            "s": 1
+          },
+          "lamp": "s3"
+        }
+      ],
+      "lamps": [
+        {
+          "id": "s1",
+          "kind": "signal",
+          "first": "green",
+          "change": {
+            "piece": "town-l-stem",
+            "s": 45
+          },
+          "steps": [
+            {
+              "state": "green",
+              "seconds": 600
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "kind": "signal",
+          "first": "green",
+          "change": {
+            "piece": "town-l1-n",
+            "s": 50
+          },
+          "steps": [
+            {
+              "state": "amber",
+              "seconds": 3
+            },
+            {
+              "state": "red",
+              "seconds": 8
+            },
+            {
+              "state": "green",
+              "seconds": 600
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "kind": "signal",
+          "first": "green",
+          "change": {
+            "piece": "town-l2-e",
+            "s": 50
+          },
+          "steps": [
+            {
+              "state": "green",
+              "seconds": 600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "town-l-stem"
+        },
+        {
+          "piece": "town-l1-s-n"
+        },
+        {
+          "piece": "town-l1-n"
+        },
+        {
+          "piece": "town-l2-s-e"
+        },
+        {
+          "piece": "town-l2-e"
+        },
+        {
+          "piece": "town-l3-s-n"
+        },
+        {
+          "piece": "town-l3-n"
+        }
+      ],
+      "start": {
+        "piece": "town-l-stem",
+        "s": 20,
+        "t": -1.1,
+        "kmh": 15
+      },
+      "restart": {
+        "piece": "town-l-stem",
+        "s": 35,
+        "t": -1.1,
+        "kmh": 10
+      },
+      "restarts": [
+        {
+          "piece": "town-l1-n",
+          "s": 42,
+          "t": -1.1,
+          "kmh": 10
+        },
+        {
+          "piece": "town-l2-e",
+          "s": 42,
+          "t": -1.1,
+          "kmh": 10
+        }
+      ],
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "stopped": 3,
+            "front": {
+              "piece": "town-l2-e",
+              "from": 68,
+              "to": 77
+            }
+          },
+          "do": [
+            {
+              "send": "queue1",
+              "go": "walkOn"
+            },
+            {
+              "send": "queue2",
+              "go": "walkOn"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stopped": 6,
+            "front": {
+              "piece": "town-l3-s-n",
+              "from": 0,
+              "to": 18
+            }
+          },
+          "do": [
+            {
+              "send": "queue1",
+              "go": "walkOn"
+            },
+            {
+              "send": "queue2",
+              "go": "walkOn"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "busy",
+          "weight": 3,
+          "actors": [
+            {
+              "id": "queue1",
+              "type": "auto",
+              "heading": "same",
+              "t": -1.1,
+              "parkedAt": {
+                "piece": "town-l3-n",
+                "s": 2
+              },
+              "speedKmh": 15,
+              "after": "stopAndWait"
+            },
+            {
+              "id": "queue2",
+              "type": "car",
+              "heading": "same",
+              "t": -1.1,
+              "parkedAt": {
+                "piece": "town-l3-n",
+                "s": 9
+              },
+              "speedKmh": 15,
+              "after": "stopAndWait"
+            }
+          ]
+        },
+        {
+          "id": "nothing",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "town-l3-n",
+        "s": 35
+      },
+      "lines": [
+        {
+          "id": "l1",
+          "at": {
+            "piece": "town-l-stem",
+            "s": 76
+          },
+          "kind": "signal",
+          "clear": {
+            "piece": "town-l1-n",
+            "s": 1
+          },
+          "lamp": "s1"
+        },
+        {
+          "id": "l2",
+          "at": {
+            "piece": "town-l1-n",
+            "s": 76
+          },
+          "kind": "signal",
+          "clear": {
+            "piece": "town-l2-e",
+            "s": 1
+          },
+          "lamp": "s2"
+        },
+        {
+          "id": "l3",
+          "at": {
+            "piece": "town-l2-e",
+            "s": 76
+          },
+          "kind": "signal",
+          "clear": {
+            "piece": "town-l3-n",
+            "s": 1
+          },
+          "lamp": "s3"
+        }
+      ],
+      "lamps": [
+        {
+          "id": "s1",
+          "kind": "signal",
+          "first": "red",
+          "change": {
+            "piece": "town-l-stem",
+            "s": 45
+          },
+          "steps": [
+            {
+              "state": "red",
+              "seconds": 8
+            },
+            {
+              "state": "green",
+              "seconds": 600
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "kind": "signal",
+          "first": "green",
+          "change": {
+            "piece": "town-l1-n",
+            "s": 50
+          },
+          "steps": [
+            {
+              "state": "green",
+              "seconds": 600
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "kind": "signal",
+          "first": "green",
+          "change": {
+            "piece": "town-l2-e",
+            "s": 50
+          },
+          "steps": [
+            {
+              "state": "green",
+              "seconds": 600
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "type": "madeThemBrake",
+      "then": "rewind",
+      "text": "town.still_inside",
+      "passes": [
+        "A"
+      ]
+    },
+    {
+      "type": "ranLine",
+      "line": "l2",
+      "then": "rewind",
+      "text": "town.ran_amber",
+      "passes": [
+        "B"
+      ]
+    },
+    {
+      "type": "ranLine",
+      "then": "rewind",
+      "text": "town.ran_red"
+    },
+    {
+      "type": "stoppedOnCrossing",
+      "piece": "town-l3-s-n",
+      "from": 0,
+      "to": 18,
+      "then": "note",
+      "text": "town.road_full",
+      "passes": [
+        "C"
+      ]
+    },
+    {
+      "type": "turnSignal",
+      "turn": "right",
+      "piece": "town-l2-s-e",
+      "from": 0,
+      "to": 14,
+      "then": "note",
+      "text": "town.signal_lights_right"
+    },
+    {
+      "type": "outOfLane",
+      "band": [
+        -1.4,
+        0.3
+      ],
+      "piece": "town-l1-n",
+      "from": 66,
+      "to": 80,
+      "hold": 1,
+      "then": "note",
+      "text": "town.right_lane"
+    },
+    {
+      "type": "wrongArm",
+      "then": "rewind",
+      "text": "town.bank_way"
+    },
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "town.lights_kerb"
+    },
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "contact.generic",
+      "passes": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "town.queue_contact",
+      "passes": [
+        "C"
+      ]
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "C"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "signalled",
+        "at": {
+          "piece": "town-l2-s-e",
+          "from": 0,
+          "to": 14
+        }
+      },
+      {
+        "type": "noHornOveruse"
+      }
+    ],
+    "carefulAtLeast": 2
+  }
+}

@@ -1,0 +1,84 @@
+/* The road direction board: a painted panel on two posts, the ways pressed on it. */
+.way-board {
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  gap: 8px;
+  width: min(100%, 440px);
+  margin: 4px auto 22px;
+  padding: 10px;
+  border: var(--edge) solid var(--ink);
+  border-radius: var(--round-l);
+  background: var(--teal);
+}
+
+.way-board::before,
+.way-board::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 18%;
+  width: 10px;
+  height: 22px;
+  border-inline: var(--edge) solid var(--ink);
+  background: var(--quiet);
+}
+
+.way-board::after {
+  left: auto;
+  right: 18%;
+}
+
+.vd-ui .way-board .way-to {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 0;
+  min-height: 76px;
+  padding: 6px 2px;
+  border-radius: var(--round-l);
+}
+
+.way-board svg {
+  display: block;
+  margin-inline: auto;
+  width: 40px;
+  height: 36px;
+  fill: currentColor;
+}
+
+.way-note {
+  text-align: center;
+}
+
+/* Three ways side by side on the narrowest phone, long words whole. */
+@media (orientation: portrait) {
+  .way-board {
+    gap: 4px;
+    padding: 6px;
+  }
+
+  .vd-ui .way-board .way-to {
+    padding-inline: 0;
+  }
+
+  .vd-ui[data-text='large'] .way-board .way-to {
+    font-size: 16px;
+  }
+}
+
+/* The words for the signal stand on their own lines under the way. */
+.way-board small {
+  display: block;
+  font-size: 0.8125rem;
+  line-height: 1.3;
+}
+
+@media (orientation: portrait) and (width < 400px) {
+  .vd-ui .way-board .way-to {
+    font-size: 1rem;
+  }
+}

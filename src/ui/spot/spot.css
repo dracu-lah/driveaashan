@@ -1,0 +1,221 @@
+/* "Spot the danger": the clip fills the screen, with the words at its edges. */
+.spot-watch {
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: 100%;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: var(--body);
+  overflow: hidden;
+}
+
+.spot-watch:not([open]) {
+  display: none;
+}
+
+.spot-watch::backdrop {
+  background: transparent;
+}
+
+.spot-tap {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: var(--paper);
+  font: var(--hint);
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+.spot-tap:focus-visible {
+  outline: var(--edge) solid var(--action);
+  outline-offset: -6px;
+}
+
+.spot-say,
+.spot-noted,
+.spot-count {
+  display: inline-block;
+  margin: 0;
+  padding: 6px 14px;
+  border-radius: var(--round-s);
+  background: var(--panel);
+  color: var(--paper);
+}
+
+.spot-say,
+.spot-noted {
+  position: absolute;
+  left: 50%;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 16px);
+  translate: -50% 0;
+  width: max-content;
+  max-width: calc(100% - 24px);
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.spot-noted {
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 72px);
+  background: var(--teal);
+  animation: spot-noted 900ms var(--ease-out) forwards;
+}
+
+@keyframes spot-noted {
+  70% {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+.spot-head {
+  position: absolute;
+  top: calc(env(safe-area-inset-top, 0px) + 10px);
+  left: 12px;
+  right: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+}
+
+.spot-head button {
+  pointer-events: auto;
+}
+
+.spot-foot {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 8px);
+  display: flex;
+  justify-content: center;
+  padding: 0 8px;
+  text-align: center;
+}
+
+.spot-said {
+  width: min(520px, 100%);
+  max-height: 55dvh;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+
+.spot-said p {
+  margin: 0;
+}
+
+.spot-said strong {
+  font: var(--heading);
+}
+
+.spot-ring {
+  position: absolute;
+  box-sizing: border-box;
+  border: 4px solid var(--action);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--night), inset 0 0 0 2px var(--night);
+  translate: -50% -50%;
+  pointer-events: none;
+}
+
+.spot-ring[hidden] {
+  display: none;
+}
+
+/* Wide and short: what is said stands at the side, clear of the road ahead. */
+@media (height <= 440px) and (orientation: landscape) {
+  .spot-foot {
+    justify-content: flex-end;
+  }
+
+  .spot-said {
+    width: min(280px, 45%);
+    max-height: calc(100dvh - 76px);
+  }
+}
+
+.spot-zoom {
+  position: absolute;
+  left: 12px;
+  top: calc(env(safe-area-inset-top, 0px) + 64px);
+  right: auto;
+  bottom: auto;
+  width: min(150px, 34vmin);
+  height: min(150px, 34vmin);
+  border: 4px solid var(--action);
+  border-radius: 50%;
+  background: var(--night);
+  pointer-events: none;
+}
+
+.spot-zoom[hidden] {
+  display: none;
+}
+
+/* A column, so that the board in the scrolling body stands in the middle. */
+:is(.screen-spot, .screen-spot-end) .screen-body {
+  display: flex;
+  flex-direction: column;
+
+  > * {
+    flex: none;
+  }
+}
+
+.spot-page {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto 10px;
+}
+
+/* The words stand on the sheet itself, with no card round them. */
+.spot-intro {
+  padding-top: 14px;
+  text-align: center;
+}
+
+.screen .spot-page p {
+  margin-bottom: 8px;
+}
+
+.spot-small {
+  color: var(--muted);
+}
+
+.spot-counts {
+  margin: 0;
+}
+
+.spot-counts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.spot-counts dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.vd-ui[data-motion='off'] .spot-noted {
+  animation: none;
+}

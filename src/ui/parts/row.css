@@ -1,0 +1,50 @@
+/* List rows: chosen, open, locked. */
+.vd-ui .row {
+  box-sizing: border-box;
+  display: grid;
+  flex: none;
+  grid-template-columns: 72px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 64px;
+  padding: 4px 16px 4px 8px;
+  border: var(--edge) solid transparent;
+  border-radius: var(--round-m);
+  background: var(--sand);
+  color: var(--ink);
+  font: var(--body);
+  text-align: start;
+  cursor: pointer;
+}
+
+.row img {
+  width: 72px;
+  height: 50px;
+  object-fit: cover;
+}
+
+.row strong {
+  display: block;
+  font: var(--heading);
+}
+
+.row small {
+  display: block;
+  font: var(--label);
+}
+
+.vd-ui .row.chosen {
+  border-color: var(--teal);
+  background: var(--mint);
+}
+
+.vd-ui .row.locked {
+  border: 2px dashed var(--quiet-edge);
+  background: var(--quiet);
+  cursor: default;
+}
+
+.row.locked img {
+  filter: brightness(0) opacity(0.32);
+}

@@ -1,0 +1,14 @@
+{
+  "A/walker/pilot": "8507f3fa rewind 3.3s 101.7m 4 rewinds",
+  "A/walker/lorry": "54f96373 done 12.9s 130.0m 0 rewinds",
+  "A/clear/pilot": "52ae9bb2 done 6.0s 130.1m 0 rewinds",
+  "A/clear/lorry": "579fe89c done 6.2s 130.0m 0 rewinds",
+  "B/rider/pilot": "57de963c rewind 3.5s 201.9m 4 rewinds",
+  "B/rider/lorry": "6a881605 done 35.6s 235.0m 0 rewinds",
+  "B/clear/pilot": "8dfae6d2 done 7.0s 235.0m 0 rewinds",
+  "B/clear/lorry": "441a9753 done 7.1s 235.0m 0 rewinds",
+  "C/walker/pilot": "f145fea8 done 7.8s 360.1m 0 rewinds",
+  "C/walker/lorry": "e4a54564 done 15.3s 312.8m 0 rewinds",
+  "C/clear/pilot": "975d117c done 7.8s 360.1m 0 rewinds",
+  "C/clear/lorry": "dfe8ba39 done 8.4s 312.8m 0 rewinds"
+}

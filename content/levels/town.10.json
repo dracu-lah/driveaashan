@@ -1,0 +1,2389 @@
+{
+ "schema": 1,
+ "id": "town.10",
+ "title": "level.town_10.title",
+ "errand": "level.town_10.errand",
+ "cargo": "cake",
+ "roads": [
+  "town-t1-stem",
+  "town-t1-left",
+  "town-t1-right",
+  "town-t1-west",
+  "town-t1-east",
+  "town-t1-through",
+  "town-l-stem",
+  "town-l1-e",
+  "town-l1-e-n",
+  "town-l1-e-s",
+  "town-l1-e-w",
+  "town-l1-n",
+  "town-l1-n-e",
+  "town-l1-n-s",
+  "town-l1-n-w",
+  "town-l1-s-e",
+  "town-l1-s-n",
+  "town-l1-s-w",
+  "town-l1-w",
+  "town-l1-w-e",
+  "town-l1-w-n",
+  "town-l1-w-s",
+  "town-o-east",
+  "town-o-in-east",
+  "town-o-in-north",
+  "town-o-in-south",
+  "town-o-in-west",
+  "town-o-link-east",
+  "town-o-link-north",
+  "town-o-link-south",
+  "town-o-link-west",
+  "town-o-north",
+  "town-o-out-east",
+  "town-o-out-north",
+  "town-o-out-south",
+  "town-o-out-west",
+  "town-o-pass-east",
+  "town-o-pass-north",
+  "town-o-pass-south",
+  "town-o-pass-west",
+  "town-o-south",
+  "town-o-south-back",
+  "town-o-west",
+  "town-r-road",
+  "town-r-track1",
+  "town-r-track2",
+  "town-z-market",
+  "town-v-straight",
+  "town-n-road"
+ ],
+ "boxes": [
+  "town-t1-box",
+  "town-l1-box",
+  "town-o-box"
+ ],
+ "unconfirmed": [
+  "The junctions, road users, speeds, distances and light times are those of town.1 and town.4 to town.9, and are our own choice.",
+  "Regulations of G.S.R. 634(E), 2017, are not checked against the 2020 amendment, so no line has a law mark."
+ ],
+ "profile": {},
+ "blockers": [
+  {
+   "id": "stemL",
+   "type": "wall",
+   "piece": "town-t1-stem",
+   "from": 0,
+   "to": 80,
+   "side": "left",
+   "back": 0.6,
+   "height": 1.2
+  },
+  {
+   "id": "stemR",
+   "type": "wall",
+   "piece": "town-t1-stem",
+   "from": 0,
+   "to": 80,
+   "side": "right",
+   "back": 0.6,
+   "height": 1.2
+  },
+  {
+   "id": "westN",
+   "type": "wall",
+   "piece": "town-t1-west",
+   "from": 0,
+   "to": 80,
+   "side": "right",
+   "back": 0.6,
+   "height": 1.2
+  },
+  {
+   "id": "westS",
+   "type": "wall",
+   "piece": "town-t1-west",
+   "from": 0,
+   "to": 80,
+   "side": "left",
+   "back": 3,
+   "height": 1.2
+  },
+  {
+   "id": "eastN",
+   "type": "wall",
+   "piece": "town-t1-east",
+   "from": 0,
+   "to": 80,
+   "side": "left",
+   "back": 0.6,
+   "height": 1.2
+  },
+  {
+   "id": "eastS",
+   "type": "wall",
+   "piece": "town-t1-east",
+   "from": 0,
+   "to": 80,
+   "side": "right",
+   "back": 3,
+   "height": 1.2
+  },
+  {
+   "id": "town-o-south-left0",
+   "type": "building",
+   "piece": "town-o-south",
+   "from": 2,
+   "to": 11,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-left1",
+   "type": "building",
+   "piece": "town-o-south",
+   "from": 15,
+   "to": 24,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-left2",
+   "type": "building",
+   "piece": "town-o-south",
+   "from": 28,
+   "to": 37,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-left3",
+   "type": "building",
+   "piece": "town-o-south",
+   "from": 41,
+   "to": 50,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-left4",
+   "type": "building",
+   "piece": "town-o-south",
+   "from": 54,
+   "to": 63,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-left5",
+   "type": "building",
+   "piece": "town-o-south",
+   "from": 67,
+   "to": 76,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-right0",
+   "type": "building",
+   "piece": "town-o-south",
+   "from": 6,
+   "to": 15,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-right1",
+   "type": "building",
+   "piece": "town-o-south",
+   "from": 19,
+   "to": 28,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-right2",
+   "type": "building",
+   "piece": "town-o-south",
+   "from": 32,
+   "to": 41,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-right3",
+   "type": "building",
+   "piece": "town-o-south",
+   "from": 45,
+   "to": 54,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-right4",
+   "type": "building",
+   "piece": "town-o-south",
+   "from": 58,
+   "to": 67,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-right5",
+   "type": "building",
+   "piece": "town-o-south",
+   "from": 71,
+   "to": 78,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-west-left0",
+   "type": "building",
+   "piece": "town-o-west",
+   "from": 2,
+   "to": 11,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-west-left1",
+   "type": "building",
+   "piece": "town-o-west",
+   "from": 15,
+   "to": 24,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-west-left2",
+   "type": "building",
+   "piece": "town-o-west",
+   "from": 28,
+   "to": 37,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-west-left3",
+   "type": "building",
+   "piece": "town-o-west",
+   "from": 41,
+   "to": 50,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-west-left4",
+   "type": "building",
+   "piece": "town-o-west",
+   "from": 54,
+   "to": 63,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-west-left5",
+   "type": "building",
+   "piece": "town-o-west",
+   "from": 67,
+   "to": 76,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-west-right0",
+   "type": "building",
+   "piece": "town-o-west",
+   "from": 6,
+   "to": 15,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-west-right1",
+   "type": "building",
+   "piece": "town-o-west",
+   "from": 19,
+   "to": 28,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-west-right2",
+   "type": "building",
+   "piece": "town-o-west",
+   "from": 32,
+   "to": 41,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-west-right3",
+   "type": "building",
+   "piece": "town-o-west",
+   "from": 45,
+   "to": 54,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-west-right4",
+   "type": "building",
+   "piece": "town-o-west",
+   "from": 58,
+   "to": 67,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-west-right5",
+   "type": "building",
+   "piece": "town-o-west",
+   "from": 71,
+   "to": 78,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-north-left0",
+   "type": "building",
+   "piece": "town-o-north",
+   "from": 2,
+   "to": 11,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-north-left1",
+   "type": "building",
+   "piece": "town-o-north",
+   "from": 15,
+   "to": 24,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-north-left2",
+   "type": "building",
+   "piece": "town-o-north",
+   "from": 28,
+   "to": 37,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-north-left3",
+   "type": "building",
+   "piece": "town-o-north",
+   "from": 41,
+   "to": 50,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-north-left4",
+   "type": "building",
+   "piece": "town-o-north",
+   "from": 54,
+   "to": 63,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-north-left5",
+   "type": "building",
+   "piece": "town-o-north",
+   "from": 67,
+   "to": 76,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-north-right0",
+   "type": "building",
+   "piece": "town-o-north",
+   "from": 6,
+   "to": 15,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-north-right1",
+   "type": "building",
+   "piece": "town-o-north",
+   "from": 19,
+   "to": 28,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-north-right2",
+   "type": "building",
+   "piece": "town-o-north",
+   "from": 32,
+   "to": 41,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-north-right3",
+   "type": "building",
+   "piece": "town-o-north",
+   "from": 45,
+   "to": 54,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-north-right4",
+   "type": "building",
+   "piece": "town-o-north",
+   "from": 58,
+   "to": 67,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-north-right5",
+   "type": "building",
+   "piece": "town-o-north",
+   "from": 71,
+   "to": 78,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-east-left0",
+   "type": "building",
+   "piece": "town-o-east",
+   "from": 2,
+   "to": 11,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-east-left1",
+   "type": "building",
+   "piece": "town-o-east",
+   "from": 15,
+   "to": 24,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-east-left2",
+   "type": "building",
+   "piece": "town-o-east",
+   "from": 28,
+   "to": 37,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-east-left3",
+   "type": "building",
+   "piece": "town-o-east",
+   "from": 41,
+   "to": 50,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-east-left4",
+   "type": "building",
+   "piece": "town-o-east",
+   "from": 54,
+   "to": 63,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-east-left5",
+   "type": "building",
+   "piece": "town-o-east",
+   "from": 67,
+   "to": 76,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-east-right0",
+   "type": "building",
+   "piece": "town-o-east",
+   "from": 6,
+   "to": 15,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-east-right1",
+   "type": "building",
+   "piece": "town-o-east",
+   "from": 19,
+   "to": 28,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-east-right2",
+   "type": "building",
+   "piece": "town-o-east",
+   "from": 32,
+   "to": 41,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-east-right3",
+   "type": "building",
+   "piece": "town-o-east",
+   "from": 45,
+   "to": 54,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-east-right4",
+   "type": "building",
+   "piece": "town-o-east",
+   "from": 58,
+   "to": 67,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-east-right5",
+   "type": "building",
+   "piece": "town-o-east",
+   "from": 71,
+   "to": 78,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-back-left0",
+   "type": "building",
+   "piece": "town-o-south-back",
+   "from": 2,
+   "to": 11,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-back-left1",
+   "type": "building",
+   "piece": "town-o-south-back",
+   "from": 15,
+   "to": 24,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-back-left2",
+   "type": "building",
+   "piece": "town-o-south-back",
+   "from": 28,
+   "to": 37,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-back-left3",
+   "type": "building",
+   "piece": "town-o-south-back",
+   "from": 41,
+   "to": 50,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-back-left4",
+   "type": "building",
+   "piece": "town-o-south-back",
+   "from": 54,
+   "to": 63,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-back-left5",
+   "type": "building",
+   "piece": "town-o-south-back",
+   "from": 67,
+   "to": 76,
+   "side": "left",
+   "back": 1.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-back-right0",
+   "type": "building",
+   "piece": "town-o-south-back",
+   "from": 6,
+   "to": 15,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-back-right1",
+   "type": "building",
+   "piece": "town-o-south-back",
+   "from": 19,
+   "to": 28,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-back-right2",
+   "type": "building",
+   "piece": "town-o-south-back",
+   "from": 32,
+   "to": 41,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-back-right3",
+   "type": "building",
+   "piece": "town-o-south-back",
+   "from": 45,
+   "to": 54,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-back-right4",
+   "type": "building",
+   "piece": "town-o-south-back",
+   "from": 58,
+   "to": 67,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-o-south-back-right5",
+   "type": "building",
+   "piece": "town-o-south-back",
+   "from": 71,
+   "to": 78,
+   "side": "right",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "bankRight",
+   "type": "bank",
+   "piece": "town-r-road",
+   "from": 240,
+   "to": 266,
+   "side": "right",
+   "back": 1.2,
+   "height": 2.6
+  },
+  {
+   "id": "town-z-market-left3",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 41,
+   "to": 50,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left4",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 54,
+   "to": 63,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left5",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 67,
+   "to": 76,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left6",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 80,
+   "to": 89,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left7",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 93,
+   "to": 102,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left8",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 106,
+   "to": 115,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left9",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 119,
+   "to": 128,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left10",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 132,
+   "to": 141,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left11",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 145,
+   "to": 154,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left12",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 158,
+   "to": 167,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left13",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 171,
+   "to": 180,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left14",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 184,
+   "to": 193,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left15",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 197,
+   "to": 206,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left16",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 210,
+   "to": 219,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left17",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 223,
+   "to": 232,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right2",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 32,
+   "to": 41,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right3",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 45,
+   "to": 54,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right4",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 58,
+   "to": 67,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right5",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 71,
+   "to": 80,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right6",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 84,
+   "to": 93,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right7",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 97,
+   "to": 106,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right8",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 110,
+   "to": 119,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right9",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 123,
+   "to": 132,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right10",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 136,
+   "to": 145,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right11",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 149,
+   "to": 158,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right12",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 162,
+   "to": 171,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right13",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 175,
+   "to": 184,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right14",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 188,
+   "to": 197,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right15",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 201,
+   "to": 210,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right16",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 214,
+   "to": 223,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right17",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 227,
+   "to": 236,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-v-straight-left0",
+   "type": "wall",
+   "piece": "town-v-straight",
+   "from": 2,
+   "to": 448,
+   "side": "left",
+   "back": 1.1,
+   "height": 1.2
+  },
+  {
+   "id": "town-v-straight-right0",
+   "type": "wall",
+   "piece": "town-v-straight",
+   "from": 2,
+   "to": 448,
+   "side": "right",
+   "back": 1.4,
+   "height": 1.2
+  },
+  {
+   "id": "town-n-road-left0",
+   "type": "wall",
+   "piece": "town-n-road",
+   "from": 2,
+   "to": 378,
+   "side": "left",
+   "back": 1.35,
+   "height": 1.2
+  },
+  {
+   "id": "town-n-road-right0",
+   "type": "wall",
+   "piece": "town-n-road",
+   "from": 2,
+   "to": 378,
+   "side": "right",
+   "back": 1.65,
+   "height": 1.2
+  }
+ ],
+ "props": [
+  {
+   "id": "giveWay",
+   "type": "sign.giveWay",
+   "piece": "town-t1-stem",
+   "s": 76,
+   "side": "left",
+   "passes": [
+    "cake"
+   ]
+  },
+  {
+   "id": "signals1",
+   "type": "sign.signals",
+   "piece": "town-l-stem",
+   "s": 48,
+   "side": "left"
+  },
+  {
+   "id": "gateSign",
+   "type": "sign.railGate",
+   "piece": "town-r-road",
+   "s": 100,
+   "side": "left"
+  },
+  {
+   "id": "openSign",
+   "type": "sign.railNoGate",
+   "piece": "town-r-road",
+   "s": 235,
+   "side": "left"
+  },
+  {
+   "id": "zebraSign",
+   "type": "sign.pedestrianCrossing",
+   "piece": "town-z-market",
+   "s": 120,
+   "side": "left"
+  }
+ ],
+ "defaults": {
+  "vehicle": "small",
+  "otherSpeedKmh": 15,
+  "otherDelay": 1.0,
+  "otherBrake": 3.5,
+  "vSafe": {
+   "delay": 1.5,
+   "brake": 3.5,
+   "share": 0.5,
+   "gap": 2
+  }
+ },
+ "vehicles": [
+  "small",
+  "larger",
+  "scooter",
+  "motorcycle",
+  "auto"
+ ],
+ "passes": [
+  {
+   "id": "cake",
+   "prompted": false,
+   "path": [
+    {
+     "piece": "town-t1-stem"
+    },
+    {
+     "piece": "town-t1-left"
+    },
+    {
+     "piece": "town-t1-west"
+    }
+   ],
+   "start": {
+    "piece": "town-t1-stem",
+    "s": 20,
+    "t": -1.05,
+    "kmh": 15
+   },
+   "restart": {
+    "piece": "town-t1-stem",
+    "s": 35,
+    "t": -1.05,
+    "kmh": 10
+   },
+   "camera": [],
+   "beats": [
+    {
+     "when": {
+      "at": {
+       "piece": "town-t1-stem",
+       "s": 70
+      }
+     },
+     "do": [
+      {
+       "send": "car",
+       "go": "passPlayer"
+      },
+      {
+       "send": "car2",
+       "go": "passPlayer"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "cars",
+     "weight": 3,
+     "actors": [
+      {
+       "id": "car",
+       "type": "car",
+       "heading": "same",
+       "track": "main",
+       "order": "first",
+       "t": -1.5,
+       "parkedAt": {
+        "piece": "town-t1-east",
+        "rev": true,
+        "s": 30
+       },
+       "speedKmh": 25,
+       "after": "passPlayer"
+      },
+      {
+       "id": "car2",
+       "type": "car",
+       "heading": "same",
+       "track": "main",
+       "order": "first",
+       "t": -1.5,
+       "parkedAt": {
+        "piece": "town-t1-east",
+        "rev": true,
+        "s": 6
+       },
+       "speedKmh": 25,
+       "after": "passPlayer"
+      }
+     ]
+    },
+    {
+     "id": "nothing",
+     "weight": 1,
+     "actors": []
+    }
+   ],
+   "end": {
+    "piece": "town-t1-west",
+    "s": 35
+   },
+   "tracks": {
+    "main": [
+     {
+      "piece": "town-t1-east",
+      "rev": true
+     },
+     {
+      "piece": "town-t1-through"
+     },
+     {
+      "piece": "town-t1-west"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "id": "mouth",
+     "kind": "giveWay",
+     "at": {
+      "piece": "town-t1-left",
+      "s": 5.8
+     }
+    }
+   ],
+   "next": {
+    "straight": "lights",
+    "right": "circle"
+   }
+  },
+  {
+   "id": "lights",
+   "prompted": false,
+   "path": [
+    {
+     "piece": "town-l-stem"
+    },
+    {
+     "piece": "town-l1-s-n"
+    },
+    {
+     "piece": "town-l1-n"
+    }
+   ],
+   "start": {
+    "piece": "town-l-stem",
+    "s": 20,
+    "t": -1.1,
+    "kmh": 15
+   },
+   "restart": {
+    "piece": "town-l-stem",
+    "s": 35,
+    "t": -1.1,
+    "kmh": 10
+   },
+   "camera": [],
+   "beats": [
+    {
+     "when": {
+      "at": {
+       "piece": "town-l-stem",
+       "s": 68
+      }
+     },
+     "do": [
+      {
+       "send": "cycle",
+       "go": "passPlayer"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "busy",
+     "weight": 3,
+     "actors": [
+      {
+       "id": "cycle",
+       "type": "cycle",
+       "heading": "same",
+       "track": "across",
+       "order": "first",
+       "t": -1.5,
+       "parkedAt": {
+        "piece": "town-l1-w",
+        "rev": true,
+        "s": 60
+       },
+       "speedKmh": 7,
+       "after": "passPlayer"
+      }
+     ]
+    },
+    {
+     "id": "nothing",
+     "weight": 1,
+     "actors": []
+    }
+   ],
+   "end": {
+    "piece": "town-l1-n",
+    "s": 35
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "at": {
+      "piece": "town-l-stem",
+      "s": 76
+     },
+     "kind": "signal",
+     "clear": {
+      "piece": "town-l1-n",
+      "s": 1
+     },
+     "lamp": "s1"
+    }
+   ],
+   "lamps": [
+    {
+     "id": "s1",
+     "kind": "signal",
+     "first": "red",
+     "change": {
+      "piece": "town-l-stem",
+      "s": 45
+     },
+     "steps": [
+      {
+       "state": "red",
+       "seconds": 13
+      },
+      {
+       "state": "green",
+       "seconds": 600
+      }
+     ]
+    }
+   ],
+   "tracks": {
+    "across": [
+     {
+      "piece": "town-l1-w",
+      "rev": true
+     },
+     {
+      "piece": "town-l1-w-e"
+     },
+     {
+      "piece": "town-l1-e"
+     }
+    ]
+   },
+   "next": {
+    "straight": "rail",
+    "right": "market"
+   }
+  },
+  {
+   "id": "circle",
+   "prompted": false,
+   "path": [
+    {
+     "piece": "town-o-south",
+     "rev": true
+    },
+    {
+     "piece": "town-o-in-south"
+    },
+    {
+     "piece": "town-o-link-south"
+    },
+    {
+     "piece": "town-o-pass-west"
+    },
+    {
+     "piece": "town-o-link-west"
+    },
+    {
+     "piece": "town-o-out-north"
+    },
+    {
+     "piece": "town-o-north"
+    }
+   ],
+   "start": {
+    "piece": "town-o-south",
+    "rev": true,
+    "s": 20,
+    "t": -1.05,
+    "kmh": 15
+   },
+   "restart": {
+    "piece": "town-o-south",
+    "rev": true,
+    "s": 35,
+    "t": -1.05,
+    "kmh": 10
+   },
+   "camera": [],
+   "beats": [
+    {
+     "when": {
+      "at": {
+       "piece": "town-o-south",
+       "rev": true,
+       "s": 62
+      }
+     },
+     "do": [
+      {
+       "send": "car",
+       "go": "passPlayer"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "car",
+     "weight": 3,
+     "actors": [
+      {
+       "id": "car",
+       "type": "car",
+       "heading": "same",
+       "track": "east-west",
+       "order": "first",
+       "t": -1.8,
+       "parkedAt": {
+        "piece": "town-o-east",
+        "rev": true,
+        "s": 68
+       },
+       "speedKmh": 18,
+       "after": "passPlayer"
+      }
+     ]
+    },
+    {
+     "id": "nothing",
+     "weight": 1,
+     "actors": []
+    }
+   ],
+   "end": {
+    "piece": "town-o-north",
+    "s": 35
+   },
+   "tracks": {
+    "east-west": [
+     {
+      "piece": "town-o-east",
+      "rev": true
+     },
+     {
+      "piece": "town-o-in-east"
+     },
+     {
+      "piece": "town-o-link-east"
+     },
+     {
+      "piece": "town-o-pass-south"
+     },
+     {
+      "piece": "town-o-link-south"
+     },
+     {
+      "piece": "town-o-out-west"
+     },
+     {
+      "piece": "town-o-west"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "id": "mouth",
+     "kind": "giveWay",
+     "at": {
+      "piece": "town-o-south",
+      "rev": true,
+      "s": 80
+     }
+    }
+   ],
+   "next": {
+    "straight": "rail",
+    "right": "market"
+   },
+   "aimFar": 4
+  },
+  {
+   "id": "rail",
+   "prompted": false,
+   "path": [
+    {
+     "piece": "town-r-road"
+    }
+   ],
+   "start": {
+    "piece": "town-r-road",
+    "s": 60,
+    "t": -1.1,
+    "kmh": 15
+   },
+   "restart": {
+    "piece": "town-r-road",
+    "s": 80,
+    "t": -1.1,
+    "kmh": 10
+   },
+   "restarts": [
+    {
+     "piece": "town-r-road",
+     "s": 200,
+     "t": -1.1,
+     "kmh": 10
+    }
+   ],
+   "camera": [],
+   "beats": [
+    {
+     "when": {
+      "at": {
+       "piece": "town-r-road",
+       "s": 101
+      }
+     },
+     "do": [
+      {
+       "send": "train1",
+       "go": "passPlayer"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "town-r-road",
+       "s": 255
+      }
+     },
+     "do": [
+      {
+       "send": "train2",
+       "go": "passPlayer"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "train",
+     "weight": 3,
+     "actors": [
+      {
+       "id": "train1",
+       "type": "train",
+       "heading": "same",
+       "t": 0,
+       "track": "one",
+       "parkedAt": {
+        "piece": "town-r-track1",
+        "s": 0
+       },
+       "speedKmh": 30,
+       "after": "passPlayer"
+      },
+      {
+       "id": "train2",
+       "type": "train",
+       "heading": "same",
+       "t": 0,
+       "track": "two",
+       "parkedAt": {
+        "piece": "town-r-track2",
+        "s": 0
+       },
+       "speedKmh": 30,
+       "after": "passPlayer"
+      }
+     ]
+    },
+    {
+     "id": "nothing",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "train2",
+       "type": "train",
+       "heading": "same",
+       "t": 0,
+       "track": "two",
+       "parkedAt": {
+        "piece": "town-r-track2",
+        "s": 0
+       },
+       "speedKmh": 30,
+       "after": "passPlayer"
+      }
+     ]
+    }
+   ],
+   "end": {
+    "piece": "town-r-road",
+    "s": 325
+   },
+   "lines": [
+    {
+     "id": "gated",
+     "at": {
+      "piece": "town-r-road",
+      "s": 132
+     },
+     "kind": "gate",
+     "clear": {
+      "piece": "town-r-road",
+      "s": 146
+     },
+     "lamp": "gate"
+    },
+    {
+     "id": "open",
+     "at": {
+      "piece": "town-r-road",
+      "s": 272
+     },
+     "kind": "rail",
+     "clear": {
+      "piece": "town-r-road",
+      "s": 286
+     },
+     "check": 3
+    }
+   ],
+   "lamps": [
+    {
+     "id": "gate",
+     "kind": "gate",
+     "first": "open",
+     "change": {
+      "piece": "town-r-road",
+      "s": 100
+     },
+     "steps": [
+      {
+       "state": "warning",
+       "seconds": 3
+      },
+      {
+       "state": "closing",
+       "seconds": 5
+      },
+      {
+       "state": "shut",
+       "seconds": 14
+      },
+      {
+       "state": "open",
+       "seconds": 600
+      }
+     ]
+    }
+   ],
+   "tracks": {
+    "one": [
+     {
+      "piece": "town-r-track1"
+     }
+    ],
+    "two": [
+     {
+      "piece": "town-r-track2"
+     }
+    ]
+   },
+   "next": {
+    "straight": "main",
+    "right": "dark"
+   }
+  },
+  {
+   "id": "market",
+   "prompted": false,
+   "path": [
+    {
+     "piece": "town-z-market"
+    }
+   ],
+   "start": {
+    "piece": "town-z-market",
+    "s": 70,
+    "t": -1.05,
+    "kmh": 15
+   },
+   "restart": {
+    "piece": "town-z-market",
+    "s": 100,
+    "t": -1.05,
+    "kmh": 10
+   },
+   "camera": [],
+   "beats": [
+    {
+     "when": {
+      "at": {
+       "piece": "town-z-market",
+       "s": 124
+      }
+     },
+     "do": [
+      {
+       "send": "walker",
+       "go": "walkOn"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "left",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "walker",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "left",
+       "parkedAt": {
+        "piece": "town-z-market",
+        "s": 150
+       },
+       "after": "walkOn"
+      }
+     ]
+    },
+    {
+     "id": "right",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "walker",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "right",
+       "parkedAt": {
+        "piece": "town-z-market",
+        "s": 150
+       },
+       "after": "walkOn"
+      }
+     ]
+    }
+   ],
+   "end": {
+    "piece": "town-z-market",
+    "s": 185
+   },
+   "next": {
+    "straight": "main",
+    "right": "dark"
+   }
+  },
+  {
+   "id": "main",
+   "prompted": false,
+   "path": [
+    {
+     "piece": "town-v-straight"
+    }
+   ],
+   "start": {
+    "piece": "town-v-straight",
+    "s": 170,
+    "t": -1.4,
+    "kmh": 10
+   },
+   "restart": {
+    "piece": "town-v-straight",
+    "s": 172,
+    "t": -1.4,
+    "kmh": 10
+   },
+   "camera": [],
+   "beats": [
+    {
+     "when": {
+      "after": 0.1
+     },
+     "do": [
+      {
+       "send": "cart",
+       "go": "walkOn"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "town-v-straight",
+       "s": 185
+      }
+     },
+     "do": [
+      {
+       "send": "car",
+       "go": "walkOn"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "clear",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "cart",
+       "type": "cycle",
+       "look": "pushcart",
+       "heading": "same",
+       "t": -1.5,
+       "parkedAt": {
+        "piece": "town-v-straight",
+        "s": 183
+       },
+       "speedKmh": 6,
+       "after": "walkOn",
+       "pushes": true
+      }
+     ]
+    },
+    {
+     "id": "oncoming",
+     "weight": 2,
+     "actors": [
+      {
+       "id": "cart",
+       "type": "cycle",
+       "look": "pushcart",
+       "heading": "same",
+       "t": -1.5,
+       "parkedAt": {
+        "piece": "town-v-straight",
+        "s": 183
+       },
+       "speedKmh": 6,
+       "after": "walkOn",
+       "pushes": true
+      },
+      {
+       "id": "car",
+       "type": "car",
+       "heading": "oncoming",
+       "t": -1.5,
+       "parkedAt": {
+        "piece": "town-v-straight",
+        "s": 330
+       },
+       "speedKmh": 25,
+       "after": "walkOn"
+      }
+     ]
+    }
+   ],
+   "end": {
+    "piece": "town-v-straight",
+    "s": 245
+   },
+   "mayOvertake": {
+    "piece": "town-v-straight",
+    "from": 170,
+    "to": 320
+   }
+  },
+  {
+   "id": "dark",
+   "prompted": false,
+   "path": [
+    {
+     "piece": "town-n-road"
+    }
+   ],
+   "start": {
+    "piece": "town-n-road",
+    "s": 20,
+    "t": -1,
+    "kmh": 15
+   },
+   "restart": {
+    "piece": "town-n-road",
+    "s": 130,
+    "t": -1,
+    "kmh": 10
+   },
+   "camera": [],
+   "beats": [
+    {
+     "when": {
+      "at": {
+       "piece": "town-n-road",
+       "s": 140
+      }
+     },
+     "do": [
+      {
+       "send": "car",
+       "go": "passPlayer"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "town-n-road",
+       "s": 222
+      }
+     },
+     "do": [
+      {
+       "send": "walker",
+       "go": "walkOn"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "glare",
+     "weight": 3,
+     "light": "night",
+     "actors": [
+      {
+       "id": "car",
+       "type": "car",
+       "heading": "oncoming",
+       "t": -1.4,
+       "parkedAt": {
+        "piece": "town-n-road",
+        "s": 320
+       },
+       "speedKmh": 25,
+       "after": "passPlayer",
+       "beam": "high"
+      },
+      {
+       "id": "walker",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "left",
+       "parkedAt": {
+        "piece": "town-n-road",
+        "s": 250
+       },
+       "speedKmh": 4,
+       "after": "walkOn"
+      }
+     ]
+    },
+    {
+     "id": "nothing",
+     "weight": 1,
+     "light": "night",
+     "actors": []
+    }
+   ],
+   "end": {
+    "piece": "town-n-road",
+    "s": 340
+   }
+  }
+ ],
+ "rules": [
+  {
+   "type": "madeThemBrake",
+   "then": "rewind",
+   "text": "town.made_brake",
+   "passes": [
+    "cake"
+   ]
+  },
+  {
+   "type": "junctionSpeed",
+   "kmh": 15,
+   "then": "rewind",
+   "text": "town.slow_mouth",
+   "passes": [
+    "cake"
+   ]
+  },
+  {
+   "type": "turnSignal",
+   "turn": "left",
+   "piece": "town-t1-left",
+   "then": "note",
+   "text": "town.signal_left",
+   "passes": [
+    "cake"
+   ]
+  },
+  {
+   "type": "offRoad",
+   "by": 0.2,
+   "then": "rewind",
+   "text": "town.kerb",
+   "passes": [
+    "cake"
+   ]
+  },
+  {
+   "type": "contact",
+   "then": "rewind",
+   "text": "contact.generic",
+   "passes": [
+    "cake",
+    "lights",
+    "circle",
+    "rail",
+    "market",
+    "dark"
+   ]
+  },
+  {
+   "type": "madeThemBrake",
+   "then": "rewind",
+   "text": "town.still_inside",
+   "passes": [
+    "lights"
+   ]
+  },
+  {
+   "type": "ranLine",
+   "then": "rewind",
+   "text": "town.ran_red",
+   "passes": [
+    "lights"
+   ]
+  },
+  {
+   "type": "wrongArm",
+   "then": "rewind",
+   "text": "town.party_way",
+   "passes": [
+    "lights"
+   ]
+  },
+  {
+   "type": "offRoad",
+   "by": 0.2,
+   "then": "rewind",
+   "text": "town.stay_road",
+   "passes": [
+    "lights",
+    "main"
+   ]
+  },
+  {
+   "type": "madeThemBrake",
+   "then": "rewind",
+   "text": "town.circle_first",
+   "passes": [
+    "circle"
+   ]
+  },
+  {
+   "type": "junctionSpeed",
+   "kmh": 22,
+   "then": "rewind",
+   "text": "town.circle_slow",
+   "passes": [
+    "circle"
+   ]
+  },
+  {
+   "type": "wrongArm",
+   "then": "rewind",
+   "text": "town.circle_wrong",
+   "passes": [
+    "circle"
+   ]
+  },
+  {
+   "type": "turnSignal",
+   "turn": "left",
+   "piece": "town-o-out-north",
+   "from": 0,
+   "to": 11,
+   "then": "note",
+   "text": "town.signal_exit",
+   "passes": [
+    "circle"
+   ]
+  },
+  {
+   "type": "rightHalf",
+   "piece": "town-o-south",
+   "from": 20,
+   "to": 70,
+   "then": "rewind",
+   "text": "road.keep_left",
+   "elseText": "road.keep_left",
+   "passes": [
+    "circle"
+   ]
+  },
+  {
+   "type": "offRoad",
+   "by": 0.2,
+   "then": "rewind",
+   "text": "town.island",
+   "passes": [
+    "circle"
+   ]
+  },
+  {
+   "type": "ranLine",
+   "line": "gated",
+   "then": "rewind",
+   "text": "town.ran_gate",
+   "passes": [
+    "rail"
+   ]
+  },
+  {
+   "type": "ranLine",
+   "line": "open",
+   "then": "rewind",
+   "text": "town.no_gate",
+   "passes": [
+    "rail"
+   ],
+   "trainText": "town.train_coming"
+  },
+  {
+   "type": "stoppedOnCrossing",
+   "then": "rewind",
+   "text": "town.on_rails",
+   "passes": [
+    "rail"
+   ]
+  },
+  {
+   "type": "overtookWrong",
+   "piece": "town-r-road",
+   "from": 102,
+   "to": 146,
+   "then": "rewind",
+   "text": "town.pass_at_rails",
+   "passes": [
+    "rail"
+   ]
+  },
+  {
+   "type": "offRoad",
+   "by": 0.2,
+   "then": "rewind",
+   "text": "town.rail_edge",
+   "passes": [
+    "rail"
+   ]
+  },
+  {
+   "type": "walkerNotGivenWay",
+   "then": "rewind",
+   "text": "town.let_cross",
+   "piece": "town-z-market",
+   "from": 148.5,
+   "to": 151.5,
+   "passes": [
+    "market"
+   ]
+  },
+  {
+   "type": "stoppedOnCrossing",
+   "then": "rewind",
+   "text": "town.on_crossing",
+   "piece": "town-z-market",
+   "from": 148.5,
+   "to": 151.5,
+   "passes": [
+    "market"
+   ]
+  },
+  {
+   "type": "overtookWrong",
+   "then": "rewind",
+   "text": "town.zebra_pass",
+   "piece": "town-z-market",
+   "from": 122,
+   "to": 165,
+   "passes": [
+    "market"
+   ]
+  },
+  {
+   "type": "hornAtWalker",
+   "then": "note",
+   "text": "town.walker_horn",
+   "passes": [
+    "market"
+   ]
+  },
+  {
+   "type": "offRoad",
+   "by": 0.2,
+   "then": "rewind",
+   "text": "town.zebra_edge",
+   "passes": [
+    "market"
+   ]
+  },
+  {
+   "type": "passedIntoOncoming",
+   "then": "rewind",
+   "text": "town.cannot_see",
+   "passes": [
+    "main"
+   ]
+  },
+  {
+   "type": "rightHalf",
+   "then": "rewind",
+   "text": "town.keep_left8",
+   "elseText": "town.keep_left8",
+   "passes": [
+    "main"
+   ]
+  },
+  {
+   "type": "noLook",
+   "turn": "right",
+   "looks": [
+    "rightMirror"
+   ],
+   "then": "note",
+   "text": "town.pull_mirror",
+   "passes": [
+    "main"
+   ]
+  },
+  {
+   "type": "noShoulderLook",
+   "turn": "right",
+   "looks": [
+    "rightShoulder"
+   ],
+   "then": "note",
+   "text": "town.pull_shoulder",
+   "passes": [
+    "main"
+   ]
+  },
+  {
+   "type": "contact",
+   "then": "rewind",
+   "text": "town.cart_contact",
+   "passes": [
+    "main"
+   ]
+  },
+  {
+   "type": "highBeamAtOthers",
+   "then": "rewind",
+   "text": "town.blinded",
+   "passes": [
+    "dark"
+   ]
+  },
+  {
+   "type": "zoneSpeed",
+   "kmh": 34,
+   "hold": 1,
+   "then": "rewind",
+   "text": "town.past_lights",
+   "passes": [
+    "dark"
+   ]
+  },
+  {
+   "type": "walkerNotGivenWay",
+   "piece": "town-n-road",
+   "from": 249,
+   "to": 251,
+   "then": "rewind",
+   "text": "town.night_walker",
+   "passes": [
+    "dark"
+   ]
+  },
+  {
+   "type": "offRoad",
+   "by": 0.2,
+   "then": "rewind",
+   "text": "town.night_edge",
+   "passes": [
+    "dark"
+   ]
+  }
+ ],
+ "stars": {
+  "safe": {
+   "passes": [
+    "cake",
+    "lights",
+    "circle",
+    "rail",
+    "market",
+    "main",
+    "dark"
+   ],
+   "rewinds": 1
+  },
+  "careful": [
+   {
+    "type": "keptLeft",
+    "share": 0.9,
+    "passes": [
+     "market",
+     "main",
+     "dark"
+    ]
+   },
+   {
+    "type": "lookedBefore",
+    "looks": [
+     "leftMirror",
+     "leftShoulder",
+     "rightMirror",
+     "rightShoulder"
+    ],
+    "within": 8,
+    "before": "junction",
+    "passes": [
+     "cake",
+     "circle"
+    ]
+   },
+   {
+    "type": "noHornOveruse"
+   }
+  ],
+  "carefulAtLeast": 3
+ }
+}

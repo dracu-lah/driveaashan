@@ -1,0 +1,15 @@
+.vd-ui .mark {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 10px 0;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  font: var(--label);
+}
+
+.vd-ui .mark.law {
+  border-color: var(--law);
+  border-radius: 0;
+  background: var(--law);
+  color: #fff;
+}

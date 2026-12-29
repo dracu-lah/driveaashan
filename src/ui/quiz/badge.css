@@ -1,0 +1,49 @@
+.vd-ui .badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 12px 0;
+  border: var(--edge) solid var(--seat);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font: var(--label);
+
+  i {
+    flex: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--seat);
+  }
+}
+
+.vd-ui .seat-0 {
+  --seat: var(--teal);
+}
+
+.vd-ui .seat-1 {
+  --seat: var(--laterite);
+}
+
+.vd-ui .seat-2 {
+  --seat: var(--law);
+}
+
+.vd-ui .seat-3 {
+  --seat: var(--ink);
+}
+
+.vd-ui .badge.seat-1 i {
+  border-radius: 2px;
+}
+
+.vd-ui .badge.seat-2 i {
+  border-radius: 2px;
+  transform: rotate(45deg) scale(0.85);
+}
+
+.vd-ui .badge.seat-3 i {
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  border-radius: 0;
+}

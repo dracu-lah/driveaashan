@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "id": "drill",
+  "title": "drill.title",
+  "errand": "drill.errand",
+  "cargo": "none",
+  "roads": [
+    "P01"
+  ],
+  "profile": {
+    "P01": {
+      "width": 5.5,
+      "grade": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "blockers": [],
+  "props": [],
+  "defaults": {
+    "vehicle": "small",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1.0,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 2
+    }
+  },
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P01"
+        }
+      ],
+      "start": {
+        "piece": "P01",
+        "s": 20,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P01",
+        "s": 20,
+        "t": -1.2,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0
+          },
+          "do": [
+            {
+              "hint": "drill.clutch_down"
+            }
+          ]
+        },
+        {
+          "when": {
+            "selector": "D"
+          },
+          "do": [
+            {
+              "hint": "drill.little_accelerator"
+            }
+          ],
+          "chain": true
+        },
+        {
+          "when": {
+            "after": 3
+          },
+          "do": [
+            {
+              "hint": "drill.up_to_bite"
+            }
+          ],
+          "chain": true
+        },
+        {
+          "when": {
+            "handbrake": false
+          },
+          "do": [
+            {
+              "hint": "drill.clutch_up_slowly"
+            }
+          ],
+          "chain": true
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P01",
+              "s": 35
+            }
+          },
+          "do": [
+            {
+              "hint": "drill.stop_again"
+            }
+          ],
+          "chain": true
+        },
+        {
+          "when": {
+            "stopped": 1
+          },
+          "do": [
+            {
+              "hint": "drill.real_bite"
+            },
+            {
+              "hint": "drill.real_hand"
+            }
+          ],
+          "chain": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "alone",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P01",
+        "s": 165
+      }
+    }
+  ],
+  "rules": [],
+  "stars": {
+    "safe": {
+      "passes": [
+        "A"
+      ],
+      "rewinds": 0
+    },
+    "careful": []
+  }
+}

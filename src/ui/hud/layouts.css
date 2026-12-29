@@ -1,0 +1,218 @@
+/* Left-handed: steering moves right; pedals and horn move left. Brake stays left of
+   the accelerator, mirrors and signals stay on their real side. */
+.hud[data-hand='left'] .hud-steer {
+  left: auto;
+  right: 0;
+}
+
+.hud[data-hand='left'] .hud-pedals {
+  right: auto;
+  left: var(--l);
+}
+
+.hud[data-hand='left'] .hud-horn {
+  right: auto;
+  left: var(--l);
+}
+
+.hud[data-hand='left'] .hud-middle {
+  left: calc(var(--l) + var(--pedals-w) + 8px);
+  right: calc(var(--r) + var(--pad-w) + 8px);
+}
+
+@media (width >= 700px) {
+  .hud {
+    --band-w: 460px;
+  }
+}
+
+@media (width >= 844px) {
+  .hud[data-big-mirrors] {
+    --mirror-w: 180px;
+    --mirror-h: 112px;
+  }
+
+  .hud[data-larger] {
+    --pedal-h: 128px;
+    --brake-w: 96px;
+    --go-w: 86px;
+    --pad-w: 232px;
+    --pad-h: 106px;
+  }
+}
+
+/* The same step on a phone held sideways, where there is less room to grow. */
+@media (width < 844px) and (orientation: landscape) {
+  .hud[data-larger] {
+    --pedal-h: 96px;
+    --brake-w: 80px;
+    --go-w: 68px;
+    --pad-w: 184px;
+    --pad-h: 88px;
+  }
+
+  .hud[data-larger][data-split][data-ride='motorcycle'] {
+    --brake-w: 60px;
+    --go-w: 76px;
+    --pedals-w: 212px;
+  }
+
+  .hud[data-larger] .control:is(.control-brake, .control-rearBrake, .control-frontBrake, .control-accelerator, .control-horn) .word {
+    font-size: 1.125rem;
+  }
+}
+
+/* Reverse on a narrow screen: both side mirrors, smaller, leave the hint its width. */
+@media (width < 800px) and (orientation: landscape) {
+  .hud:not([data-ride='bus'], [data-ride='lorry'])[data-open-leftMirror][data-open-rightMirror] {
+    --mirror-w: 112px;
+    --mirror-h: 80px;
+  }
+}
+
+/* Both side mirrors open is backing: where there is room, a little larger. */
+@media (width >= 800px) and (orientation: landscape) {
+  .hud:not([data-big-mirrors])[data-open-leftMirror][data-open-rightMirror] {
+    --mirror-w: 144px;
+  }
+
+  /* Not `--mirror-h`: Carry on is placed by it, and must not move as mirrors open. */
+  .hud:not([data-big-mirrors], [data-ride='bus'], [data-ride='lorry'])[data-open-leftMirror][data-open-rightMirror] :is(.frame-leftMirror, .frame-rightMirror) {
+    height: 92px;
+  }
+}
+
+/* Browser bars showing. */
+@media (height <= 340px) and (orientation: landscape) {
+  .hud {
+    --b: calc(env(safe-area-inset-bottom, 0px) + 8px);
+    --mirror-h: 72px;
+  }
+}
+
+/* Upright: the first drive only. Open mirrors share a place under the buttons,
+   since the top row has no room beside itself. */
+@media (orientation: portrait) {
+  .hud {
+    --pad-w: min(200px, 100vw - 200px);
+    --row: calc(var(--t) + 80px);
+    --slot: calc(var(--row) + 128px);
+    --band-l: var(--l);
+    --band-r: calc(var(--r) + 56px);
+    --band-t: calc(var(--row) + 72px);
+    --band-w: 460px;
+  }
+
+  /* No look or signal buttons under the mirrors: the hint takes their place, above the road far ahead. */
+  .hud:where(:not(:has(:is(.control-lookLeft, .control-lookRight, .control-signalLeft, .control-signalRight):not([data-off])))) {
+    --band-r: var(--r);
+    --band-t: calc(var(--t) + 56px);
+  }
+
+  /* No mirror or look buttons: the free top row, as when lying. */
+  .hud:where(:not(:has(:is(.control-leftMirror, .control-rightMirror, .control-insideMirror, .control-roadMirror, .control-lookLeft, .control-lookRight):not([data-off])))) {
+    --band-r: var(--r);
+    --band-t: var(--t);
+  }
+
+  /* Too narrow for a signal beside its look: the three stack. */
+  .hud .control-insideMirror {
+    flex-direction: column;
+    gap: 0;
+    width: 84px;
+  }
+
+  /* No room here for the larger text to grow these: it would push them into their neighbours. */
+  .hud :is(.control-insideMirror, .control-roadMirror, .control-horn) .word {
+    font-size: 16px;
+  }
+
+  .hud .hud-side-left {
+    grid-template-columns: auto;
+    grid-template-areas: 'mirror' 'look' 'signal';
+  }
+
+  .hud .hud-side-right {
+    grid-template-columns: auto;
+    grid-template-areas: 'mirror' 'look' 'signal';
+  }
+
+  .hud:is(
+    [data-open-leftMirror],
+    [data-open-rightMirror],
+    [data-open-insideMirror],
+    [data-open-roadMirror],
+    [data-open-leftMirror][data-open-rightMirror]
+  ) {
+    --band-l: var(--l);
+    --band-r: calc(var(--r) + 56px);
+    --band-t: calc(var(--row) + 72px);
+  }
+
+  /* One short row fits above the open mirror; below it the line would lie on the road. */
+  .hud:is([data-open-leftMirror], [data-open-rightMirror], [data-open-insideMirror], [data-open-roadMirror]) .hud-hint {
+    font-size: 1rem;
+  }
+
+  .hud-middle,
+  .hud[data-hand] .hud-middle {
+    left: var(--l);
+    right: auto;
+    bottom: calc(var(--b) + var(--pedal-h) + 16px);
+    align-items: flex-start;
+  }
+
+  .hud-horn,
+  .hud[data-hand] .hud-horn {
+    left: auto;
+    right: var(--r);
+  }
+
+  .hud-pause,
+  .hud[data-hand='left'] .hud-pause {
+    top: calc(var(--row) + 72px);
+    left: auto;
+    right: var(--r);
+  }
+}
+
+@media (orientation: portrait) and (width < 400px) {
+  .hud {
+    --mirror-w: 164px;
+  }
+}
+
+/* Held sideways, taller pedals or a key name lift the horn into the sound labels: it sits closer to the pedals. */
+@media (orientation: landscape) {
+  .hud:is([data-larger], [data-keys]) .hud-horn {
+    bottom: calc(var(--b) + var(--pedal-h) + 8px);
+  }
+}
+
+/* The larger step upright: taller pedals and pad, and wider buttons at the sides. */
+@media (orientation: portrait) {
+  .hud[data-larger] {
+    --pedal-h: 104px;
+    --brake-w: 80px;
+    --go-w: 68px;
+    --pad-h: 96px;
+  }
+
+  .hud[data-larger] .hud-buttons .control,
+  .hud[data-larger] .control-horn {
+    min-height: 56px !important;
+  }
+
+  .hud[data-larger][data-split][data-ride='motorcycle'] {
+    --brake-w: 60px;
+    --go-w: 76px;
+    --pedals-w: 212px;
+  }
+}
+
+/* REAR, FRONT and GO leave less of an upright screen to the steering pad. */
+@media (orientation: portrait) {
+  .hud[data-split][data-ride='motorcycle'] {
+    --pad-w: min(200px, 100vw - 240px);
+  }
+}

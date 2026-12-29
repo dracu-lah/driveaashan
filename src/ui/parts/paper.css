@@ -1,0 +1,23 @@
+/* Paper card: running stitch, and a kasavu edge on the left. */
+.paper {
+  box-sizing: border-box;
+  position: relative;
+  padding: 16px 20px 16px 28px;
+  border-radius: var(--round-l);
+  background:
+    linear-gradient(90deg, transparent 10px, var(--thread) 0 14px, transparent 0 16px, var(--thread) 0 17.5px, transparent 0),
+    var(--paper);
+  box-shadow: 0 4px 0 rgb(18 56 54 / 18%);
+  font: var(--body);
+  rotate: var(--tilt);
+}
+
+.paper::after {
+  content: '';
+  position: absolute;
+  inset: 7px 7px 7px 22px;
+  border: 2px dashed color-mix(in srgb, var(--thread) 60%, transparent);
+  border-radius: 14px;
+  pointer-events: none;
+}
+

@@ -1,0 +1,145 @@
+{
+ "roads": {
+  "P01": {
+   "seed": 161,
+   "poles": "right",
+   "houses": [
+    {
+     "s": 70,
+     "side": "left",
+     "kind": "tiled",
+     "paint": "plasterCream",
+     "back": 5
+    },
+    {
+     "s": 130,
+     "side": "right",
+     "kind": "flat",
+     "paint": "plasterBlue",
+     "back": 6
+    }
+   ],
+   "clear": []
+  },
+  "join-1.6-P03": {
+   "seed": 163,
+   "poles": "right",
+   "houses": [
+    {
+     "s": 60,
+     "side": "right",
+     "kind": "flat",
+     "paint": "plasterGreen",
+     "back": 6
+    },
+    {
+     "s": 130,
+     "side": "left",
+     "kind": "tiled",
+     "paint": "plasterCream",
+     "back": 6
+    }
+   ],
+   "clear": [
+    {
+     "from": 85,
+     "to": 115,
+     "side": "left"
+    }
+   ]
+  },
+  "join-1.6-P16": {
+   "landmarks": "P16"
+  },
+  "join-1.6-P04": {
+   "seed": 164,
+   "poles": "right",
+   "houses": [
+    {
+     "s": 140,
+     "side": "left",
+     "kind": "tiled",
+     "paint": "plasterCream",
+     "back": 5
+    },
+    {
+     "s": 250,
+     "side": "right",
+     "kind": "flat",
+     "paint": "plasterBlue",
+     "back": 5
+    }
+   ],
+   "clear": []
+  },
+  "join-1.6-P11": {
+   "seed": 166,
+   "poles": "right",
+   "houses": [
+    {
+     "s": 62,
+     "side": "right",
+     "kind": "tiled",
+     "paint": "plasterCream",
+     "back": 5
+    },
+    {
+     "s": 134,
+     "side": "right",
+     "kind": "flat",
+     "paint": "plasterGreen",
+     "back": 6
+    }
+   ],
+   "clear": [
+    {
+     "from": 96,
+     "to": 176,
+     "side": "left"
+    }
+   ],
+   "yard": "yard"
+  }
+ },
+ "paintedHumps": [
+  {
+   "piece": "join-1.6-P03",
+   "s": 104
+  }
+ ],
+ "lowSun": [
+  "car",
+  "reply-car",
+  "silent-scooter"
+ ],
+ "people": [
+  {
+   "piece": "join-1.6-P11",
+   "s": 141.5,
+   "t": -11,
+   "look": "umbrellaElder",
+   "turn": 150
+  },
+  {
+   "piece": "join-1.6-P11",
+   "s": 143.5,
+   "t": -10.2,
+   "look": "schoolChildren",
+   "turn": 130
+  },
+  {
+   "piece": "join-1.6-P11",
+   "s": 141,
+   "t": -13,
+   "look": "headLoad",
+   "turn": 140
+  },
+  {
+   "piece": "join-1.6-P11",
+   "s": 145,
+   "t": -12,
+   "look": "wheelchairUser",
+   "turn": 170
+  }
+ ]
+}

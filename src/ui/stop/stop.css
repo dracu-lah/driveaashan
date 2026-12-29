@@ -1,0 +1,63 @@
+/* A sheet at the foot, as high as its words, so the scene above leads. */
+.vd-ui .screen-stop {
+  flex-direction: row;
+  align-items: stretch;
+  width: min(720px, 100%);
+  height: fit-content;
+  max-height: 60dvh;
+  margin-bottom: 0;
+  border-radius: var(--round-l) var(--round-l) 0 0;
+  background: var(--paper);
+}
+
+.screen-stop::backdrop {
+  background: none;
+}
+
+.screen-stop .speaker {
+  font-weight: 700;
+  color: var(--teal);
+}
+
+.screen-stop .said {
+  /* Room for the descenders under the last line, which else scroll. */
+  padding-bottom: 2px;
+  font: var(--hint);
+}
+
+.vd-ui .screen-stop .screen-actions {
+  flex: none;
+  align-items: flex-end;
+  margin: 0;
+  padding: 0;
+  background: none;
+}
+
+.vd-ui .screen-stop .screen-actions {
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* Side by side lying, so two answers make the sheet no higher than one. */
+.vd-ui .screen-stop .screen-actions .btn {
+  width: 130px;
+}
+
+@media (orientation: portrait) {
+  .vd-ui .screen-stop {
+    flex-direction: column;
+  }
+
+  .vd-ui .screen-stop .screen-actions {
+    flex-direction: column;
+  }
+
+  .vd-ui .screen-stop .screen-actions .btn {
+    width: 100%;
+  }
+}
+
+.screen-stop .card-line {
+  margin-top: 4px;
+}

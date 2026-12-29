@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "id": "park.7",
+  "title": "level.park_7.title",
+  "errand": "level.park_7.errand",
+  "cargo": "none",
+  "roads": [
+    "P02"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [],
+  "defaults": {
+    "vehicle": "small",
+    "otherSpeedKmh": 10,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 1,
+      "gap": 2
+    }
+  },
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 110,
+        "t": -8,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 110,
+        "t": -8,
+        "kmh": 0
+      },
+      "camera": [
+        {
+          "at": {
+            "at": {
+              "piece": "P02",
+              "s": 90
+            }
+          },
+          "view": "tilted"
+        },
+        {
+          "at": {
+            "selector": "R"
+          },
+          "view": "reverse"
+        },
+        {
+          "at": {
+            "handbrake": true
+          },
+          "view": "top"
+        }
+      ],
+      "beats": [
+        {"when": {"at": {"piece": "P02", "s": 90}}, "do": [{"glow": "signal"}]},
+        {"when": {"selector": "R"}, "do": [{"glow": "look"}]},
+        {"when": {"handbrake": true}, "do": [{"hint": "park.fix"}]}
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 320
+      },
+      "yard": {
+        "piece": "P02",
+        "from": 90,
+        "to": 130
+      },
+      "endOnHandbrake": true,
+      "ground": {
+        "shape": "parallel",
+        "m": 1.2,
+        "piece": "P02",
+        "s": 110
+      }
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 110,
+        "t": -8,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 110,
+        "t": -8,
+        "kmh": 0
+      },
+      "camera": [
+        {
+          "at": {
+            "at": {
+              "piece": "P02",
+              "s": 90
+            }
+          },
+          "view": "tilted"
+        },
+        {
+          "at": {
+            "selector": "R"
+          },
+          "view": "reverse"
+        },
+        {
+          "at": {
+            "handbrake": true
+          },
+          "view": "top"
+        }
+      ],
+      "beats": [],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 320
+      },
+      "yard": {
+        "piece": "P02",
+        "from": 90,
+        "to": 130
+      },
+      "endOnHandbrake": true,
+      "ground": {
+        "shape": "parallel",
+        "m": 1.2,
+        "piece": "P02",
+        "s": 110,
+        "mirror": true
+      }
+    }
+  ],
+  "rules": [
+    {"type": "reverseSpeed", "kmh": 10, "hold": 0.5, "then": "rewind", "text": "park.reverse_fast"},
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "park.parallel.touched"
+    },
+    {
+      "type": "zoneSpeed",
+      "zone": "yard",
+      "piece": "P02",
+      "from": 90,
+      "to": 130,
+      "kmh": 10,
+      "hold": 1,
+      "then": "note",
+      "text": "park.walking_pace"
+    },
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "park.off_road"
+    },
+    {
+      "type": "reversedWithoutLook",
+      "within": 6,
+      "looks": [
+        "leftMirror",
+        "leftShoulder",
+        "rightMirror",
+        "rightShoulder",
+        "rear"
+      ],
+      "then": "note",
+      "text": "park.look_first"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "lookedBefore",
+        "looks": [
+          "leftMirror",
+          "leftShoulder",
+          "rightMirror",
+          "rightShoulder",
+          "rear"
+        ],
+        "within": 6,
+        "before": "reversing"
+      },
+      {
+        "type": "speedAtMost",
+        "kmh": 10,
+        "at": {
+          "piece": "P02",
+          "from": 90,
+          "to": 130
+        }
+      }
+    ]
+  }
+}

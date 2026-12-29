@@ -1,0 +1,86 @@
+.hud .control-steer {
+  width: 100%;
+  height: 100%;
+  background: none;
+  border: 0;
+}
+
+.hud .control-steer:active,
+.hud .control-steer[data-pressed] {
+  background: none;
+  transform: none;
+}
+
+.hud .pad {
+  position: absolute;
+  left: var(--l);
+  bottom: var(--b);
+  display: grid;
+  place-items: end center;
+  width: var(--pad-w);
+  height: var(--pad-h);
+  padding-bottom: 4px;
+  /* No panel until it is held: the arrows and wheel mark the place, and the road shows through. */
+  border: 2px solid transparent;
+  border-radius: 999px;
+}
+
+.hud .pad :is(svg, .word) {
+  filter: drop-shadow(0 0 3px var(--night));
+}
+
+.vd-ui[data-contrast='strong'] .hud .pad {
+  border-color: var(--paper);
+  background: var(--panel);
+}
+
+.hud .control-steer:active .pad {
+  border-color: var(--paper);
+  background: var(--panel);
+}
+
+.hud .pad svg {
+  fill: none;
+  stroke: var(--paper);
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* The arrows stretch with the pad; the wheel that moves keeps its size. */
+.hud .ways {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hud .nub {
+  position: absolute;
+  top: 4px;
+  left: calc(50% - 22px);
+  width: 44px;
+  height: 44px;
+}
+
+.hud .nub circle {
+  fill: var(--night);
+  stroke-width: 6;
+}
+
+.hud .fill {
+  position: absolute;
+  inset: 0;
+  background: var(--teal);
+  transform: scaleY(0);
+  transform-origin: bottom;
+}
+
+.control-accelerator > :not(.fill) {
+  position: relative;
+}
+
+.hud[data-hand='left'] .pad {
+  left: auto;
+  right: var(--r);
+}

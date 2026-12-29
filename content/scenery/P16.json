@@ -1,0 +1,73 @@
+{
+  "road": "P16",
+  "landmarks": [
+    {
+      "kind": "transformerStop",
+      "label": "Transformer bus stop",
+      "side": "left",
+      "back": 3,
+      "toDriver": 32,
+      "unconfirmed": true,
+      "question": "Transformer bus stop, not yet confirmed: the side of the road, the shelter and the transformer."
+    },
+    {
+      "kind": "hill",
+      "label": "The hill opposite",
+      "side": "right",
+      "back": 0,
+      "unconfirmed": true,
+      "question": "The hill, its rock face and the climbing road, not yet confirmed: height, steepness, rock colour, where the road starts."
+    },
+    {
+      "kind": "masjid",
+      "label": "Juma Masjid",
+      "side": "left",
+      "back": 6,
+      "toDriver": 28,
+      "unconfirmed": true,
+      "question": "The masjid, not yet confirmed: colours, dome, minaret, floors, wall and side of the road."
+    },
+    {
+      "kind": "teaStall",
+      "label": "Chaya kada",
+      "side": "right",
+      "back": 2.6,
+      "toDriver": 30,
+      "unconfirmed": true,
+      "question": "The chaya kada, not yet confirmed: side of the road, roof, walls, bench and jars."
+    },
+    {
+      "kind": "busStop",
+      "label": "Tiled bus stop",
+      "side": "left",
+      "back": 1.6,
+      "toDriver": 12,
+      "unconfirmed": true,
+      "question": "The tiled bus stop, not yet confirmed: side of the road, shape of the shelter and colours."
+    }
+  ],
+  "walkers": [
+    { "look": 1, "s": 128, "side": "left", "out": 3.4, "reach": 9 },
+    { "look": 5, "s": 203, "side": "left", "out": 3.8, "reach": 8 },
+    { "look": 3, "s": 244, "side": "right", "out": 3.6, "reach": 8 }
+  ],
+  "scenery": {
+    "seed": 16,
+    "poles": "right",
+    "houses": [
+      { "s": 150, "side": "right", "kind": "tiled", "paint": "plasterCream", "back": 8 },
+      { "s": 236, "side": "left", "kind": "flat", "paint": "plasterGreen", "back": 5 },
+      { "s": 256, "side": "left", "kind": "tiled", "paint": "plasterPink", "back": 4 },
+      { "s": 366, "side": "left", "kind": "flat", "paint": "plasterBlue" },
+      { "s": 396, "side": "right", "kind": "tiled" }
+    ],
+    "clear": [
+      { "from": 0, "to": 98, "side": "left", "beyond": 2 },
+      { "from": 0, "to": 170, "side": "right", "beyond": 1.5 },
+      { "from": 112, "to": 215, "side": "left", "beyond": 1.8 },
+      { "from": 165, "to": 232, "side": "right", "beyond": 1.8 },
+      { "from": 250, "to": 360, "side": "right" },
+      { "from": 272, "to": 340, "side": "left", "beyond": 2 }
+    ]
+  }
+}

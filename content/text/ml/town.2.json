@@ -1,0 +1,16 @@
+{
+  "level.town_2.title": {"text":"വലത്തേക്ക് തിരിവ്","mark":"unconfirmed","approved":false},
+  "level.town_2.errand": {"text":"കടയിലേക്ക് വലത്തേക്ക് തിരിയൂ.","mark":"unconfirmed","approved":false},
+  "town.signal_right": {"text": "വലത്തേക്ക് സിഗ്നൽ. വേഗം 20-ൽ താഴെ. നടുവരയ്ക്ക് അടുത്തേക്ക് നീങ്ങൂ.", "short": "വലത് സിഗ്നൽ, 20, നടുവിൽ", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.wait_straight": {"text":"കാത്തുനിൽക്കുമ്പോൾ ചക്രങ്ങൾ നേരെ വയ്ക്കൂ.","short":"ചക്രങ്ങൾ നേരെ","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.behind_bus": {"text":"ബസിന് പിന്നിൽ ആരെങ്കിലും ഉണ്ടാകാം.","short":"ബസിന് പിന്നിൽ നോക്കൂ","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.made_brake_oncoming": {"text":"അവർക്ക് നിങ്ങൾക്കായി ബ്രേക്ക് ചെയ്യേണ്ടി വന്നു. അവർ പോകുംവരെ കാത്തുനിൽക്കൂ.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.bus_hid": {"text":"ബസ് സ്കൂട്ടറിനെ മറച്ചു. അതിന് പിന്നിലെ റോഡ് കാണുംവരെ കാത്തുനിൽക്കൂ.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.cut_corner": {"text":"നിങ്ങൾ വളവ് മുറിച്ചു കടന്നു. നടുവിലൂടെ ചുറ്റി പോകൂ.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.walker": {"text":"ഒരാൾ റോഡ് മുറിച്ചു കടക്കുകയായിരുന്നു. നിർത്തി അവരെ കടത്തിവിടൂ.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.turn_slow": {"text":"തിരിവിന് വേഗം കൂടുതലായി. ജങ്ഷന് മുമ്പ് വേഗം കുറയ്ക്കൂ.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.wrong_way": {"text":"ഇത് കടയിലേക്കുള്ള വഴിയല്ല. ജങ്ഷനിൽ വലത്തേക്ക് തിരിയൂ.","mark":"unconfirmed","approved":false},
+  "town.signal_turn_right": {"text":"തിരിയുന്നതിന് മുമ്പ് വലത്തേക്ക് സിഗ്നൽ ഇടൂ.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.near_middle": {"text":"വലത്തേക്ക് തിരിയുന്നതിന് മുമ്പ് നടുവരയ്ക്ക് അടുത്തേക്ക് നീങ്ങൂ.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked","approved":false},
+  "level.town_2.limit": {"text": "ശരിക്കുള്ള കവലയിൽ മതിലിനും നിർത്തിയിട്ട വണ്ടികൾക്കും അപ്പുറം നിങ്ങൾ തന്നെ നോക്കണം.", "mark": "unconfirmed", "approved": false}
+}

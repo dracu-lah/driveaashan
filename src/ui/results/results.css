@@ -1,0 +1,190 @@
+/* A card beside the living scene: at the right, or at the foot. */
+.vd-ui .screen-results {
+  width: 45%;
+  margin: 0 0 0 auto;
+  gap: 6px;
+  --pad-r: calc(env(safe-area-inset-right, 0px) + 10px);
+  --pad-l: 10px;
+  border-radius: var(--round-l) 0 0 var(--round-l);
+}
+
+/* Wider, so that the three Malayalam star names stand abreast and the sentence under them shows. */
+.vd-ui:lang(ml) .screen-results {
+  width: 54%;
+}
+
+.screen-results::backdrop {
+  background: none;
+}
+
+.screen-results .screen-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  container-type: inline-size;
+}
+
+.vd-ui .screen-results .lamps {
+  padding-top: 8px;
+}
+
+.screen-results .screen-body > * {
+  flex: none;
+}
+
+/* A narrow card: a smaller board, with room for the slant of its ends. */
+.vd-ui .screen-results .board {
+  max-width: calc(100% - 16px);
+  min-height: 38px;
+  font: var(--heading);
+}
+
+.screen-results .notes {
+  display: grid;
+  gap: 8px;
+}
+
+/* The fade lies here at the end of the list. */
+.screen-results .screen-body > :last-child {
+  margin-bottom: 20px;
+}
+
+.screen-results .practise {
+  text-align: center;
+}
+
+.screen-results .star-row .lamp {
+  --size: 36px !important;
+}
+
+.screen-results summary {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  color: var(--teal-deep);
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* The next step has its own row under the two quieter ones. */
+.vd-ui .screen-results .screen-actions {
+  justify-content: center;
+  gap: 6px 8px;
+}
+
+.vd-ui .screen-results .screen-actions .btn {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 48px;
+  padding-inline: 8px;
+  font-size: 1rem;
+}
+
+/* The two quieter ones share a row, and wrap their words before taking another. */
+.vd-ui .screen-results .screen-actions .btn:not(.primary) {
+  flex-basis: 0;
+}
+
+.vd-ui .screen-results .screen-actions .btn:not(.primary):nth-child(2) {
+  flex-grow: 3;
+}
+
+.vd-ui .screen-results .screen-actions .btn.primary {
+  order: 1;
+  flex-basis: 100%;
+  font: var(--button);
+  /* The next level's name has a line of its own, so a long one is not broken inside a word. */
+  white-space: pre-line;
+}
+
+@media (orientation: portrait) {
+  .vd-ui .screen-results,
+  .vd-ui:lang(ml) .screen-results {
+    width: 100%;
+    /* Tall enough for "More" to show whole above the buttons, also in Malayalam. */
+    height: 70dvh;
+    margin: auto auto 0;
+    border-radius: var(--round-l) var(--round-l) 0 0;
+  }
+
+  .vd-ui .screen.screen-results > .screen-body::after {
+    height: 1.5em;
+    margin-top: -1.25em;
+  }
+}
+
+/* A short phone on its side: closer lines, so "More" clears the fade at the end of the card. */
+@media (orientation: landscape) and (max-height: 420px) {
+  .screen-results .screen-body {
+    gap: 0;
+  }
+
+  .screen-results p {
+    margin-block: 2px;
+  }
+
+  .screen-results summary,
+  .vd-ui .chaya-open .btn {
+    min-height: 44px;
+  }
+
+  /* A shorter fade: at the end of the list it stays off the last line. */
+  .vd-ui .screen.screen-results > .screen-body::after {
+    height: 1.5em;
+    margin-top: -1.25em;
+  }
+}
+
+/* Long Malayalam words do not fit three abreast in a narrow card: one lamp to a row, without the string. */
+@container (width < 270px) {
+  .vd-ui:lang(ml) .lamps {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 0;
+  }
+
+  .vd-ui:lang(ml) .lamps::before {
+    content: none;
+  }
+
+  .vd-ui:lang(ml) .star-row {
+    grid-template-columns: 36px minmax(0, 1fr);
+    justify-items: start;
+    align-items: center;
+    column-gap: 8px;
+    padding-top: 0;
+    text-align: start;
+  }
+
+  .vd-ui:lang(ml) .star-row .lamp {
+    grid-row: span 2;
+  }
+}
+
+/* Quiet, and out of the way of the stars. */
+.send-bay {
+  float: right;
+  margin: 0 0 4px 8px;
+}
+
+.vd-ui .send-bay .btn {
+  min-height: 44px;
+  font: var(--label);
+}
+
+.vd-ui .screen-results .chaya-open {
+  text-align: center;
+}
+
+.vd-ui .chaya-open .btn {
+  min-height: 48px;
+  font: var(--label);
+}
+
+/* A short phone on its side: a long headline must not push the stars' words off the card. */
+@media (orientation: landscape) and (max-height: 420px) {
+  .vd-ui .screen-results .board {
+    min-height: 32px;
+    font-size: 1.0625rem;
+  }
+}

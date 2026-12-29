@@ -1,0 +1,9 @@
+{
+  "more.title": {"text": "കൂടുതൽ", "mark": "unconfirmed", "approved": false},
+  "more.busy": {"text": "തിരക്കുള്ള റോഡ്", "mark": "unconfirmed", "approved": false},
+  "more.busy_car": {"text": "ഇവിടെ നിങ്ങൾ ഓടിക്കുന്നത് കാറാണ്, ബസ്സോ ലോറിയോ അല്ല.", "mark": "unconfirmed", "approved": false},
+  "more.busy_note": {"text": "നോക്കി പഠിക്കാം. ശരിക്കുള്ള റോഡ് കൂടുതൽ കടുപ്പമാണ്.", "mark": "unconfirmed", "approved": false},
+  "more.parking_note": {"text": "തുറന്ന ഗ്രൗണ്ടിൽ പതുക്കെ പരിശീലിക്കാം.", "mark": "unconfirmed", "approved": false},
+  "more.friends": {"text": "കൂട്ടുകാർക്കൊപ്പം പരിശീലനം", "mark": "unconfirmed", "approved": false},
+  "more.friends_note": {"text": "പാർക്കിങ് മത്സരവും റോഡ് ചോദ്യങ്ങളും, ഒരു ഫോണിൽ.", "mark": "unconfirmed", "approved": false}
+}

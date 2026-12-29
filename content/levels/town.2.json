@@ -1,0 +1,681 @@
+{
+  "schema": 1,
+  "id": "town.2",
+  "title": "level.town_2.title",
+  "errand": "level.town_2.errand",
+  "cargo": "pressureCooker",
+  "roads": [
+    "town-t1-stem",
+    "town-t1-left",
+    "town-t1-right",
+    "town-t1-west",
+    "town-t1-east",
+    "town-t1-through"
+  ],
+  "boxes": [
+    "town-t1-box"
+  ],
+  "unconfirmed": [
+    "Sizes of the junction, the walls, the speed of the turn and the other traffic are our own choice.",
+    "A road user has been made to brake when it needs more than half of its full braking: the half is our choice.",
+    "Regulations 8(2), 9(1) and 39 of G.S.R. 634(E), 2017, are not checked against the 2020 amendment, so no line has a law mark.",
+    "No clause says who waits when turning right across oncoming traffic: our reading of 9(1), with no law mark.",
+    "How near the middle line to wait is our choice.",
+    "The 22 km/h allowed through the turn is our choice."
+  ],
+  "props": [],
+  "profile": {},
+  "blockers": [
+    {
+      "id": "stemL",
+      "type": "wall",
+      "piece": "town-t1-stem",
+      "from": 0,
+      "to": 80,
+      "side": "left",
+      "back": 0.6,
+      "height": 1.2
+    },
+    {
+      "id": "stemR",
+      "type": "wall",
+      "piece": "town-t1-stem",
+      "from": 0,
+      "to": 80,
+      "side": "right",
+      "back": 0.6,
+      "height": 1.2
+    },
+    {
+      "id": "westN",
+      "type": "wall",
+      "piece": "town-t1-west",
+      "from": 0,
+      "to": 80,
+      "side": "right",
+      "back": 0.6,
+      "height": 1.2
+    },
+    {
+      "id": "westS",
+      "type": "wall",
+      "piece": "town-t1-west",
+      "from": 0,
+      "to": 80,
+      "side": "left",
+      "back": 3,
+      "height": 1.2
+    },
+    {
+      "id": "eastN",
+      "type": "wall",
+      "piece": "town-t1-east",
+      "from": 0,
+      "to": 80,
+      "side": "left",
+      "back": 0.6,
+      "height": 1.2
+    },
+    {
+      "id": "eastS",
+      "type": "wall",
+      "piece": "town-t1-east",
+      "from": 0,
+      "to": 80,
+      "side": "right",
+      "back": 3,
+      "height": 1.2
+    }
+  ],
+  "defaults": {
+    "vehicle": "small",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 2
+    }
+  },
+  "vehicles": [
+    "small",
+    "larger",
+    "scooter",
+    "motorcycle",
+    "auto"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "town-t1-west",
+          "rev": true
+        },
+        {
+          "piece": "town-t1-left",
+          "rev": true
+        },
+        {
+          "piece": "town-t1-stem",
+          "rev": true
+        }
+      ],
+      "start": {
+        "piece": "town-t1-west",
+        "rev": true,
+        "s": 20,
+        "t": -1.05,
+        "kmh": 15
+      },
+      "restart": {
+        "piece": "town-t1-west",
+        "rev": true,
+        "s": 35,
+        "t": -1.05,
+        "kmh": 10
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "at": {
+              "piece": "town-t1-west",
+              "rev": true,
+              "s": 48
+            }
+          },
+          "do": [
+            {
+              "hint": "town.signal_right"
+            },
+            {
+              "glow": "signal"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "town-t1-west",
+              "rev": true,
+              "s": 68
+            }
+          },
+          "do": [
+            {
+              "send": "car",
+              "go": "passPlayer"
+            }
+          ]
+        },
+        {
+          "when": {
+            "stopped": 0.3,
+            "front": {
+              "piece": "town-t1-west",
+              "rev": true,
+              "from": 62,
+              "to": 80
+            }
+          },
+          "do": [
+            {
+              "hint": "town.wait_straight"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "car",
+          "weight": 3,
+          "actors": [
+            {
+              "id": "car",
+              "type": "car",
+              "heading": "same",
+              "track": "main",
+              "order": "first",
+              "t": -1.5,
+              "parkedAt": {
+                "piece": "town-t1-east",
+                "rev": true,
+                "s": 20
+              },
+              "speedKmh": 25,
+              "after": "passPlayer"
+            }
+          ]
+        },
+        {
+          "id": "nothing",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "town-t1-stem",
+        "rev": true,
+        "s": 35
+      },
+      "tracks": {
+        "main": [
+          {
+            "piece": "town-t1-east",
+            "rev": true
+          },
+          {
+            "piece": "town-t1-through"
+          },
+          {
+            "piece": "town-t1-west"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "mouth",
+          "kind": "giveWay",
+          "at": {
+            "piece": "town-t1-west",
+            "rev": true,
+            "s": 80
+          }
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "town-t1-west",
+          "rev": true
+        },
+        {
+          "piece": "town-t1-left",
+          "rev": true
+        },
+        {
+          "piece": "town-t1-stem",
+          "rev": true
+        }
+      ],
+      "start": {
+        "piece": "town-t1-west",
+        "rev": true,
+        "s": 20,
+        "t": -1.05,
+        "kmh": 15
+      },
+      "restart": {
+        "piece": "town-t1-west",
+        "rev": true,
+        "s": 35,
+        "t": -1.05,
+        "kmh": 10
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "at": {
+              "piece": "town-t1-west",
+              "rev": true,
+              "s": 48
+            }
+          },
+          "do": [
+            {
+              "hint": "town.signal_right"
+            },
+            {
+              "glow": "signal"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "town-t1-west",
+              "rev": true,
+              "s": 62
+            }
+          },
+          "do": [
+            {
+              "send": "bus",
+              "go": "passPlayer"
+            },
+            {
+              "send": "scooter",
+              "go": "passPlayer"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "town-t1-west",
+              "rev": true,
+              "s": 70
+            }
+          },
+          "do": [
+            {
+              "hint": "town.behind_bus"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "bus",
+          "weight": 3,
+          "actors": [
+            {
+              "id": "bus",
+              "type": "bus",
+              "heading": "same",
+              "track": "main",
+              "order": "first",
+              "t": -1.7,
+              "parkedAt": {
+                "piece": "town-t1-east",
+                "rev": true,
+                "s": 52
+              },
+              "speedKmh": 18,
+              "after": "passPlayer"
+            },
+            {
+              "id": "scooter",
+              "type": "scooter",
+              "heading": "same",
+              "track": "main",
+              "order": "first",
+              "t": -1.5,
+              "parkedAt": {
+                "piece": "town-t1-east",
+                "rev": true,
+                "s": 28
+              },
+              "speedKmh": 18,
+              "after": "passPlayer"
+            }
+          ]
+        },
+        {
+          "id": "nothing",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "town-t1-stem",
+        "rev": true,
+        "s": 35
+      },
+      "tracks": {
+        "main": [
+          {
+            "piece": "town-t1-east",
+            "rev": true
+          },
+          {
+            "piece": "town-t1-through"
+          },
+          {
+            "piece": "town-t1-west"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "mouth",
+          "kind": "giveWay",
+          "at": {
+            "piece": "town-t1-west",
+            "rev": true,
+            "s": 80
+          }
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "town-t1-west",
+          "rev": true
+        },
+        {
+          "piece": "town-t1-left",
+          "rev": true
+        },
+        {
+          "piece": "town-t1-stem",
+          "rev": true
+        }
+      ],
+      "start": {
+        "piece": "town-t1-west",
+        "rev": true,
+        "s": 20,
+        "t": -1.05,
+        "kmh": 15
+      },
+      "restart": {
+        "piece": "town-t1-west",
+        "rev": true,
+        "s": 35,
+        "t": -1.05,
+        "kmh": 10
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "at": {
+              "piece": "town-t1-west",
+              "rev": true,
+              "s": 62
+            }
+          },
+          "do": [
+            {
+              "send": "bus",
+              "go": "passPlayer"
+            },
+            {
+              "send": "scooter",
+              "go": "passPlayer"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "town-t1-left",
+              "rev": true,
+              "s": 7
+            }
+          },
+          "do": [
+            {
+              "send": "walker",
+              "go": "passPlayer"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "all",
+          "weight": 3,
+          "actors": [
+            {
+              "id": "bus",
+              "type": "bus",
+              "heading": "same",
+              "track": "main",
+              "order": "first",
+              "t": -1.7,
+              "parkedAt": {
+                "piece": "town-t1-east",
+                "rev": true,
+                "s": 52
+              },
+              "speedKmh": 18,
+              "after": "passPlayer"
+            },
+            {
+              "id": "scooter",
+              "type": "scooter",
+              "heading": "same",
+              "track": "main",
+              "order": "first",
+              "t": -1.5,
+              "parkedAt": {
+                "piece": "town-t1-east",
+                "rev": true,
+                "s": 28
+              },
+              "speedKmh": 18,
+              "after": "passPlayer"
+            },
+            {
+              "id": "walker",
+              "type": "walker",
+              "heading": "crossing",
+              "side": "left",
+              "parkedAt": {
+                "piece": "town-t1-stem",
+                "rev": true,
+                "s": 6
+              },
+              "speedKmh": 4,
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "nothing",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "town-t1-stem",
+        "rev": true,
+        "s": 35
+      },
+      "tracks": {
+        "main": [
+          {
+            "piece": "town-t1-east",
+            "rev": true
+          },
+          {
+            "piece": "town-t1-through"
+          },
+          {
+            "piece": "town-t1-west"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "mouth",
+          "kind": "giveWay",
+          "at": {
+            "piece": "town-t1-west",
+            "rev": true,
+            "s": 80
+          }
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "type": "madeThemBrake",
+      "actor": "scooter",
+      "then": "rewind",
+      "text": "town.bus_hid",
+      "passes": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "type": "madeThemBrake",
+      "then": "rewind",
+      "text": "town.made_brake_oncoming"
+    },
+    {
+      "type": "rightHalf",
+      "piece": "town-t1-left",
+      "from": 0,
+      "to": 14,
+      "distance": 0.4,
+      "hold": 0.4,
+      "then": "rewind",
+      "text": "town.cut_corner",
+      "elseText": "town.cut_corner"
+    },
+    {
+      "type": "walkerNotGivenWay",
+      "piece": "town-t1-stem",
+      "from": 5,
+      "to": 7,
+      "then": "rewind",
+      "text": "town.walker",
+      "passes": [
+        "C"
+      ]
+    },
+    {
+      "type": "junctionSpeed",
+      "kmh": 22,
+      "then": "rewind",
+      "text": "town.turn_slow"
+    },
+    {
+      "type": "wrongArm",
+      "then": "rewind",
+      "text": "town.wrong_way"
+    },
+    {
+      "type": "turnSignal",
+      "turn": "right",
+      "piece": "town-t1-left",
+      "from": 0,
+      "to": 14,
+      "then": "note",
+      "text": "town.signal_turn_right"
+    },
+    {
+      "type": "outOfLane",
+      "band": [
+        -1.4,
+        0.3
+      ],
+      "piece": "town-t1-west",
+      "from": 66,
+      "to": 80,
+      "hold": 1,
+      "then": "note",
+      "text": "town.near_middle"
+    },
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "town.kerb"
+    },
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "contact.generic"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "C"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "lookedBefore",
+        "looks": [
+          "leftMirror",
+          "leftShoulder",
+          "rightMirror",
+          "rightShoulder"
+        ],
+        "within": 8,
+        "before": "junction"
+      },
+      {
+        "type": "signalled",
+        "at": {
+          "piece": "town-t1-left",
+          "from": 0,
+          "to": 14
+        }
+      },
+      {
+        "type": "noHornOveruse"
+      }
+    ],
+    "carefulAtLeast": 3
+  }
+}

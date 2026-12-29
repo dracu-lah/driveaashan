@@ -1,0 +1,25 @@
+.vehicles.prose {
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin: 0;
+  }
+
+  /* The Malayalam names are long single words. */
+  .more {
+    font-size: min(1rem, 4vw);
+  }
+}

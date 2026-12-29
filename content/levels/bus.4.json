@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "id": "bus.4",
+  "title": "level.bus_4.title",
+  "errand": "level.bus_4.errand",
+  "cargo": "none",
+  "roads": [
+    "P02",
+    "heavy-hill"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [
+    {
+      "id": "boxA",
+      "type": "stopBox",
+      "piece": "P02",
+      "s": 120,
+      "side": "left",
+      "passes": [
+        "A"
+      ]
+    }
+  ],
+  "defaults": {
+    "vehicle": "bus",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "bus"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 40,
+        "t": -1.75,
+        "kmh": 20
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 40,
+        "t": -1.75,
+        "kmh": 20
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "hint": "bus.brake_early"
+            },
+            {
+              "glow": "brake"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "load": "full",
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 135
+      },
+      "stopIn": {
+        "piece": "P02",
+        "from": 116,
+        "to": 122
+      }
+    },
+    {
+      "id": "B",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "heavy-hill"
+        }
+      ],
+      "start": {
+        "piece": "heavy-hill",
+        "s": 30,
+        "t": -1.5,
+        "kmh": 22
+      },
+      "restart": {
+        "piece": "heavy-hill",
+        "s": 30,
+        "t": -1.5,
+        "kmh": 22
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "hint": "bus.hold_first"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "heavy-hill",
+              "s": 150
+            }
+          },
+          "do": [
+            {
+              "hint": "bus.hold_why"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "load": "full",
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "heavy-hill",
+        "s": 410
+      }
+    },
+    {
+      "id": "C",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "heavy-hill"
+        }
+      ],
+      "start": {
+        "piece": "heavy-hill",
+        "s": 40,
+        "t": -1.5,
+        "kmh": 22
+      },
+      "restart": {
+        "piece": "heavy-hill",
+        "s": 40,
+        "t": -1.5,
+        "kmh": 22
+      },
+      "camera": [],
+      "beats": [],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "load": "full",
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "heavy-hill",
+        "s": 410
+      }
+    }
+  ],
+  "rules": [
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "bus.off_road",
+      "backText": "bus.off_road_back"
+    },
+    {
+      "type": "lowAir",
+      "then": "rewind",
+      "text": "bus.pumped"
+    },
+    {
+      "type": "brakesFaded",
+      "then": "rewind",
+      "text": "bus.faded"
+    },
+    {
+      "type": "zoneSpeed",
+      "piece": "heavy-hill",
+      "from": 60,
+      "to": 400,
+      "kmh": 30,
+      "hold": 0.5,
+      "then": "rewind",
+      "text": "bus.too_fast"
+    },
+    {
+      "type": "missedStopBox",
+      "passes": [
+        "A"
+      ],
+      "piece": "P02",
+      "from": 118,
+      "to": 120,
+      "then": "note",
+      "text": "bus.missed_box"
+    },
+    {
+      "type": "roughRide",
+      "then": "note",
+      "text": "bus.rough"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "C"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "stoppedInBox",
+        "passes": [
+          "A"
+        ]
+      },
+      {
+        "type": "noHarshBraking"
+      },
+      {
+        "type": "speedAtMost",
+        "kmh": 28,
+        "at": {
+          "piece": "heavy-hill",
+          "from": 80,
+          "to": 390
+        }
+      }
+    ]
+  }
+}

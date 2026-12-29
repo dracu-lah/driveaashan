@@ -1,0 +1,37 @@
+{
+  "road": "P11",
+  "scenery": {
+    "seed": 15,
+    "poles": "right",
+    "houses": [
+      {
+        "s": 62,
+        "side": "right",
+        "kind": "tiled",
+        "paint": "plasterCream",
+        "back": 5
+      },
+      {
+        "s": 206,
+        "side": "left",
+        "kind": "flat",
+        "paint": "plasterBlue",
+        "back": 6
+      },
+      {
+        "s": 134,
+        "side": "right",
+        "kind": "flat",
+        "paint": "plasterGreen",
+        "back": 6
+      }
+    ],
+    "clear": [
+      {
+        "from": 96,
+        "to": 176,
+        "side": "left"
+      }
+    ]
+  }
+}

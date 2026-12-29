@@ -1,0 +1,21 @@
+{
+  "drive.warmup_title": {"text": "Stop at the tea cart", "approved": false},
+  "drive.touch_to_start": {"text": "Touch a control to drive.", "kind": "hint", "short": "Touch to drive.", "approved": false},
+  "drive.press_to_go": {"text": "Press and hold Go to move.", "kind": "hint", "short": "Press Go.", "approved": false},
+  "drive.slide_to_steer": {"text": "Slide to steer.", "kind": "hint", "short": "Slide to steer.", "approved": false},
+  "drive.turn_to_steer": {"text": "Turn the wheel to steer.", "kind": "hint", "short": "Turn the wheel.", "approved": false},
+  "drive.now_brake": {"text": "Brake. Stop in the box.", "kind": "hint", "short": "Brake now.", "approved": false},
+  "drive.nice_stop": {"text": "Nice stop.", "kind": "hint", "short": "Nice stop.", "approved": false},
+  "drive.bit_far": {"text": "A bit far. Brake a little earlier next time.", "kind": "hint", "short": "A bit far.", "approved": false},
+  "road.right_half": {"text": "You were on their side of the road.", "approved": false},
+  "road.keep_left": {"text": "Keep left.", "approved": false},
+  "drive.keys": {"text": "{go} goes, {brake} brakes, {left} and {right} steer.", "kind": "hint", "short": "{go} to go.", "approved": false},
+  "drive.keys_manual": {"text": "Hold {clutch}, press {up}, then {go}. Let {clutch} go. {brake} brakes.", "kind": "hint", "short": "{clutch}, {up}, {go}.", "approved": false},
+  "drive.keys_steer": {"text": "{left} and {right} steer.", "kind": "hint", "short": "{left}, {right} steer.", "approved": false},
+  "drive.rolling": {"text": "You are already moving. Press Go to carry on.", "kind": "hint", "short": "Press Go.", "approved": false},
+  "drive.drive_on": {"text": "Good. Now drive on.", "kind": "hint", "short": "Drive on.", "approved": false},
+  "drive.stalled_stop": {"text": "You stopped, but the engine died. Press the clutch before you stop.", "kind": "hint", "short": "Engine died.", "approved": false},
+  "drive.stop_here": {"text": "Stop in the box.", "kind": "hint", "short": "Stop in box.", "approved": false},
+  "drive.more_forward": {"text": "A little more forward, into the box.", "kind": "hint", "short": "A bit more.", "approved": false},
+  "drive.box_ahead": {"text": "Stop in the box ahead.", "kind": "hint", "short": "Box ahead.", "approved": false}
+}

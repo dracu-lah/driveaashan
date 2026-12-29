@@ -1,0 +1,41 @@
+.vd-ui .screen-turn {
+  width: min(360px, 100%);
+  /* A modal dialog with height auto fills the screen. */
+  height: fit-content;
+  padding-top: 24px;
+  border-radius: var(--round-l);
+  text-align: center;
+}
+
+.screen-turn .picture svg {
+  width: 120px;
+  height: 120px;
+}
+
+.screen-turn .phone {
+  transform-origin: 48px 48px;
+  animation: turn-phone 2.4s var(--ease-out) infinite;
+}
+
+@keyframes turn-phone {
+  0%,
+  20% {
+    transform: rotate(0deg);
+  }
+
+  60%,
+  100% {
+    transform: rotate(-90deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .screen-turn .phone {
+    animation: none;
+  }
+}
+
+.screen-turn p {
+  margin: 8px 0 0;
+  font-weight: 700;
+}

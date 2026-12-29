@@ -1,0 +1,43 @@
+.site-foot {
+  padding: 32px var(--side) calc(env(safe-area-inset-bottom, 0px) + 32px);
+  border-top: 8px solid transparent;
+  /* The stripe of the game's "you needed" bar, as the edge of the page. */
+  border-image: repeating-linear-gradient(135deg, var(--action) 0 12px, var(--ink) 12px 20px) 8 0 0 0;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 1rem;
+
+  > * {
+    box-sizing: border-box;
+    max-width: var(--wide);
+    margin: 0 auto 16px;
+  }
+
+  a {
+    color: var(--paper);
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    font-weight: 600;
+  }
+
+  a[aria-current] {
+    color: var(--action);
+  }
+
+  .small {
+    margin-bottom: 0;
+  }
+}

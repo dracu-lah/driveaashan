@@ -1,0 +1,28 @@
+name: New place
+description: A kind of road or situation to practise
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: What happens there
+      description: Describe the kind of place, not a real one. Do not give its name, address, map link or coordinates, and attach no photos or maps of it.
+    validations:
+      required: true
+  - type: textarea
+    id: learn
+    attributes:
+      label: What a beginner should learn from it
+    validations:
+      required: true
+  - type: dropdown
+    id: vehicle
+    attributes:
+      label: Vehicle
+      options:
+        - Car
+        - Scooter or motorcycle
+        - Auto-rickshaw
+        - Bus
+        - Lorry
+    validations:
+      required: true

@@ -1,0 +1,15 @@
+{
+  "level.town_10.title": {"text": "Across the town", "approved": false},
+  "level.town_10.errand": {"text": "Collect a cake and choose your own way to the party.", "approved": false},
+  "level.town_10.way.lights": {"text": "Traffic lights", "approved": false},
+  "level.town_10.way.circle": {"text": "Roundabout", "approved": false},
+  "level.town_10.way.rail": {"text": "Railway", "approved": false},
+  "level.town_10.way.market": {"text": "Market", "approved": false},
+  "level.town_10.way.main": {"text": "Main road", "approved": false},
+  "level.town_10.way.dark": {"text": "Dark road", "approved": false},
+  "level.town_10.done": {"text": "You made it. Cake delivered.", "approved": false},
+  "level.town_10.limit": {"text": "A game cannot teach your car's size, the feel of the pedals, or how real people behave.", "approved": false},
+  "level.town_10.licence": {"text": "Before a real road: a valid licence (a learner's licence to start) and a licensed instructor.", "mark": "unconfirmed", "approved": false},
+  "level.town_10.next_stop": {"text": "Next stop: a real instructor.", "approved": false},
+  "town.party_way": {"text": "This is not the way to the party. Follow the route.", "approved": false}
+}

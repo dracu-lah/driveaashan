@@ -1,0 +1,7 @@
+{
+  "company.setting": {"text": "കൂടെ ആര്", "mark": "unconfirmed", "approved": false},
+  "company.none": {"text": "ആരുമില്ല", "mark": "unconfirmed", "approved": false},
+  "company.ammavan": {"text": "അമ്മാവൻ", "mark": "unconfirmed", "approved": false},
+  "company.conductor": {"text": "കണ്ടക്ടർ", "mark": "unconfirmed", "approved": false},
+  "company.commentator": {"text": "കമന്റേറ്റർ", "mark": "unconfirmed", "approved": false}
+}

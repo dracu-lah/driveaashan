@@ -1,0 +1,62 @@
+.long-bar {
+  height: 10px;
+  margin-bottom: 8px;
+  border: var(--edge) solid var(--ink);
+  border-radius: 999px;
+  overflow: hidden;
+
+  span {
+    display: block;
+    height: 100%;
+    background: var(--teal);
+    transform: scaleX(var(--left));
+    transform-origin: left;
+    transition: transform 250ms linear;
+  }
+}
+
+/* With reduced motion the bar steps once a second. */
+.vd-ui[data-motion='off'] .long-bar span {
+  transform: scaleX(var(--whole));
+  transition: none;
+}
+
+.long-closed {
+  text-align: center;
+}
+
+.long-topics li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.screen .long-wrong li {
+  padding: 0;
+  background: none;
+}
+
+.vd-ui .long-miss {
+  box-sizing: border-box;
+  display: grid;
+  gap: 4px;
+  width: 100%;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: var(--round-s);
+  background: var(--sand);
+  color: var(--ink);
+  font: var(--body);
+  text-align: start;
+}
+
+.long-picture {
+  box-sizing: border-box;
+  width: min(100%, 240px);
+  border: var(--edge) solid var(--ink);
+  border-radius: var(--round-s);
+}
+
+.long-answer {
+  font-weight: 700;
+}

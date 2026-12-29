@@ -1,0 +1,195 @@
+{
+  "roads": {
+    "town-t1-stem": {
+      "seed": 3
+    },
+    "town-t1-west": {
+      "seed": 5
+    },
+    "town-t1-east": {
+      "seed": 7
+    }
+  },
+  "paint": [
+    {
+      "piece": "town-t1-stem",
+      "kind": "broken",
+      "from": 0,
+      "to": 68
+    },
+    {
+      "piece": "town-t1-stem",
+      "kind": "solid",
+      "from": 68,
+      "to": 79
+    },
+    {
+      "piece": "town-t1-stem",
+      "kind": "giveWay",
+      "s": 80,
+      "past": 5.5,
+      "passes": [
+        "A"
+      ]
+    },
+    {
+      "piece": "town-t1-stem",
+      "kind": "stop",
+      "s": 80,
+      "past": 5.5,
+      "passes": [
+        "B"
+      ]
+    },
+    {
+      "piece": "town-t1-stem",
+      "kind": "arrow",
+      "s": 66,
+      "way": "left"
+    },
+    {
+      "piece": "town-t1-west",
+      "kind": "solid",
+      "from": 0,
+      "to": 12
+    },
+    {
+      "piece": "town-t1-west",
+      "kind": "broken",
+      "from": 13,
+      "to": 80
+    },
+    {
+      "piece": "town-t1-east",
+      "kind": "solid",
+      "from": 0,
+      "to": 12
+    },
+    {
+      "piece": "town-t1-east",
+      "kind": "broken",
+      "from": 13,
+      "to": 80
+    },
+    {
+      "piece": "town-t1-west",
+      "kind": "zebra",
+      "s": 5
+    }
+  ],
+  "street": [
+    {
+      "piece": "town-t1-stem",
+      "kind": "shop",
+      "s": 44,
+      "side": "left",
+      "look": 0
+    },
+    {
+      "piece": "town-t1-stem",
+      "kind": "shop",
+      "s": 52,
+      "side": "left",
+      "look": 1
+    },
+    {
+      "piece": "town-t1-stem",
+      "kind": "teaStall",
+      "s": 62,
+      "side": "right"
+    },
+    {
+      "piece": "town-t1-stem",
+      "kind": "pots",
+      "s": 71,
+      "side": "right"
+    },
+    {
+      "piece": "town-t1-stem",
+      "kind": "shop",
+      "s": 33,
+      "side": "right",
+      "look": 2
+    },
+    {
+      "piece": "town-t1-stem",
+      "kind": "wires",
+      "s": 56
+    },
+    {
+      "piece": "town-t1-stem",
+      "kind": "bunting",
+      "s": 40
+    },
+    {
+      "piece": "town-t1-stem",
+      "kind": "hoarding",
+      "s": 73,
+      "side": "left",
+      "back": 3
+    },
+    {
+      "piece": "town-t1-west",
+      "kind": "busStop",
+      "s": 22,
+      "side": "left"
+    },
+    {
+      "piece": "town-t1-west",
+      "kind": "shop",
+      "s": 10,
+      "side": "right",
+      "look": 3
+    },
+    {
+      "piece": "town-t1-west",
+      "kind": "shop",
+      "s": 17,
+      "side": "right",
+      "look": 0
+    },
+    {
+      "piece": "town-t1-west",
+      "kind": "bunting",
+      "s": 14
+    },
+    {
+      "piece": "town-t1-west",
+      "kind": "pots",
+      "s": 34,
+      "side": "left"
+    },
+    {
+      "piece": "town-t1-east",
+      "kind": "shop",
+      "s": 9,
+      "side": "left",
+      "look": 2
+    },
+    {
+      "piece": "town-t1-east",
+      "kind": "shop",
+      "s": 16,
+      "side": "left",
+      "look": 1
+    },
+    {
+      "piece": "town-t1-east",
+      "kind": "wires",
+      "s": 24
+    },
+    {
+      "piece": "town-t1-east",
+      "kind": "teaStall",
+      "s": 12,
+      "side": "right"
+    },
+    {
+      "piece": "town-t1-east",
+      "kind": "hoarding",
+      "s": 32,
+      "side": "right",
+      "back": 3
+    }
+  ]
+}

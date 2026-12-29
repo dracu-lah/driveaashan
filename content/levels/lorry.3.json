@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "id": "lorry.3",
+  "title": "level.lorry_3.title",
+  "errand": "level.lorry_3.errand",
+  "cargo": "none",
+  "roads": [
+    "heavy-hill"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [],
+  "defaults": {
+    "vehicle": "lorry",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "lorry"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "heavy-hill"
+        }
+      ],
+      "start": {
+        "piece": "heavy-hill",
+        "s": 20,
+        "t": -1.5,
+        "kmh": 22
+      },
+      "restart": {
+        "piece": "heavy-hill",
+        "s": 20,
+        "t": -1.5,
+        "kmh": 22
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "hint": "lorry.choose_top"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "heavy-hill",
+              "s": 150
+            }
+          },
+          "do": [
+            {
+              "hint": "bus.hold_why"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "load": "full",
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "heavy-hill",
+        "s": 410
+      }
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "heavy-hill"
+        }
+      ],
+      "start": {
+        "piece": "heavy-hill",
+        "s": 30,
+        "t": -1.5,
+        "kmh": 22
+      },
+      "restart": {
+        "piece": "heavy-hill",
+        "s": 30,
+        "t": -1.5,
+        "kmh": 22
+      },
+      "camera": [],
+      "beats": [],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "heavy-hill",
+        "s": 410
+      }
+    }
+  ],
+  "rules": [
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "bus.off_road",
+      "backText": "lorry.off_road_back"
+    },
+    {
+      "type": "noHoldSpeed",
+      "piece": "heavy-hill",
+      "from": 100,
+      "to": 340,
+      "kmh": 5,
+      "then": "rewind",
+      "text": "lorry.hold_late",
+      "elseText": "lorry.hold_gear"
+    },
+    {
+      "type": "lowAir",
+      "then": "rewind",
+      "text": "bus.pumped"
+    },
+    {
+      "type": "brakesFaded",
+      "then": "rewind",
+      "text": "bus.faded"
+    },
+    {
+      "type": "zoneSpeed",
+      "piece": "heavy-hill",
+      "from": 60,
+      "to": 400,
+      "kmh": 30,
+      "hold": 0.5,
+      "then": "rewind",
+      "text": "bus.too_fast"
+    },
+    {
+      "type": "roughRide",
+      "then": "note",
+      "text": "lorry.rough"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "noHarshBraking"
+      },
+      {
+        "type": "speedAtMost",
+        "kmh": 28,
+        "at": {
+          "piece": "heavy-hill",
+          "from": 80,
+          "to": 390
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+/* The chosen option is a teal plate with a tick; amber is only for the next step. */
+.choice {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 100%;
+  margin-inline-start: auto;
+  padding: 3px;
+  border-radius: 27px;
+  background: var(--sand);
+}
+
+.choice label {
+  box-sizing: border-box;
+  position: relative;
+  display: grid;
+  text-align: center;
+  place-items: center;
+  min-width: 52px;
+  min-height: 48px;
+  padding: 0 14px;
+  border-radius: 999px;
+  font: var(--label);
+  cursor: pointer;
+}
+
+.choice input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+.choice label:has(:checked) {
+  background: var(--teal);
+  box-shadow: inset 0 0 0 2px var(--teal), inset 0 0 0 3.5px color-mix(in srgb, var(--paper) 65%, transparent);
+  color: var(--paper);
+}
+
+.choice label:has(:checked) span::before {
+  content: '✓ ' / '';
+}
+
+.choice label:has(:focus-visible) {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+

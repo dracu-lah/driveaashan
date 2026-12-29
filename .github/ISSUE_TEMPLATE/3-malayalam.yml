@@ -1,0 +1,26 @@
+name: Malayalam text
+description: A Malayalam line is wrong, odd or hard to read
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Level, screen or page
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: The line as it is
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: How you would say it
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: For example wrong meaning, too formal, or a word learners do not use.

@@ -1,0 +1,33 @@
+/* Star lamps */
+.lamp {
+  flex: none;
+  width: var(--size);
+  height: var(--size);
+  overflow: visible;
+}
+
+.lamp .rim {
+  fill: var(--paper);
+  stroke: var(--muted);
+  stroke-width: 2.6;
+  stroke-dasharray: 3.2 3;
+  stroke-linejoin: round;
+}
+
+.lamp.lit .rim {
+  stroke: var(--lamp-edge);
+  stroke-width: 4;
+  stroke-dasharray: none;
+}
+
+.lamp .face {
+  fill: var(--lamp);
+}
+
+.lamp .fold {
+  fill: var(--lamp-fold);
+}
+
+.lamp .heart {
+  fill: #ffe9b8;
+}

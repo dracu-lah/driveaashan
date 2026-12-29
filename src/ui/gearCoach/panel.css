@@ -1,0 +1,134 @@
+/* Between the signals (to y 124) and the steering pad (from y 252 at 640 x 360). */
+.coach-panel {
+  position: absolute;
+  top: calc(env(safe-area-inset-top, 0px) + 126px);
+  left: calc(env(safe-area-inset-left, 0px) + 12px);
+  width: 156px;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 120ms,
+    visibility 120ms;
+}
+
+.coach-panel[data-shown] {
+  opacity: 1;
+  visibility: visible;
+}
+
+.coach-panel[data-hand='left'] {
+  left: auto;
+  right: calc(env(safe-area-inset-right, 0px) + 12px);
+}
+
+.coach-strip {
+  border-radius: var(--round-hud);
+  box-shadow: inset 0 0 0 2px rgb(255 244 220 / 38%);
+  background: var(--panel);
+  color: var(--paper);
+  text-align: center;
+}
+
+.coach-rpm {
+  display: block;
+  width: 100%;
+  height: 5px;
+  fill: none;
+  stroke-width: 3;
+}
+
+.coach-rpm .track {
+  stroke: rgb(255 244 220 / 25%);
+}
+
+.coach-rpm .level {
+  stroke: var(--action);
+  stroke-dasharray: 1;
+}
+
+/* Capped, so a larger phone text size does not push the line out of the panel. */
+.coach-word {
+  display: block;
+  height: var(--coach-line);
+  overflow: hidden;
+  font: 600 min(1rem, 17px) / var(--coach-line) var(--font);
+  white-space: nowrap;
+}
+
+.coach-panel {
+  --coach-line: 20px;
+}
+
+/* A sound label takes the screen's edge: the picture moves in beside it. */
+.vd-ui:has(.sound-pictures li[data-side='left']) .coach-panel:not([data-hand='left']) {
+  left: calc(env(safe-area-inset-left, 0px) + 104px);
+}
+
+.vd-ui:has(.sound-pictures li[data-side='right']) .coach-panel[data-hand='left'] {
+  right: calc(env(safe-area-inset-right, 0px) + 104px);
+}
+
+/* A little more height: the picture at its full 168 x 104. */
+@media (height >= 380px) {
+  .coach-panel {
+    top: calc(env(safe-area-inset-top, 0px) + 128px);
+    width: 168px;
+  }
+}
+
+.vd-ui:lang(ml) .coach-panel {
+  --coach-line: 22px;
+}
+
+/* With nothing to say, only the engine line is left: an empty dark box reads as a button. */
+.coach-panel:not([data-words]) .coach-word {
+  display: none;
+}
+
+/* A two-wheeler has no pedals to name. */
+.coach-panel[data-bike] .coach-pedal {
+  display: none;
+}
+
+/* The clutch or the rear lever stands in the left slot: the picture moves beside it. */
+.vd-ui:has(.control-clutch, .hud[data-split] .control-rearLever) .coach-panel {
+  left: calc(env(safe-area-inset-left, 0px) + 132px);
+}
+
+.vd-ui:has(.control-clutch, .hud[data-split] .control-rearLever) .coach-panel[data-hand='left'] {
+  left: auto;
+  right: calc(env(safe-area-inset-right, 0px) + 132px);
+}
+
+/* The longest Malayalam line is wider in this font than the panel: it takes two rows. */
+.vd-ui:lang(ml) .coach-word {
+  height: auto;
+  white-space: normal;
+  text-wrap: balance;
+}
+
+/* An auto's gear controls fill the kerb side: a smaller picture stands away from it, under the
+   signal on the side of the road's middle, and clear of the horn below. */
+@media (orientation: landscape) {
+  .vd-ui:has(.hud[data-ride='auto'] .hud-knob) .coach-panel {
+    top: calc(env(safe-area-inset-top, 0px) + 108px);
+    right: calc(env(safe-area-inset-right, 0px) + 76px);
+    left: auto;
+    width: 104px;
+  }
+
+  .vd-ui:has(.hud[data-ride='auto'] .hud-knob) .coach-panel[data-hand='left'] {
+    right: auto;
+    left: calc(env(safe-area-inset-left, 0px) + 76px);
+  }
+
+  /* A sound label at that edge: the picture stands further in. */
+  .vd-ui:has(.hud[data-ride='auto'] .hud-knob):has(.sound-pictures li[data-side='right']) .coach-panel:not([data-hand='left']) {
+    right: calc(env(safe-area-inset-right, 0px) + 104px);
+  }
+
+  .vd-ui:has(.hud[data-ride='auto'] .hud-knob):has(.sound-pictures li[data-side='left']) .coach-panel[data-hand='left'] {
+    left: calc(env(safe-area-inset-left, 0px) + 104px);
+  }
+}

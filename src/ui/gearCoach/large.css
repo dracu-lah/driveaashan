@@ -1,0 +1,83 @@
+/*
+ * The hands and feet are drawn on the game's own canvas, under this dialog. So
+ * the dialog paints nothing itself: the picture's shadow is the background, and
+ * the picture is a hole in it.
+ */
+.vd-ui .screen-coach {
+  width: 100%;
+  overflow: hidden;
+  background: transparent;
+}
+
+.vd-ui .screen-coach::backdrop {
+  background: transparent;
+}
+
+.screen-coach .screen-body {
+  display: grid;
+  grid-template-columns: auto minmax(0, 340px);
+  justify-content: center;
+  align-content: start;
+  gap: 16px;
+  overflow: visible;
+}
+
+.coach-window {
+  width: min(52vw, 520px, (100dvh - 150px) * 168 / 104);
+  height: fit-content;
+  box-shadow: 0 0 0 200vmax var(--paper);
+  cursor: pointer;
+}
+
+/* Above the shadow. */
+.screen-coach :is(h1, .coach-text, .screen-actions) {
+  position: relative;
+}
+
+.screen-coach .coach-text h2 {
+  margin-bottom: 4px;
+}
+
+.screen-coach .coach-count,
+.screen-coach .coach-note {
+  color: var(--muted);
+  font-size: 0.875em;
+}
+
+.screen-coach .coach-note {
+  margin-top: 4px;
+}
+
+.screen-coach .coach-back {
+  margin-right: auto;
+}
+
+/* A short screen: the longest Malayalam sentence still fits beside the picture. */
+@media (height <= 440px) and (orientation: landscape) {
+  .screen-coach .coach-text {
+    font-size: 0.9375rem;
+  }
+
+  .screen-coach .coach-text h2 {
+    font-size: 1.125rem;
+  }
+
+  .coach-window {
+    width: min(48vw, (100dvh - 150px) * 168 / 104);
+  }
+}
+
+@media (orientation: portrait) {
+  .screen-coach .screen-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .coach-window {
+    width: 100%;
+  }
+}
+
+/* Nothing of the drive shows through the hole. */
+.vd-ui:has(.screen-coach[open]) :is(.hud, .coach-panel) {
+  visibility: hidden;
+}

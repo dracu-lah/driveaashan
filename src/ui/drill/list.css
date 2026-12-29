@@ -1,0 +1,52 @@
+/* The rows of the drills have no picture; the hold key is news only with a keyboard. */
+.vd-ui .screen-drills .row {
+  grid-template-columns: 1fr auto;
+  padding-left: 16px;
+}
+
+.screen-drills .row-picture {
+  display: none;
+}
+
+.screen-drills .screen-body {
+  display: grid;
+  align-content: start;
+  /* Or the rows are squeezed to their least height and the words spill out. */
+  grid-auto-rows: max-content;
+  padding: 6px;
+  gap: 8px;
+}
+
+@media (orientation: landscape) {
+  .screen-drills .screen-body {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .screen-drills .drill-key {
+    grid-column: 1 / -1;
+  }
+}
+
+/* A phone on its side: tighter rows, so the third row is not cut at the foot of the list. */
+@media (orientation: landscape) and (height <= 440px) {
+  .vd-ui .screen-drills .row {
+    min-height: 52px;
+    padding-block: 2px;
+  }
+
+  .screen-drills .row strong {
+    font-size: 1.0625rem;
+    line-height: 1.25;
+  }
+
+  .screen-drills .row small {
+    font-size: 0.875rem;
+    line-height: 1.3;
+  }
+}
+
+@media not ((hover: hover) and (pointer: fine)) {
+  .screen-drills .drill-key {
+    display: none;
+  }
+}

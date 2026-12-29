@@ -1,0 +1,21 @@
+{
+  "level.town_8.title": {"text": "മറികടക്കൽ", "mark": "unconfirmed", "approved": false},
+  "level.town_8.errand": {"text": "പതുക്കെ പോകുന്ന ഉന്തുവണ്ടിക്കു പിന്നാലെ പോകൂ. തിരക്കില്ല.", "mark": "unconfirmed", "approved": false},
+  "town.solid_stay": {"text": "മുറിയാത്ത വരയാണ്. പിന്നിൽത്തന്നെ നിൽക്കൂ.", "short": "പിന്നിൽ നിൽക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.not_sure": {"text": "ഉറപ്പില്ലേ? എങ്കിൽ മറികടക്കരുത്.", "short": "ഉറപ്പില്ലേ? കാക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.look_first": {"text": "മറികടക്കാൻ: കണ്ണാടി, വലത്തേ സിഗ്നൽ, തോളിനു മുകളിലൂടെ നോട്ടം. തിരിച്ചുകയറാൻ ഇടത്തേ സിഗ്നൽ. കാത്തുനിന്നാലും മതി.", "short": "കണ്ണാടി, സിഗ്നൽ, തോൾ", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.solid_pass": {"text": "നീണ്ട വര മുറിച്ചുകടക്കരുത്. പിന്നിൽ നിൽക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.bend_pass": {"text": "ദൂരേക്ക് വേണ്ടത്ര കാണാൻ കഴിഞ്ഞില്ല. പിന്നിൽത്തന്നെ നിൽക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.zebra_pass8": {"text": "ക്രോസിങ്ങിൽ മറികടക്കരുത്. പിന്നിൽത്തന്നെ നിൽക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.cannot_see": {"text": "എതിരെ വണ്ടി വരുന്നുണ്ടായിരുന്നു. വഴി ഒഴിയുംവരെ പിന്നിൽ നിൽക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.keep_left8": {"text": "നടുവരയ്ക്ക് ഇടതുവശത്തു നിൽക്കൂ.", "mark": "unconfirmed", "approved": false},
+  "town.pull_mirror": {"text": "പുറത്തേക്ക് മാറും മുമ്പ് വലത്തെ കണ്ണാടി നോക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.pull_shoulder": {"text": "പുറത്തേക്ക് മാറും മുമ്പ് വലത്തെ തോളിനു മുകളിലൂടെ നോക്കൂ.", "mark": "unconfirmed", "approved": false},
+  "town.being_passed": {"text": "അവർ നിങ്ങളെ മറികടക്കുകയായിരുന്നു. ഇടതുചേർന്ന് പോകൂ, വേഗം കൂട്ടരുത്.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, pp. 21-22; the 2020 amendment is not checked", "approved": false},
+  "town.stay_road": {"text": "റോഡിൽത്തന്നെ നിൽക്കൂ.", "mark": "unconfirmed", "approved": false},
+  "town.passing_contact": {"text": "വളരെ അടുത്തായി. ഇടതുചേർന്ന് അവർക്ക് സ്ഥലം നൽകൂ.", "mark": "unconfirmed", "approved": false},
+  "town.cart_contact": {"text": "ഉന്തുവണ്ടിയോട് വളരെ അടുത്തു. നേരത്തേ വേഗം കുറയ്ക്കൂ.", "mark": "unconfirmed", "approved": false},
+  "town.praise8": {"text": "സുരക്ഷിതമല്ലാത്തിടത്ത് മറികടന്നില്ല.", "kind": "hint", "short": "നന്നായി കാത്തു.", "mark": "unconfirmed", "approved": false},
+  "town.pull_signal": {"text": "പുറത്തേക്ക് മാറും മുമ്പ് വലത്തേക്ക് സിഗ്നൽ ഇടൂ.", "mark": "unconfirmed", "approved": false},
+  "town.back_signal": {"text": "തിരിച്ചുകയറും മുമ്പ് ഇടത്തേക്ക് സിഗ്നൽ ഇടൂ.", "mark": "unconfirmed", "approved": false}
+}

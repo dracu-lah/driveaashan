@@ -1,0 +1,53 @@
+/* Bus board */
+.board {
+  box-sizing: border-box;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: max-content;
+  max-width: 100%;
+  min-height: 48px;
+  padding: 5px 20px 4px;
+  white-space: nowrap;
+  color: var(--paper);
+  font: var(--title);
+}
+
+.board::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: 7px;
+  background: var(--teal);
+  transform: skewX(-7deg);
+  box-shadow: 0 4px 0 var(--teal-deep);
+}
+
+.board :is(h1, h2) {
+  font: inherit;
+}
+
+.rosette {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  fill: color-mix(in srgb, var(--lamp) 55%, var(--paper));
+}
+
+.rosette circle {
+  fill: var(--paper);
+}
+
+/* The flowers are for the title; a menu's board is its words. */
+.screen .rosette {
+  display: none;
+}
+
+.board.small {
+  min-height: 38px;
+  padding: 3px 16px 2px;
+  font: var(--heading);
+}

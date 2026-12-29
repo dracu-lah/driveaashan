@@ -1,0 +1,68 @@
+/* Folded star lamps on a string, side by side: put StarRow in a `.lamps` list. */
+.vd-ui .lamps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, auto));
+  justify-content: space-around;
+  gap: 2px;
+  margin: 0;
+  padding: 12px 0 0;
+  list-style: none;
+}
+
+.lamps::before {
+  content: '';
+  position: absolute;
+  inset: -4px 2px auto;
+  height: 42px;
+  border: solid var(--ink);
+  border-width: 0 0 2.5px;
+  border-radius: 0 0 50% 50%;
+}
+
+.star-row {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  text-align: center;
+}
+
+/* The middle lamp hangs lowest. */
+.star-row:nth-child(2) {
+  padding-top: 14px;
+}
+
+.star-row strong {
+  font: 700 1rem / 1.35 var(--font);
+  overflow-wrap: break-word;
+}
+
+/* Lit one after the other. */
+.star-row.got .lamp {
+  animation: star-light 260ms var(--ease-out) calc(var(--index) * 160ms) backwards;
+}
+
+@keyframes star-light {
+  from {
+    opacity: 0;
+    scale: 0.8;
+  }
+}
+
+.star-row .habit {
+  color: var(--muted);
+  font: var(--label);
+}
+
+.star-row .sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.vd-ui[data-motion='off'] .star-row.got .lamp {
+  animation: none;
+}

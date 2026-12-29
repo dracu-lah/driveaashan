@@ -1,0 +1,16 @@
+{
+  "level.town_2.title": {"text":"Right turn","approved":false},
+  "level.town_2.errand": {"text":"Turn right to the shop.","approved":false},
+  "town.signal_right": {"text": "Signal right. Slow to 20. Move near the middle.", "short": "Right signal, 20, middle", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.wait_straight": {"text":"Wheels straight while you wait.","short":"Wheels straight","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.behind_bus": {"text":"Something may be behind the bus.","short":"Check behind bus","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.made_brake_oncoming": {"text":"They had to brake for you. Wait for them to pass.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.bus_hid": {"text":"The bus hid the scooter. Wait until you see the road behind it.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.cut_corner": {"text":"You cut the corner. Go round the middle.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.walker": {"text":"Someone was crossing. Stop and let them over.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.turn_slow": {"text":"Too fast for the turn. Slow down before the junction.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.wrong_way": {"text":"This is not the way to the shop. Turn right at the junction.","mark":"unconfirmed","approved":false},
+  "town.signal_turn_right": {"text":"Signal right before you turn.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.near_middle": {"text":"Before turning right, move near the middle line.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked","approved":false},
+  "level.town_2.limit": {"text": "A real junction also needs your own eyes past walls and parked vehicles.", "approved": false}
+}

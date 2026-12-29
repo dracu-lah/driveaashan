@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "id": "auto.3",
+  "title": "level.auto_3.title",
+  "errand": "level.auto_3.errand",
+  "cargo": "none",
+  "roads": [
+    "P04"
+  ],
+  "profile": {},
+  "blockers": [
+    {
+      "id": "wall1",
+      "type": "wall",
+      "piece": "P04",
+      "from": 0,
+      "to": 188,
+      "side": "right",
+      "back": 0.45,
+      "height": 0.8
+    },
+    {
+      "id": "wallB",
+      "type": "wall",
+      "piece": "P04",
+      "from": 188,
+      "to": 210,
+      "side": "right",
+      "back": 2.7,
+      "height": 0.8
+    },
+    {
+      "id": "wall2",
+      "type": "wall",
+      "piece": "P04",
+      "from": 210,
+      "to": 437,
+      "side": "right",
+      "back": 0.45,
+      "height": 0.8
+    }
+  ],
+  "props": [],
+  "defaults": {
+    "vehicle": "auto",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "auto"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "ownSteering": { "piece": "P04", "from": 386, "to": 412 },
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P04"
+        }
+      ],
+      "start": {
+        "piece": "P04",
+        "s": 360,
+        "t": -0.75,
+        "kmh": 15
+      },
+      "restart": {
+        "piece": "P04",
+        "s": 360,
+        "t": -0.75,
+        "kmh": 15
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "hint": "auto.steer_bend"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P04",
+              "s": 378
+            }
+          },
+          "do": [
+            {
+              "hint": "auto.front_out"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P04",
+        "s": 436
+      },
+      "bend": {
+        "piece": "P04",
+        "line": 388,
+        "exit": 406
+      }
+    },
+    {
+      "id": "B",
+      "ownSteering": { "piece": "P04", "from": 122, "to": 146 },
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P04"
+        }
+      ],
+      "start": {
+        "piece": "P04",
+        "s": 95,
+        "t": -0.75,
+        "kmh": 15
+      },
+      "restart": {
+        "piece": "P04",
+        "s": 95,
+        "t": -0.75,
+        "kmh": 15
+      },
+      "camera": [],
+      "beats": [],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P04",
+        "s": 175
+      },
+      "bend": {
+        "piece": "P04",
+        "line": 122,
+        "exit": 145
+      }
+    }
+  ],
+  "rules": [
+    { "type": "zoneSpeed", "kmh": 25, "hold": 1, "then": "rewind", "text": "drive.slow_turn" },
+    {
+      "type": "contact",
+      "sideText": "auto.rear_cut",
+      "then": "rewind",
+      "text": "auto.no_turn"
+    },
+    {
+      "type": "rearCut",
+      "then": "rewind",
+      "text": "auto.rear_cut"
+    },
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "auto.no_turn"
+    },
+    {
+      "type": "harshBraking",
+      "then": "note",
+      "text": "auto.squeeze"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "speedAtMost",
+        "kmh": 20,
+        "zone": "bend"
+      },
+      {
+        "type": "noHarshBraking"
+      }
+    ]
+  }
+}

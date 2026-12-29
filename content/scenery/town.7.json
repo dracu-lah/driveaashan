@@ -1,0 +1,75 @@
+{
+  "roads": {
+    "town-r-road": {
+      "seed": 7
+    }
+  },
+  "paint": [
+    {
+      "piece": "town-r-road",
+      "kind": "broken",
+      "from": 0,
+      "to": 101
+    },
+    {
+      "piece": "town-r-road",
+      "kind": "solid",
+      "from": 102,
+      "to": 132
+    },
+    {
+      "piece": "town-r-road",
+      "kind": "broken",
+      "from": 148,
+      "to": 241
+    },
+    {
+      "piece": "town-r-road",
+      "kind": "solid",
+      "from": 242,
+      "to": 272
+    },
+    {
+      "piece": "town-r-road",
+      "kind": "broken",
+      "from": 288,
+      "to": 359
+    },
+    {
+      "piece": "town-r-road",
+      "kind": "stop",
+      "s": 132
+    },
+    {
+      "piece": "town-r-road",
+      "kind": "stop",
+      "s": 272
+    }
+  ],
+  "street": [
+    {
+      "piece": "town-r-road",
+      "kind": "shop",
+      "s": 70,
+      "side": "left",
+      "look": 1
+    },
+    {
+      "piece": "town-r-road",
+      "kind": "teaStall",
+      "s": 118,
+      "side": "left"
+    },
+    {
+      "piece": "town-r-road",
+      "kind": "wires",
+      "s": 200
+    },
+    {
+      "piece": "town-r-road",
+      "kind": "pots",
+      "s": 315,
+      "side": "left"
+    }
+  ]
+}

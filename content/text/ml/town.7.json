@@ -1,0 +1,20 @@
+{
+  "level.town_7.title": {"text":"റെയിൽവേ ക്രോസിങ്","mark":"unconfirmed","approved":false},
+  "level.town_7.errand": {"text":"രണ്ട് തവണ റെയിൽപ്പാത കടക്കൂ.","mark":"unconfirmed","approved":false},
+  "town.rail_ahead": {"text":"മുന്നിൽ റെയിൽവേ. പതുക്കെ, ഇടത് ചേർന്ന്.","short":"പതുക്കെ","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.rail_room": {"text":"അപ്പുറത്ത് സ്ഥലമുണ്ടോ?","short":"സ്ഥലമുണ്ടോ?","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.check_line": {"text":"ഗേറ്റ് ഇല്ല. വരയ്ക്ക് മുമ്പ് നിർത്തി ഹാൻഡ്‌ബ്രേക്ക് ഇടൂ, ഇരുവശവും നോക്കൂ.","short":"നിർത്തി നോക്കൂ","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.check_line_two": {"text":"ഗേറ്റ് ഇല്ല. വരയ്ക്ക് മുമ്പ് നിർത്തി കാൽ കുത്തൂ, ഇരുവശവും നോക്കൂ.","short":"നിർത്തി നോക്കൂ","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.gate_shut": {"text":"ഗേറ്റ് അടയുന്നു. വരയ്ക്ക് മുമ്പ് നിർത്തി ഹാൻഡ്‌ബ്രേക്ക് ഇടൂ.","short":"നിർത്തൂ","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","approved":false},
+  "town.gate_shut_two": {"text":"ഗേറ്റ് അടയുന്നു. വരയ്ക്ക് മുമ്പ് നിർത്തൂ.","short":"നിർത്തൂ","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","approved":false},
+  "town.gate_open": {"text":"ഗേറ്റ് തുറന്നു. ഇരുവശവും നോക്കി പോകൂ.","short":"നോക്കി പോകൂ","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","approved":false},
+  "town.no_gate": {"text": "ഗേറ്റ് ഇല്ലെങ്കിൽ നിർത്തി ഇരുവശവും നോക്കൂ. ശരിക്കുള്ള റോഡിൽ ഇറങ്ങി ഉറപ്പാക്കൂ.", "source": "G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked", "mark": "unconfirmed", "approved": false},
+  "town.on_rails": {"text":"വണ്ടി പാളത്തിൽ നിന്നു. അപ്പുറത്ത് സ്ഥലമുണ്ടെങ്കിൽ മാത്രം കടക്കൂ.","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.pass_at_rails": {"text":"റെയിൽവേ ക്രോസിങ്ങിൽ മറികടക്കരുത്. പിന്നിൽ തന്നെ നിൽക്കൂ.","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.rail_edge": {"text":"വണ്ടി റോഡിൽ നിന്ന് ഇറങ്ങി. റോഡിൽ തന്നെ ഓടിക്കൂ.","mark":"unconfirmed","approved":false},
+  "town.checked": {"text": "നോക്കി. വഴി ഒഴിഞ്ഞെങ്കിൽ പോകൂ.", "short": "ഒഴിഞ്ഞെങ്കിൽ പോകൂ", "mark": "unconfirmed", "approved": false},
+  "town.check_again": {"text": "നോക്കിയിട്ട് നേരം കുറെയായി. നിർത്തി വീണ്ടും നോക്കൂ.", "short": "വീണ്ടും നോക്കൂ", "mark": "unconfirmed", "approved": false},
+  "town.praise7": {"text": "സുരക്ഷിതമായപ്പോൾ മാത്രം പാളം കടന്നു.", "kind": "hint", "short": "നന്നായി കടന്നു.", "mark": "unconfirmed", "approved": false},
+  "town.move_up": {"text": "വരയ്ക്ക് അടുത്തേക്ക് നീങ്ങൂ.", "approved": false, "short": "വരവരെ നീങ്ങൂ", "mark": "unconfirmed"},
+  "town.train_wait": {"text": "ട്രെയിൻ വരുന്നു. കാത്തുനിൽക്കൂ.", "approved": false, "mark": "unconfirmed"}
+}

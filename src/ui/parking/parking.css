@@ -1,0 +1,195 @@
+/*
+ * Under the open side mirrors and over the bottom controls: the button on the pedals' side,
+ * clear of the steering, and the helper on the other. The HUD's `data-hand` comes first in the page.
+ */
+.vd-ui .yard-walk,
+.vd-ui .yard-helper {
+  position: absolute;
+  top: 196px;
+}
+
+.vd-ui .yard-walk {
+  /* At the edge, under the side mirrors and over the pedals: they and the car stay clear. */
+  top: 192px;
+  right: max(12px, env(safe-area-inset-right));
+  max-width: 116px;
+  min-height: 0;
+  padding: 8px 10px;
+  line-height: 1.2;
+}
+
+/* "Carry on" has that place while it is up. */
+.vd-ui:has(.hud-offer:not([hidden])) .yard-walk {
+  visibility: hidden;
+}
+
+.vd-ui:has(.hud[data-hand='left']) .yard-walk {
+  right: auto;
+  left: max(12px, env(safe-area-inset-left));
+}
+
+.vd-ui:has(.hud[data-hand='left']) .yard-helper {
+  left: auto;
+  right: max(12px, env(safe-area-inset-right));
+}
+
+/* A manual car's clutch stands where the helper would. */
+.vd-ui:has(.hud-clutch) .yard-helper {
+  margin-inline: 116px;
+}
+
+/* Out of the car there is nothing to drive with: only Pause and the way back in stay. */
+.vd-ui:has(.yard[data-walking]) :is(.hud .control:not(.control-pause), .hud-speed, .hud-say, .sound-pictures, .mirror-frame, .coach-panel) {
+  visibility: hidden;
+}
+
+.vd-ui .yard-walk[hidden] {
+  display: none;
+}
+
+@media (width >= 844px) {
+  .vd-ui:has(.hud[data-big-mirrors]) :is(.yard-helper, .yard-walk) {
+    top: 228px;
+  }
+}
+
+/* Upright: the helper beside the car; the button between the side stacks, clear of the gear knob. */
+@media (orientation: portrait) {
+  .vd-ui .yard-walk,
+  .vd-ui .yard-helper {
+    top: 360px;
+    box-sizing: border-box;
+    max-width: 132px;
+  }
+
+  .vd-ui .yard-walk,
+  .vd-ui:has(.hud[data-hand='left']) .yard-walk {
+    top: 66px;
+    right: auto;
+    left: 50%;
+    translate: -50%;
+    width: max-content;
+    max-width: 160px;
+  }
+
+  .vd-ui .yard-helper,
+  .vd-ui:has(.hud[data-hand='left']) .yard-helper {
+    top: calc(env(safe-area-inset-top, 0px) + 314px);
+    right: auto;
+    left: max(12px, env(safe-area-inset-left));
+    margin-inline: 0;
+  }
+}
+
+.vd-ui .yard-helper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px 6px 10px;
+  border: var(--edge) solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font: var(--button);
+  pointer-events: none;
+}
+
+.vd-ui .yard-helper svg {
+  width: 40px;
+  height: 40px;
+  fill: currentColor;
+  transform-origin: 50% 90%;
+}
+
+.vd-ui .yard-helper[data-state='come'] svg {
+  animation: yard-wave 900ms ease-in-out infinite;
+}
+
+.vd-ui .yard-helper[data-state='quiet'] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+@keyframes yard-wave {
+  50% {
+    transform: rotate(-32deg);
+  }
+}
+
+[data-motion='off'] .yard-helper svg {
+  animation: none;
+}
+
+/* Which way the wheel is to go: a curved arrow inside it, clear of the mirrors and pedals. */
+.vd-ui .yard-turn {
+  position: absolute;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 76px);
+  left: calc(env(safe-area-inset-left, 0px) + 60px);
+  width: 56px;
+  height: 35px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.vd-ui .yard-turn path {
+  fill: var(--paper);
+  stroke: var(--ink);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+.vd-ui .yard-turn path:first-child {
+  fill: none;
+  stroke: var(--paper);
+  stroke-width: 9;
+  stroke-linecap: round;
+}
+
+.vd-ui .yard-turn[data-way='right'] {
+  transform: scaleX(-1);
+}
+
+.vd-ui:has(.hud[data-hand='left']) .yard-turn {
+  left: auto;
+  right: calc(env(safe-area-inset-right, 0px) + 60px);
+}
+
+/* Held sideways there is no room between the mirror and the wheel: a narrow bubble at the edge,
+   under the side stack, clear of the open mirror, the hint and a clutch. */
+@media (orientation: landscape) and (height <= 500px) {
+  .vd-ui.vd-ui:has(.hud) .yard-helper {
+    top: calc(env(safe-area-inset-top, 0px) + 108px);
+    flex-direction: column;
+    gap: 2px;
+    box-sizing: border-box;
+    width: 80px;
+    margin-inline: 0;
+    padding: 4px 2px;
+    border-radius: 20px;
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  .vd-ui.vd-ui:has(.hud:not([data-hand='left'])) .yard-helper {
+    left: max(12px, env(safe-area-inset-left));
+  }
+
+  /* A clutch has that edge: under the open mirror then, inside the wheel. */
+  .vd-ui.vd-ui.vd-ui:has(.hud-clutch) .yard-helper {
+    top: calc(env(safe-area-inset-top, 0px) + 198px);
+    width: 76px;
+  }
+
+  .vd-ui.vd-ui.vd-ui:has(.hud-clutch):has(.hud:not([data-hand='left'])) .yard-helper {
+    left: calc(env(safe-area-inset-left, 0px) + 152px);
+  }
+
+  .vd-ui.vd-ui.vd-ui:has(.hud-clutch):has(.hud[data-hand='left']) .yard-helper {
+    right: calc(env(safe-area-inset-right, 0px) + 152px);
+  }
+
+  .vd-ui.vd-ui:has(.hud) .yard-helper svg {
+    width: 28px;
+    height: 28px;
+  }
+}

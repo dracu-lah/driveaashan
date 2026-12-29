@@ -1,0 +1,593 @@
+{
+  "schema": 1,
+  "id": "1.5",
+  "title": "level.1_5.title",
+  "errand": "level.1_5.errand",
+  "cargo": "snacks",
+  "roads": [
+    "P11"
+  ],
+  "profile": {},
+  "blockers": [
+    {
+      "id": "yardWall",
+      "type": "wall",
+      "piece": "P11",
+      "from": 116,
+      "to": 154,
+      "side": "left",
+      "back": 17.1,
+      "height": 1.4
+    }
+  ],
+  "props": [
+    {"id": "parkingSign", "type": "sign.parking", "piece": "P11", "s": 96, "side": "left"}
+  ],
+  "defaults": {
+    "vehicle": "small",
+    "otherSpeedKmh": 20,
+    "otherDelay": 1.0,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 1,
+      "gap": 2
+    }
+  },
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P11"
+        }
+      ],
+      "start": {
+        "piece": "P11",
+        "s": 40,
+        "t": -1.4,
+        "kmh": 20
+      },
+      "restart": {
+        "piece": "P11",
+        "s": 40,
+        "t": -1.4,
+        "kmh": 20
+      },
+      "restarts": [
+        {"piece": "P11", "s": 132.13, "t": -15.33, "angle": -45, "kmh": 0, "onceStood": true},
+        {
+          "piece": "P11",
+          "s": 118,
+          "t": -11.5,
+          "kmh": 0
+        },
+        {
+          "piece": "P11",
+          "s": 148,
+          "t": -11.5,
+          "kmh": 0
+        }
+      ],
+      "camera": [
+        {
+          "at": {
+            "at": {
+              "piece": "P11",
+              "s": 40
+            }
+          },
+          "view": "tilted"
+        },
+        {
+          "at": {
+            "handbrake": true
+          },
+          "view": "top"
+        },
+        {
+          "at": {
+            "selector": "R"
+          },
+          "view": "reverse"
+        },
+        {
+          "at": {
+            "at": {
+              "piece": "P11",
+              "s": 150
+            }
+          },
+          "view": "tilted"
+        }
+      ],
+      "beats": [
+        {
+          "when": {
+            "at": {
+              "piece": "P11",
+              "s": 60
+            }
+          },
+          "do": [
+            {
+              "hint": "yard.mirror_signal"
+            },
+            {
+              "glow": "signal"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P11",
+              "s": 104
+            }
+          },
+          "do": [
+            {
+              "hint": "yard.stay_wide"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P11",
+              "s": 117
+            }
+          },
+          "do": [
+            {
+              "hint": "yard.keep_wide"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P11",
+              "s": 126
+            }
+          },
+          "do": [
+            {
+              "hint": "yard.turn_now"
+            }
+          ]
+        },
+        {
+          "when": {
+            "handbrake": true
+          },
+          "do": [
+            {
+              "hint": "yard.fixing"
+            }
+          ],
+          "chain": true
+        },
+        {
+          "when": {
+            "selector": "R"
+          },
+          "do": [
+            {
+              "hint": "yard.look_creep"
+            },
+            {
+              "glow": "look"
+            },
+            {
+              "send": "yard",
+              "go": "walkOn"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P11",
+              "s": 150
+            }
+          },
+          "do": [
+            {
+              "hint": "yard.stop_look"
+            },
+            {
+              "glow": "look"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P11",
+              "s": 153
+            }
+          },
+          "do": [
+            {
+              "send": "road",
+              "go": "walkOn"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "walker-car",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "yard",
+              "type": "walker",
+              "heading": "same",
+              "t": -12.6,
+              "parkedAt": {
+                "piece": "P11",
+                "s": 122
+              },
+              "after": "walkOn"
+            },
+            {
+              "id": "road",
+              "type": "car",
+              "heading": "same",
+              "t": -0.75,
+              "parkedAt": {
+                "piece": "P11",
+                "s": 125
+              },
+              "after": "walkOn",
+              "speedKmh": 20
+            },
+            {"id": "parked", "type": "car", "heading": "same", "t": -16.2, "angle": -45, "parkedAt": {"piece": "P11", "s": 129.2}, "after": "stopAndWait"}
+          ]
+        }
+      ],
+      "end": {
+        "piece": "P11",
+        "s": 185
+      },
+      "yard": {
+        "piece": "P11",
+        "from": 104,
+        "to": 166
+      }
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P11"
+        }
+      ],
+      "start": {
+        "piece": "P11",
+        "s": 80,
+        "t": -1.4,
+        "kmh": 15
+      },
+      "restart": {
+        "piece": "P11",
+        "s": 80,
+        "t": -1.4,
+        "kmh": 15
+      },
+      "restarts": [
+        {"piece": "P11", "s": 135.17, "t": -7.71, "angle": 45, "kmh": 0, "onceStood": true},
+        {
+          "piece": "P11",
+          "s": 118,
+          "t": -11.5,
+          "kmh": 0
+        },
+        {
+          "piece": "P11",
+          "s": 148,
+          "t": -11.5,
+          "kmh": 0
+        }
+      ],
+      "camera": [
+        {
+          "at": {
+            "at": {
+              "piece": "P11",
+              "s": 40
+            }
+          },
+          "view": "tilted"
+        },
+        {
+          "at": {
+            "handbrake": true
+          },
+          "view": "top"
+        },
+        {
+          "at": {
+            "selector": "R"
+          },
+          "view": "reverse"
+        },
+        {
+          "at": {
+            "at": {
+              "piece": "P11",
+              "s": 150
+            }
+          },
+          "view": "tilted"
+        }
+      ],
+      "beats": [
+        {
+          "when": {
+            "selector": "R"
+          },
+          "do": [
+            {
+              "send": "yard",
+              "go": "walkOn"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P11",
+              "s": 153
+            }
+          },
+          "do": [
+            {
+              "send": "road",
+              "go": "walkOn"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "walker-scooter",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "yard",
+              "type": "walker",
+              "heading": "same",
+              "t": -12.6,
+              "parkedAt": {
+                "piece": "P11",
+                "s": 123
+              },
+              "after": "walkOn"
+            },
+            {
+              "id": "road",
+              "type": "scooter",
+              "heading": "same",
+              "t": -0.75,
+              "parkedAt": {
+                "piece": "P11",
+                "s": 125
+              },
+              "after": "walkOn",
+              "speedKmh": 20
+            }
+          ]
+        },
+        {
+          "id": "scooter-car",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "yard",
+              "type": "scooter",
+              "heading": "same",
+              "t": -13.0,
+              "parkedAt": {
+                "piece": "P11",
+                "s": 120
+              },
+              "after": "walkOn",
+              "speedKmh": 8
+            },
+            {
+              "id": "road",
+              "type": "car",
+              "heading": "same",
+              "t": -0.75,
+              "parkedAt": {
+                "piece": "P11",
+                "s": 125
+              },
+              "after": "walkOn",
+              "speedKmh": 20
+            }
+          ]
+        },
+        {
+          "id": "late-nothing",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "yard",
+              "type": "walker",
+              "heading": "same",
+              "t": -12.6,
+              "parkedAt": {
+                "piece": "P11",
+                "s": 118
+              },
+              "after": "walkOn",
+              "speedKmh": 7
+            }
+          ]
+        },
+        {
+          "id": "nothing-car",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "road",
+              "type": "car",
+              "heading": "same",
+              "t": -0.75,
+              "parkedAt": {
+                "piece": "P11",
+                "s": 125
+              },
+              "after": "walkOn",
+              "speedKmh": 20
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "P11",
+        "s": 185
+      },
+      "yard": {
+        "piece": "P11",
+        "from": 104,
+        "to": 166
+      }
+    }
+  ],
+  "rules": [
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "yard.front_touched",
+      "rearText": "yard.back_touched",
+      "sideText": "yard.side_touched"
+    },
+    {
+      "type": "reversedToward",
+      "distance": 3,
+      "then": "rewind",
+      "text": "yard.behind_you"
+    },
+    {
+      "type": "reversedWithoutLook",
+      "within": 6,
+      "looks": [
+        "leftMirror",
+        "leftShoulder",
+        "rightMirror",
+        "rightShoulder",
+        "rear"
+      ],
+      "then": "note",
+      "text": "yard.look_first"
+    },
+    {
+      "type": "zoneSpeed",
+      "zone": "yard",
+      "piece": "P11",
+      "from": 110,
+      "to": 160,
+      "kmh": 10,
+      "hold": 1,
+      "then": "note",
+      "text": "yard.walking_pace"
+    },
+    {
+      "type": "joinedInFront",
+      "within": 5,
+      "then": "rewind",
+      "text": "yard.already_there"
+    },
+    {
+      "type": "joinedWithoutLook",
+      "within": 8,
+      "then": "note",
+      "text": "yard.look_right"
+    },
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "yard.off_road"
+    },
+    {
+      "type": "notInBay",
+      "passes": [
+        "A"
+      ],
+      "bay": {
+        "piece": "P11",
+        "s": 133,
+        "t": -16.2,
+        "angle": -45,
+        "width": 3,
+        "length": 4.8
+      },
+      "then": "mention",
+      "text": "yard.crooked"
+    },
+    {
+      "type": "notInBay",
+      "passes": [
+        "B"
+      ],
+      "bay": {
+        "piece": "P11",
+        "s": 136.04,
+        "t": -6.85,
+        "angle": 45,
+        "width": 2.6,
+        "length": 4.8
+      },
+      "then": "mention",
+      "text": "yard.crooked"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "lookedBefore",
+        "looks": [
+          "leftMirror",
+          "leftShoulder",
+          "rightMirror",
+          "rightShoulder",
+          "rear"
+        ],
+        "within": 6,
+        "before": "reversing"
+      },
+      {
+        "type": "speedAtMost",
+        "kmh": 10,
+        "at": {
+          "piece": "P11",
+          "from": 110,
+          "to": 160
+        }
+      },
+      {
+        "type": "signalled",
+        "at": {
+          "piece": "P11",
+          "from": 160,
+          "to": 170
+        }
+      }
+    ]
+  }
+}

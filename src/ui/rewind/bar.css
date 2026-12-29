@@ -1,0 +1,28 @@
+.vd-ui .bar {
+  margin-bottom: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: var(--label-line);
+  overflow-wrap: normal;
+}
+
+.vd-ui .bar i {
+  display: block;
+  box-sizing: border-box;
+  height: 14px;
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+}
+
+.vd-ui .seen i {
+  background: #f1e3bd;
+}
+
+.vd-ui .needed i {
+  background: repeating-linear-gradient(135deg, var(--action) 0 8px, var(--ink) 8px 11px);
+}
+
+.vd-ui .passing i {
+  border-width: 1px;
+  background: none;
+}

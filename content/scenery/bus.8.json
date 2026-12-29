@@ -1,0 +1,55 @@
+{
+  "road": "P02",
+  "scenery": {
+    "seed": 38,
+    "poles": "right",
+    "houses": [
+      {
+        "s": 64,
+        "side": "right",
+        "kind": "tiled",
+        "back": 5,
+        "paint": "plasterPink"
+      },
+      {
+        "s": 170,
+        "side": "right",
+        "kind": "flat",
+        "back": 6,
+        "paint": "plasterBlue"
+      }
+    ],
+    "clear": [
+      {
+        "from": 103,
+        "to": 117,
+        "side": "left"
+      },
+      {
+        "from": 133,
+        "to": 147,
+        "side": "right"
+      }
+    ]
+  },
+  "landmarks": [
+    {
+      "kind": "busStop",
+      "label": "Bus shelter",
+      "s": 110,
+      "side": "left",
+      "back": 3,
+      "unconfirmed": true,
+      "question": "Is this how a village shelter looks?"
+    },
+    {
+      "kind": "teaStall",
+      "label": "Tea stall",
+      "s": 140,
+      "side": "right",
+      "back": 3,
+      "unconfirmed": true,
+      "question": "Is this how a roadside tea stall looks?"
+    }
+  ]
+}

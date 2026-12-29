@@ -1,0 +1,6 @@
+# Example of the private banned-word list. Copy to words.private.txt (gitignored)
+# next to this file, or point the PRIVACY_WORDS environment variable at your own.
+# Save as UTF-8. One word or phrase per line. Text after # is ignored.
+# Matching ignores case, and a space also matches "-", "_" or nothing.
+Exampleword
+Sample Phrase

@@ -1,0 +1,58 @@
+/* In the speed's own pill, so it takes no more height. */
+.air-gauge {
+  --share: 1;
+  --warn: 0.625;
+  display: grid;
+  justify-items: center;
+  align-self: center;
+  gap: 1px;
+  margin-inline-start: 6px;
+  font-size: 1rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+
+  &[hidden] {
+    display: none;
+  }
+  .air-bar {
+    position: relative;
+    inline-size: 44px;
+    block-size: 6px;
+    border: 1px solid var(--paper);
+    background: var(--ink);
+
+    i {
+      position: absolute;
+      inset: 0;
+      background: var(--paper);
+      transform: scaleX(var(--share));
+      transform-origin: left;
+    }
+    &::after {
+      content: '';
+      position: absolute;
+      inset-block: -3px;
+      inset-inline-start: calc(var(--warn) * 100%);
+      inline-size: 2px;
+      background: var(--action);
+    }
+  }
+  &[data-state='low'] {
+    .air-number {
+      padding-inline: 2px;
+      background: var(--action);
+      color: var(--ink);
+      text-shadow: none;
+    }
+    .air-bar {
+      outline: 2px solid var(--action);
+      i {
+        background: repeating-linear-gradient(45deg, var(--ink) 0 3px, var(--paper) 3px 5px);
+      }
+    }
+  }
+  &[data-state='hot'] .air-number {
+    background: var(--action);
+    color: var(--ink);
+  }
+}

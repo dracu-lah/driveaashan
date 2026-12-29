@@ -1,0 +1,15 @@
+{
+  "level.town_6.title": {"text": "റൗണ്ട് എബൗട്ട്", "mark": "unconfirmed", "approved": false},
+  "level.town_6.errand": {"text": "രണ്ടാമത്തെ വഴിയിലേക്ക് പോകൂ. പിന്നെ മുഴുവൻ ചുറ്റി തിരിച്ചുവരൂ.", "mark": "unconfirmed", "approved": false},
+  "town.circle_right": {"text": "വേഗം 20-ൽ താഴെ. വലത്തുനിന്ന് വരുന്നവർക്ക് വഴി കൊടുക്കൂ.", "short": "20. വഴി കൊടുക്കൂ", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 10, p. 20; the 2020 amendment is not checked", "approved": false},
+  "town.circle_far": {"text": "വേഗം 20-ൽ താഴെ. വട്ടം അപ്പുറം മറയ്ക്കുന്നു, നോക്കൂ.", "short": "20. അപ്പുറം നോക്കൂ", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 10, p. 20; the 2020 amendment is not checked", "approved": false},
+  "town.keep_island": {"text": "നടുവിലെ വട്ടത്തിന്റെ ഇടതുവശത്തുകൂടി പോകൂ.", "short": "ഇടതുവശം", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 10, p. 20; the 2020 amendment is not checked", "approved": false},
+  "town.exit_left": {"text": "പുറത്തേക്ക് തിരിയും മുമ്പ് ഇടത്തേക്ക് സിഗ്നൽ ഇടൂ.", "short": "ഇടത്തേക്ക് സിഗ്നൽ", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 10, p. 20; the 2020 amendment is not checked", "approved": false},
+  "town.circle_first": {"text": "അകത്തുള്ളവർ ആദ്യം പോകും. വഴി ഒഴിയുന്നതുവരെ കാത്തുനിൽക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 10, p. 20; the 2020 amendment is not checked", "approved": false},
+  "town.circle_slow": {"text": "റൗണ്ട് എബൗട്ടിന് വേഗം കൂടുതലാണ്. അതിനു മുമ്പേ വേഗം കുറയ്ക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 9(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.circle_wrong": {"text": "അത് വേറെ വഴിയായിരുന്നു. രണ്ടാമത്തെ വഴിയിലേക്ക് പോകൂ.", "mark": "unconfirmed", "approved": false},
+  "town.circle_back": {"text": "അത് വേറെ വഴിയായിരുന്നു. മുഴുവൻ ചുറ്റി, വന്ന വഴിയിലേക്ക് മടങ്ങൂ.", "mark": "unconfirmed", "approved": false},
+  "town.signal_exit": {"text": "പുറത്തേക്ക് തിരിയും മുമ്പ് ഇടത്തേക്ക് സിഗ്നൽ ഇടൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 10, p. 20; the 2020 amendment is not checked", "approved": false},
+  "town.island": {"text": "അരികുതിട്ടയിൽ കയറി. വട്ടത്തിന്റെ ഇടതുവശത്തുകൂടി ചുറ്റൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 10, p. 20; the 2020 amendment is not checked", "approved": false},
+  "level.town_6.limit": {"text": "റൗണ്ട്എബൗട്ടിൽ ചുറ്റുമ്പോഴുള്ള സിഗ്നൽ ഇവിടെ പഠിപ്പിക്കുന്നില്ല. ഇൻസ്ട്രക്ടറോട് ചോദിക്കൂ.", "mark": "unconfirmed", "approved": false}
+}

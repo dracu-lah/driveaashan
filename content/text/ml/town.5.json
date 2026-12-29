@@ -1,0 +1,17 @@
+{
+  "level.town_5.title": {"text":"ട്രാഫിക് ലൈറ്റുകൾ","mark":"unconfirmed","approved":false},
+  "level.town_5.errand": {"text":"മൂന്ന് സിഗ്നലുകൾ കടന്ന് ബാങ്കിൽ എത്തൂ.","mark":"unconfirmed","approved":false},
+  "town.stop_at_line": {"text":"വെള്ള വരയ്ക്ക് മുമ്പ് നിർത്തൂ.","short":"വരയിൽ നിർത്തൂ","source":"G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.look_then_go": {"text":"പച്ച വന്നാൽ ആദ്യം നോക്കൂ, പിന്നെ പോകൂ.","short":"നോക്കി പോകൂ","source":"G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.green_look": {"text":"പച്ചയാണ്. നോക്കൂ, നിർത്താൻ തയ്യാറാകൂ.","short":"തയ്യാറാകൂ","source":"G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.lane_right": {"text":"മുന്നിൽ വലത്തോട്ട് തിരിയണം. സിഗ്നൽ ഇടൂ, നടുവരയ്ക്ക് അടുത്തേക്ക് നീങ്ങൂ.","short":"വലത് സിഗ്നൽ","source":"G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.amber_stop": {"text":"മഞ്ഞ ലൈറ്റ്: നിർത്താൻ കഴിയുമെങ്കിൽ നിർത്തൂ.","short":"മഞ്ഞ: നിർത്തൂ","source":"G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.still_inside": {"text":"ഒരാൾ കവല കടന്നു തീർന്നിരുന്നില്ല. പച്ചയായാലും ആദ്യം നോക്കൂ.","source":"G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.ran_amber": {"text":"മഞ്ഞ ലൈറ്റ്: നിർത്താൻ കഴിയുമെങ്കിൽ നിർത്തൂ.","source":"G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.road_full": {"text":"പച്ചയാണ്, പക്ഷേ മുന്നിൽ സ്ഥലമില്ല. വരയ്ക്ക് പിന്നിൽ കാത്തിരിക്കൂ.","source":"G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.signal_lights_right": {"text":"തിരിയുന്നതിന് മുമ്പ് വലത് സിഗ്നൽ ഇടൂ.","source":"G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.right_lane": {"text":"വലത്തോട്ട് തിരിയും മുമ്പ് നടുവരയ്ക്ക് അടുത്തേക്ക് നീങ്ങൂ.","source":"G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked","mark":"unconfirmed","approved":false},
+  "town.bank_way": {"text":"ഇത് ബാങ്കിലേക്കുള്ള വഴിയല്ല. ശരിയായ വഴിയേ പോകൂ.","mark":"unconfirmed","approved":false},
+  "town.lights_kerb": {"text":"വണ്ടി റോഡിൽ നിന്ന് ഇറങ്ങി. തിരിവ് അല്പം വീതിയിൽ എടുക്കൂ.","mark":"unconfirmed","approved":false},
+  "town.queue_contact": {"text": "ലൈറ്റിനപ്പുറം സ്ഥലമില്ല. സ്ഥലമാകുംവരെ വരയ്ക്ക് പിന്നിൽ കാത്തുനിൽക്കൂ.", "approved": false, "mark": "unconfirmed"}
+}

@@ -1,0 +1,247 @@
+{
+  "schema": 1,
+  "id": "bus.2",
+  "title": "level.bus_2.title",
+  "errand": "level.bus_2.errand",
+  "cargo": "none",
+  "roads": [
+    "heavy-bend"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [
+    {
+      "id": "cone60-0",
+      "type": "cone",
+      "piece": "heavy-bend",
+      "s": 62,
+      "side": "left"
+    },
+    {
+      "id": "cone60-1",
+      "type": "cone",
+      "piece": "heavy-bend",
+      "s": 68,
+      "side": "left"
+    },
+    {
+      "id": "cone60-2",
+      "type": "cone",
+      "piece": "heavy-bend",
+      "s": 74,
+      "side": "left"
+    },
+    {
+      "id": "cone60-3",
+      "type": "cone",
+      "piece": "heavy-bend",
+      "s": 80,
+      "side": "left"
+    },
+    {
+      "id": "cone160-0",
+      "type": "cone",
+      "piece": "heavy-bend",
+      "s": 162,
+      "side": "left"
+    },
+    {
+      "id": "cone160-1",
+      "type": "cone",
+      "piece": "heavy-bend",
+      "s": 168,
+      "side": "left"
+    },
+    {
+      "id": "cone160-2",
+      "type": "cone",
+      "piece": "heavy-bend",
+      "s": 174,
+      "side": "left"
+    },
+    {
+      "id": "cone160-3",
+      "type": "cone",
+      "piece": "heavy-bend",
+      "s": 180,
+      "side": "left"
+    }
+  ],
+  "defaults": {
+    "vehicle": "bus",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "bus"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "ownSteering": { "piece": "heavy-bend", "from": 55, "to": 85 },
+      "prompted": true,
+      "path": [
+        {
+          "piece": "heavy-bend"
+        }
+      ],
+      "start": {
+        "piece": "heavy-bend",
+        "s": 25,
+        "t": -0.2,
+        "kmh": 10
+      },
+      "restart": {
+        "piece": "heavy-bend",
+        "s": 25,
+        "t": -0.2,
+        "kmh": 10
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "hint": "bus.wheels"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "heavy-bend",
+              "s": 45
+            }
+          },
+          "do": [
+            {
+              "hint": "bus.go_deep"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "heavy-bend",
+        "s": 95
+      },
+      "limitKmh": 15,
+      "bend": {
+        "piece": "heavy-bend",
+        "line": 60,
+        "exit": 82
+      }
+    },
+    {
+      "id": "B",
+      "ownSteering": { "piece": "heavy-bend", "from": 155, "to": 185 },
+      "prompted": false,
+      "path": [
+        {
+          "piece": "heavy-bend"
+        }
+      ],
+      "start": {
+        "piece": "heavy-bend",
+        "s": 125,
+        "t": -0.2,
+        "kmh": 10
+      },
+      "restart": {
+        "piece": "heavy-bend",
+        "s": 125,
+        "t": -0.2,
+        "kmh": 10
+      },
+      "camera": [],
+      "beats": [],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "heavy-bend",
+        "s": 195
+      },
+      "limitKmh": 15,
+      "bend": {
+        "piece": "heavy-bend",
+        "line": 160,
+        "exit": 182
+      }
+    }
+  ],
+  "rules": [
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "bus.touched"
+    },
+    {
+      "type": "rearCut",
+      "then": "rewind",
+      "text": "bus.rear_cut"
+    },
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "bus.off_road"
+    },
+    {
+      "type": "rightHalf",
+      "distance": 2,
+      "then": "note",
+      "text": "bus.keep_left"
+    },
+    {
+      "type": "roughRide",
+      "then": "note",
+      "text": "bus.rough"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "speedAtMost",
+        "kmh": 15,
+        "at": {
+          "piece": "heavy-bend",
+          "from": 55,
+          "to": 85
+        }
+      },
+      {
+        "type": "noHarshBraking"
+      }
+    ]
+  },
+  "picture": {
+    "traces": true
+  }
+}

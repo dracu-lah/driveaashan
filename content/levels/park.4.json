@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "id": "park.4",
+  "title": "level.park_4.title",
+  "errand": "level.park_4.errand",
+  "cargo": "none",
+  "roads": [
+    "P02"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [{"id": "boxA", "type": "stopBox", "piece": "P02", "s": 134.7, "side": "left", "passes": ["A", "B"]}],
+  "defaults": {
+    "vehicle": "small",
+    "otherSpeedKmh": 10,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 1,
+      "gap": 2
+    }
+  },
+  "passes": [
+    {
+      "id": "A",
+      "prompted": true,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 112,
+        "t": -8,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 112,
+        "t": -8,
+        "kmh": 0
+      },
+      "camera": [
+        {
+          "at": {
+            "at": {
+              "piece": "P02",
+              "s": 112
+            }
+          },
+          "view": "tilted"
+        },
+        {
+          "at": {
+            "handbrake": true
+          },
+          "view": "top"
+        }
+      ],
+      "beats": [
+        {
+          "when": {
+            "at": {
+              "piece": "P02",
+              "s": 113
+            }
+          },
+          "do": [
+            {
+              "hint": "park.mark.slow"
+            },
+            {
+              "glow": "brake"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "P02",
+              "s": 128
+            }
+          },
+          "do": [
+            {
+              "hint": "park.mark.bonnet"
+            },
+            {
+              "glow": "brake"
+            }
+          ],
+          "chain": true
+        }
+      ],
+      "variants": [
+        {
+          "id": "open",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 200
+      },
+      "yard": {
+        "piece": "P02",
+        "from": 14,
+        "to": 145
+      },
+      "stopIn": {
+        "piece": "P02",
+        "from": 134.4,
+        "to": 135
+      }
+    },
+    {
+      "id": "B",
+      "prompted": false,
+      "path": [
+        {
+          "piece": "P02"
+        }
+      ],
+      "start": {
+        "piece": "P02",
+        "s": 112,
+        "t": -15,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "P02",
+        "s": 112,
+        "t": -15,
+        "kmh": 0
+      },
+      "camera": [
+        {
+          "at": {
+            "at": {
+              "piece": "P02",
+              "s": 112
+            }
+          },
+          "view": "tilted"
+        },
+        {
+          "at": {
+            "handbrake": true
+          },
+          "view": "top"
+        }
+      ],
+      "beats": [],
+      "variants": [
+        {
+          "id": "open",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "P02",
+        "s": 200
+      },
+      "yard": {
+        "piece": "P02",
+        "from": 14,
+        "to": 145
+      },
+      "stopIn": {
+        "piece": "P02",
+        "from": 134.4,
+        "to": 135
+      }
+    }
+  ],
+  "rules": [
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "park.front_touched",
+      "rearText": "park.back_touched",
+      "sideText": "park.side_touched"
+    },
+    {
+      "type": "zoneSpeed",
+      "zone": "yard",
+      "piece": "P02",
+      "from": 14,
+      "to": 145,
+      "kmh": 10,
+      "hold": 1,
+      "then": "note",
+      "text": "park.walking_pace"
+    },
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "park.off_road"
+    },
+    {
+      "type": "missedStopBox",
+      "piece": "P02",
+      "from": 134.7,
+      "to": 135,
+      "distance": 0,
+      "then": "mention",
+      "text": "park.mark.off"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "stoppedInBox"
+      },
+      {
+        "type": "noHarshBraking"
+      },
+      {
+        "type": "speedAtMost",
+        "kmh": 10,
+        "at": {
+          "piece": "P02",
+          "from": 14,
+          "to": 145
+        }
+      }
+    ]
+  }
+}

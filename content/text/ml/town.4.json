@@ -1,0 +1,17 @@
+{
+  "level.town_4.title": {"text": "സീബ്രാ ക്രോസിങ്", "mark": "unconfirmed", "approved": false},
+  "level.town_4.errand": {"text": "ചന്ത കടന്നു പോകൂ. ആളുകൾ റോഡ് കടക്കട്ടെ.", "mark": "unconfirmed", "approved": false},
+  "town.stripes": {"text": "മുന്നിൽ സീബ്രാ വരകൾ. ഗ്യാസ് വിട്ട് ബ്രേക്ക് ചവിട്ടൂ.", "short": "വരകൾ. പതുക്കെ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 39, p. 28; the 2020 amendment is not checked", "approved": false},
+  "town.wait_across": {"text": "അവർ അപ്പുറം എത്തുംവരെ കാത്തുനിൽക്കൂ.", "short": "കാത്തുനിൽക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 39, p. 28; the 2020 amendment is not checked", "approved": false},
+  "town.let_cross": {"text": "വരകൾക്കു മുമ്പ് നിർത്തി അവരെ കടക്കാൻ അനുവദിക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 39, p. 28; the 2020 amendment is not checked", "approved": false},
+  "town.child_crossing": {"text": "ഒരു കുട്ടി റോഡ് കടക്കുകയായിരുന്നു. സീബ്രാ ഒഴിയുംവരെ കാത്തുനിൽക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 39, p. 28; the 2020 amendment is not checked", "approved": false},
+  "town.lorry_touched": {"text": "വണ്ടി ലോറിയിൽ തട്ടി. കുറച്ചുകൂടി പിന്നിൽ നിർത്തി കാത്തുനിൽക്കൂ.", "mark": "unconfirmed", "approved": false},
+  "town.on_crossing": {"text": "നിങ്ങൾ ക്രോസിങ്ങിൽ നിന്നു. സ്ഥലം കിട്ടുംവരെ അതിനു മുമ്പ് കാത്തുനിൽക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 22(1)(iv), p. 24; the 2020 amendment is not checked", "approved": false},
+  "town.zebra_pass": {"text": "ക്രോസിങ്ങിൽ മറികടക്കരുത്. പിന്നിൽത്തന്നെ നിൽക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 14, p. 21; the 2020 amendment is not checked", "approved": false},
+  "town.walker_horn": {"text": "റോഡ് കടക്കുന്നവരോട് ഹോൺ വേണ്ട. അവർക്ക് സമയം നൽകൂ.", "mark": "unconfirmed", "approved": false},
+  "town.zebra_edge": {"text": "റോഡിൽത്തന്നെ നിൽക്കൂ.", "mark": "unconfirmed", "approved": false},
+  "town.lorry_stopped": {"text": "ലോറി നിർത്തി. അതിനു പിന്നിൽ നിർത്തൂ.", "kind": "hint", "short": "ലോറി നിർത്തി.", "mark": "unconfirmed", "approved": false},
+  "level.town_4.limit": {"text": "ശരിക്കുള്ള ചന്തയിൽ തിരക്ക് കൂടും. വരയില്ലാത്തിടത്തും ആളുകൾ റോഡ് കടക്കും.", "mark": "unconfirmed", "approved": false},
+  "town.someone_crossing": {"text": "കുട്ടികൾ റോഡ് കടക്കുന്നു. കാത്തുനിൽക്കൂ.", "approved": false, "short": "കാത്തുനിൽക്കൂ.", "mark": "unconfirmed"},
+  "town.go_slowly": {"text": "ലോറി നീങ്ങി. പതുക്കെ പോകൂ.", "approved": false, "short": "പതുക്കെ പോകൂ", "mark": "unconfirmed"}
+}

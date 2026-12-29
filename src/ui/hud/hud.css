@@ -1,0 +1,428 @@
+/* Each side has one box for mirror, look and signal. At 640 x 360 the rectangle
+   x 12 to 180, y 128 to 232 is the gear coach's, which gives way to an open mirror.
+   An open mirror stands clear of the road ahead: side ones at the edges, the
+   inside and roadside ones above the horizon. */
+.hud {
+  --l: calc(env(safe-area-inset-left, 0px) + 12px);
+  --r: calc(env(safe-area-inset-right, 0px) + 12px);
+  --t: calc(env(safe-area-inset-top, 0px) + 8px);
+  --b: calc(env(safe-area-inset-bottom, 0px) + 12px);
+  --mirror-w: 128px;
+  --mirror-h: 88px;
+  --pedal-h: 80px;
+  --brake-w: 72px;
+  --go-w: 60px;
+  --pedals-w: calc(var(--brake-w) + var(--go-w) + 8px);
+  --pad-w: 168px;
+  --pad-h: 72px;
+  --band-w: 380px;
+  --band-l: 180px;
+  --band-r: 180px;
+  --band-t: calc(var(--t) + 56px);
+  --row: calc(var(--t) + 68px);
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  color: var(--paper);
+  font: 700 1rem/var(--label-line) var(--font);
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.vd-ui:lang(ml) .hud {
+  font-weight: 600;
+}
+
+.hud[hidden] {
+  display: none;
+}
+
+.vd-ui .hud :focus-visible {
+  outline-color: var(--action);
+}
+
+.hud .control,
+.hud-own,
+.hud-countdown {
+  background: var(--panel);
+  border-radius: var(--round-hud);
+}
+
+.hud-top {
+  position: absolute;
+  top: var(--t);
+  left: 50%;
+  display: flex;
+  translate: -50%;
+}
+
+.hud:not([data-road-mirror]) .control-roadMirror {
+  display: none;
+}
+
+/* Mirror above, look and signal under it, all touching. */
+.hud-side-left,
+.hud-side-right {
+  position: absolute;
+  top: var(--t);
+  display: grid;
+  grid-template-columns: auto auto;
+}
+
+.hud-side-left {
+  left: var(--l);
+  grid-template-areas: 'mirror .' 'look signal';
+}
+
+.hud-side-right {
+  right: var(--r);
+  grid-template-areas: '. mirror' 'signal look';
+}
+
+.hud :is(.control-leftMirror, .control-rightMirror) {
+  grid-area: mirror;
+}
+
+.hud :is(.control-lookLeft, .control-lookRight) {
+  grid-area: look;
+}
+
+.hud :is(.control-signalLeft, .control-signalRight) {
+  grid-area: signal;
+}
+
+.hud .control-leftMirror {
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+
+.hud .control-rightMirror {
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+
+.hud-pause {
+  position: absolute;
+  top: var(--t);
+  left: calc(50% - 144px);
+}
+
+/* Nothing in the middle of the top row: the hint moves up, off the road far ahead. */
+.hud:where(:not(:has(:is(.control-insideMirror, .control-roadMirror):not([data-off])))) {
+  --band-t: calc(var(--t) + 48px);
+}
+
+/* No indicator buttons: each side is one button wide, so a long line gets the room. */
+.hud:where(:not(:has(.control-signalLeft:not([data-off])))) {
+  --band-l: 108px;
+  --band-r: 108px;
+}
+
+/* No mirror or look buttons, as in the first town levels: the hint stands in the free top row beside
+   Pause, so it never lies on the lamp, gate or crossing it speaks of. */
+.hud:where(:not(:has(:is(.control-leftMirror, .control-rightMirror, .control-insideMirror, .control-roadMirror, .control-lookLeft, .control-lookRight):not([data-off])))) {
+  --band-l: calc(50% - 76px);
+  --band-r: var(--r);
+  --band-t: var(--t);
+}
+
+.hud[data-open-leftMirror] {
+  --band-l: calc(var(--l) + 84px + var(--mirror-w) + 8px);
+}
+
+.hud[data-open-rightMirror] {
+  --band-r: calc(var(--r) + 84px + var(--mirror-w) + 8px);
+}
+
+.hud[data-open-insideMirror],
+.hud[data-open-roadMirror] {
+  --band-t: calc(var(--t) + 72px);
+}
+
+.hud-steer {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 40%;
+  height: 45%;
+}
+
+.hud-pedals {
+  position: absolute;
+  right: var(--r);
+  bottom: var(--b);
+  display: flex;
+  gap: 8px;
+}
+
+/* Outside the open right mirror, which stops short of it. */
+.hud-horn {
+  position: absolute;
+  right: var(--r);
+  bottom: calc(var(--b) + var(--pedal-h) + 24px);
+}
+
+/* The room between the steering pad and the brake: chips, speed, then buttons. The speed
+   sits on the dashboard, above the steering wheel of the driver's view. */
+.hud-middle {
+  position: absolute;
+  left: calc(var(--l) + var(--pad-w) + 8px);
+  right: calc(var(--r) + var(--pedals-w) + 8px);
+  bottom: var(--b);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.hud-buttons {
+  order: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.hud-speed {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  padding: 0 14px;
+  text-shadow:
+    0 0 4px var(--night),
+    0 0 2px var(--night),
+    0 1px 2px var(--night);
+}
+
+.hud-speed strong {
+  margin-block: -3px;
+  min-width: 2ch;
+  text-align: right;
+  font-size: min(1.875rem, 38px);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+/* At the screen's edge, on the side the sound comes from: left of the car, or right of it
+   for every other place. Never over the car or the road ahead. */
+.hud .sound-pictures {
+  top: calc(var(--t) + 98px);
+  left: var(--l);
+  right: var(--r);
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-auto-flow: row dense;
+  justify-content: space-between;
+  align-items: start;
+  gap: 2px;
+  padding: 0;
+}
+
+.hud .sound-pictures li {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  /* With its padding, so that it ends where an open side mirror starts. */
+  box-sizing: border-box;
+  max-width: 84px;
+  padding: 0 2px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.hud .sound-pictures li[data-side='left'] {
+  grid-column: 1;
+  justify-self: start;
+}
+
+.hud .sound-pictures li[data-side='right'] {
+  grid-column: 2;
+  justify-self: end;
+}
+
+@media (orientation: portrait) {
+  /* Below the open mirrors, where the edges are wide enough for two lines. */
+  .hud .sound-pictures {
+    /* Under a hint of long text, which ends at y 292 at 360 wide. */
+    top: calc(var(--t) + 286px);
+  }
+
+  .hud .sound-pictures li {
+    -webkit-line-clamp: 2;
+    max-width: 112px;
+  }
+
+  /* Under an open mirror, which is drawn over whatever stands there. */
+  .hud:has(.mirror-frame[data-open]) .sound-pictures {
+    top: calc(var(--slot) + var(--mirror-h) + 8px);
+  }
+}
+
+.hud-own {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  translate: -50%;
+  padding: 2px 12px;
+  border-radius: 999px;
+  opacity: 0;
+  transition: opacity 600ms var(--ease-out);
+}
+
+.hud-own[data-shown] {
+  opacity: 1;
+}
+
+.hud-say {
+  position: absolute;
+  top: var(--band-t);
+  left: var(--band-l);
+  right: var(--band-r);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  pointer-events: none;
+}
+
+/* While driving, Carry on has one place: it does not move with the line above it, and no
+   mirror opens over it. */
+.hud:not(:has(.control-steer[data-off])) .hud-offer {
+  position: fixed;
+  top: max(var(--t) + 140px, var(--line-end, 0px) + 12px);
+  left: 50%;
+  translate: -50%;
+  white-space: nowrap;
+}
+
+/* Held sideways the car is in the middle: the button stands beside it on the horn's side, inside the
+   horn's column and under where a side mirror opens. */
+@media (orientation: landscape) {
+  .hud:not(:has(.control-steer[data-off])) .hud-offer {
+    /* Higher where tall pedals reach up to it. */
+    top: max(min(var(--t) + var(--mirror-h) + 108px, 100% - var(--b) - var(--pedal-h) - 52px), var(--line-end, 0px) + 12px);
+    left: auto;
+    right: calc(var(--r) + 96px);
+    translate: none;
+  }
+
+  /* Left-handed, the wheel is on that side. */
+  .hud[data-hand='left']:not(:has(.control-steer[data-off])) .hud-offer {
+    right: auto;
+    left: calc(var(--l) + 96px);
+  }
+}
+
+@media (orientation: portrait) {
+  /* Between the two side stacks, with the line moved below it. */
+  .hud:not(:has(.control-steer[data-off])) .hud-offer {
+    top: calc(var(--t) + 68px);
+  }
+
+  .hud:has(.hud-offer:not([hidden])):not(:has(.control-steer[data-off])) {
+    --band-t: calc(var(--row) + 72px);
+  }
+}
+
+/* With the driving controls put away, the reveal has the middle of the screen. */
+.vd-ui .hud:has(.control-steer[data-off]) {
+  .hud-speed {
+    visibility: hidden;
+  }
+
+  /* In the corner, so the car in the reveal stays in sight. */
+  .hud-say {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+  }
+
+  /* Pause stays on screen: the line starts to the right of it, or upright ends short of it. */
+  @media (orientation: landscape) {
+    .hud-say {
+      left: calc(50% - 88px);
+    }
+  }
+
+  @media (orientation: portrait) {
+    .hud-say {
+      right: calc(var(--r) + 56px);
+    }
+  }
+
+  .hud-offer {
+    align-self: flex-end;
+    margin-top: auto;
+  }
+}
+
+.hud-countdown {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  min-width: 2.5em;
+  text-align: center;
+  font-size: 3rem;
+  line-height: 1.3;
+}
+
+.hud-countdown:empty {
+  display: none;
+}
+
+.vd-ui[data-motion='off'] .hud *,
+.vd-ui[data-motion='off'] .hud {
+  transition-property: opacity, visibility;
+}
+
+.vd-ui[data-motion='off'] .hud :is(.mirror-frame, .hud-hint) {
+  scale: 1;
+  translate: none;
+}
+
+.vd-ui[data-motion='off'] .hud .control:active {
+  transform: none;
+}
+
+/* No button shows through a menu or a large picture. */
+.vd-ui[data-menu] .hud,
+.vd-ui[data-menu] .hud * {
+  visibility: hidden !important;
+}
+
+/* "Ready" is a word, not a speed. */
+.vd-ui .hud-speed[data-ready] {
+  .unit {
+    display: none;
+  }
+
+  strong {
+    font-size: 1.25rem;
+  }
+}
+
+/* Two-wheeler brakes: one pad for both, or one each. */
+.hud:not([data-split]) :is(.control-rearBrake, .control-rearLever, .control-frontBrake),
+.hud[data-split] .control-brake {
+  display: none;
+}
+
+/* REAR, FRONT and GO in the room of 56, 56 and 72 px. */
+.hud[data-split][data-ride='motorcycle'] {
+  --brake-w: 56px;
+  --go-w: 72px;
+  --pedals-w: 200px;
+}
+
+.hud-speed .own-height {
+  margin-inline-start: 8px;
+  align-self: center;
+  max-width: 6em;
+  font-size: 1rem;
+  line-height: 1.1;
+  text-align: center;
+}

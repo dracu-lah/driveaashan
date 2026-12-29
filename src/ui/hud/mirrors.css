@@ -1,0 +1,72 @@
+.mirror-frame {
+  box-sizing: border-box;
+  position: absolute;
+  top: var(--t);
+  width: var(--mirror-w);
+  height: var(--mirror-h);
+  border: 3px solid var(--paper);
+  border-radius: var(--round-hud);
+  box-shadow: 0 0 0 2px var(--night);
+  opacity: 0;
+  visibility: hidden;
+  scale: 0.5;
+  z-index: 1;
+  pointer-events: none;
+  transition:
+    opacity 100ms var(--ease-out),
+    scale 100ms var(--ease-out),
+    visibility 100ms;
+}
+
+.mirror-frame[data-open] {
+  opacity: 1;
+  visibility: visible;
+  scale: 1;
+  transition-duration: 120ms;
+}
+
+/* Beside their own box, at the edges: never over the road ahead. */
+.frame-leftMirror,
+.frame-rightMirror {
+  top: calc(var(--t) + 100px);
+}
+
+.frame-leftMirror {
+  left: calc(var(--l) + 84px);
+  transform-origin: top left;
+}
+
+.frame-rightMirror {
+  right: calc(var(--r) + 84px);
+  transform-origin: top right;
+}
+
+/* Wide and low, like the glass itself: it ends above the horizon. */
+.hud .frame-insideMirror,
+.hud .frame-roadMirror {
+  left: calc(50% - var(--mirror-w) / 2 - 8px);
+  width: calc(var(--mirror-w) + 16px);
+  height: 64px;
+  transform-origin: top center;
+}
+
+/* Upright: the first drive only. Open mirrors share a place under the buttons,
+   since the top row has no room beside itself. */
+@media (orientation: portrait) {
+  .hud .mirror-frame {
+    top: var(--slot);
+  }
+
+  .frame-leftMirror {
+    left: var(--l);
+  }
+
+  .frame-rightMirror {
+    right: var(--r);
+  }
+}
+
+/* The picture is drawn under the page: a button over an open frame turns clear, and still takes the tap. */
+.hud:is([data-open-insideMirror], [data-open-roadMirror]) :is(.control-insideMirror, .control-roadMirror) {
+  opacity: 0;
+}

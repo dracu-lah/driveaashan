@@ -1,0 +1,14 @@
+{
+  "road": "P01",
+  "scenery": {
+    "seed": 11,
+    "poles": "left",
+    "houses": [
+      {"s": 44, "side": "left", "kind": "tiled", "paint": "plasterCream", "back": 5},
+      {"s": 68, "side": "right", "kind": "flat", "paint": "plasterBlue", "back": 6},
+      {"s": 122, "side": "right", "kind": "tiled", "back": 5},
+      {"s": 171, "side": "left", "kind": "flat", "paint": "plasterGreen", "back": 6}
+    ],
+    "clear": [{"from": 72, "to": 94, "side": "right"}]
+  }
+}

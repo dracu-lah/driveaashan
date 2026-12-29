@@ -1,0 +1,15 @@
+{
+  "level.town_1.title": {"text": "The first turn", "approved": false},
+  "level.town_1.errand": {"text": "Turn at the end of the road.", "approved": false},
+  "town.kerb": {"text": "Stay on the road. Go round the corner, not over it.", "approved": false},
+  "town.made_brake": {"text": "They had to brake for you. Wait until the road is clear.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 7(2), p. 18; the 2020 amendment is not checked", "approved": false},
+  "town.made_cycle_brake": {"text": "The cycle on your left had to brake. Let it pass first.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 8(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.stop_line": {"text": "Stop before the line, even when it looks empty.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 7(1), p. 18; the 2020 amendment is not checked", "approved": false},
+  "town.slow_mouth": {"text": "Slow down before the junction, even when it looks empty.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 9(1), pp. 19-20; the 2020 amendment is not checked", "approved": false},
+  "town.signal_left": {"text": "Signal left before you turn.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 8(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.signal_slow": {"text": "Signal left. Slow to 15.", "short": "Signal. Slow to 15.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 8(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.look_sides": {"text": "Look right, left, right. Give way.", "short": "Look both ways", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 7(2), p. 18; the 2020 amendment is not checked", "approved": false},
+  "town.left_cycle": {"text": "Check your left. A cycle may be there.", "short": "Check left", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 8(1), p. 19; the 2020 amendment is not checked", "approved": false},
+  "town.wall_right": {"text": "Wall on the right. Stop, then look.", "short": "Stop. Look.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 7(1), p. 18; the 2020 amendment is not checked", "approved": false},
+  "level.town_1.limit": {"text": "Real junctions have more traffic, and drivers who do not wait. This one is made up.", "approved": false}
+}

@@ -1,0 +1,13 @@
+{
+  "road": "P02",
+  "scenery": {
+    "seed": 45,
+    "clear": [
+      {
+        "from": 154,
+        "to": 210,
+        "side": "left"
+      }
+    ]
+  }
+}

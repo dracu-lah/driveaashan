@@ -1,0 +1,35 @@
+.chooser {
+  display: grid;
+  min-height: 100svh;
+
+  > * {
+    grid-area: 1 / 1;
+    min-width: 0;
+  }
+
+  picture img {
+    display: block;
+    width: 100%;
+    height: 100svh;
+    object-fit: cover;
+  }
+
+  .sheet {
+    z-index: 1;
+    align-self: end;
+    padding: 24px var(--side) calc(env(safe-area-inset-bottom, 0px) + 24px);
+    border-radius: var(--round-l) var(--round-l) 0 0;
+    background: var(--paper);
+    text-align: center;
+  }
+
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .btn {
+    flex: 0 1 12rem;
+  }
+}

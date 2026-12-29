@@ -1,0 +1,47 @@
+{
+  "cards": {
+    "angledBay": 1,
+    "straightBack": 2,
+    "reverseBay": 3,
+    "narrowGate": 4,
+    "betweenCars": 5,
+    "festivalGround": 6,
+    "slope": 7,
+    "ferry": 8,
+    "busStand": 9,
+    "zigzag": 10
+  },
+  "vehicles": {
+    "small": 1,
+    "larger": 2,
+    "scooter": 3,
+    "motorcycle": 4,
+    "auto": 5,
+    "electricAuto": 6,
+    "goodsAuto": 7,
+    "bus": 8,
+    "schoolBus": 9,
+    "van": 10,
+    "lorry": 11,
+    "goodsCarrier": 12,
+    "tipper": 13
+  },
+  "objects": {
+    "wall": 1,
+    "bank": 2,
+    "building": 3,
+    "car": 4,
+    "scooter": 5,
+    "lorry": 6,
+    "bus": 7,
+    "auto": 8,
+    "cycle": 9,
+    "walker": 10,
+    "animal": 11,
+    "post": 12,
+    "cone": 13,
+    "kerb": 14
+  },
+  "nicknames": 256,
+  "questions": 69
+}

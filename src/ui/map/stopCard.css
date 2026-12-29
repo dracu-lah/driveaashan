@@ -1,0 +1,59 @@
+.vd-ui .screen-level {
+  width: min(480px, 100%);
+  /* A modal dialog with height auto fills the screen. */
+  height: fit-content;
+  border-radius: var(--round-l);
+}
+
+.screen-level .screen-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.screen-level .screen-body > * {
+  flex: none;
+}
+
+.screen-level .opens {
+  font: var(--heading);
+}
+
+.screen-level .chapter {
+  font: var(--label);
+  color: var(--muted);
+}
+
+.screen-level .made-up {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+/* A short screen: a wider card and one row of buttons, so the star names show. */
+@media (height <= 440px) and (orientation: landscape) {
+  .vd-ui .screen-level {
+    width: min(600px, 100%);
+  }
+
+  .screen-level .screen-actions {
+    flex-wrap: nowrap;
+  }
+
+  .screen-level .star-row .lamp {
+    --size: 24px !important;
+  }
+
+  /* Closer lines, so that the last star's line and what stands under it show above the buttons. */
+  .screen-level .screen-body {
+    gap: 0;
+  }
+
+  .screen-level .star-row {
+    padding-block: 0;
+    row-gap: 0;
+  }
+
+  .screen-level p {
+    line-height: 1.35;
+  }
+}

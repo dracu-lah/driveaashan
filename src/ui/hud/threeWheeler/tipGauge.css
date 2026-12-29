@@ -1,0 +1,92 @@
+/* In the speed's own pill, so it takes no more height. */
+.tip-gauge {
+  --share: 0;
+  --lean: 0deg;
+  --pivot: 17%;
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-self: center;
+  gap: 1px;
+  inline-size: 36px;
+  margin-inline-start: 4px;
+
+  svg {
+    inline-size: 32px;
+    fill: var(--paper);
+    stroke: var(--ink);
+    stroke-width: 1.5;
+  }
+  .tip-ground {
+    stroke: var(--paper);
+    stroke-width: 2.5;
+  }
+  .tip-window {
+    fill: var(--ink);
+  }
+  .tip-auto {
+    transform-box: view-box;
+    transform-origin: var(--pivot) 92%;
+    rotate: var(--lean);
+  }
+  /* The mark at four fifths is where the wheel lifts. */
+  .tip-bar {
+    position: relative;
+    inline-size: 34px;
+    block-size: 5px;
+    border: 1px solid var(--paper);
+    background: var(--ink);
+
+    i {
+      position: absolute;
+      inset: 0;
+      background: var(--paper);
+      transform: scaleX(var(--share));
+      transform-origin: left;
+    }
+    &::after {
+      content: '';
+      position: absolute;
+      inset-block: -3px;
+      inset-inline-start: 80%;
+      inline-size: 2px;
+      background: var(--action);
+    }
+  }
+  .tip-word {
+    position: absolute;
+    inset-block-end: calc(100% + 6px);
+    visibility: hidden;
+    padding-inline: 4px;
+    background: var(--action);
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  &[data-state='near'] .tip-bar {
+    outline: 2px solid var(--action);
+    background: repeating-linear-gradient(45deg, var(--ink) 0 3px, var(--paper) 3px 4px);
+  }
+  &[data-state='lifted'] .tip-word {
+    visibility: visible;
+  }
+}
+
+/* Three buttons and the knob share the room between the pad and the brake. */
+.vd-ui .hud[data-ride='auto']:has(.hud-knob) .hud-buttons {
+  .control {
+    min-width: 52px !important;
+    width: 52px;
+    padding-inline: 0;
+  }
+}
+
+/* The reverse lever is only a word, so it keeps the word's width. */
+.vd-ui .hud[data-ride='auto']:has(.hud-knob) .hud-buttons .control-gear {
+  width: auto;
+  padding-inline: 4px;
+}
+
+/* Narrowed, the parking brake's word would take a second line: its P says it. */
+.vd-ui .hud[data-ride='auto']:has(.hud-knob) .control-handbrake .word {
+  display: none;
+}

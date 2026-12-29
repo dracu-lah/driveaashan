@@ -1,0 +1,47 @@
+{
+  "road": "P02",
+  "scenery": {
+    "seed": 37,
+    "poles": "right",
+    "houses": [
+      {
+        "s": 285,
+        "side": "right",
+        "kind": "tiled",
+        "back": 5
+      },
+      {
+        "s": 345,
+        "side": "right",
+        "kind": "flat",
+        "back": 7,
+        "paint": "plasterCream"
+      },
+      {
+        "s": 430,
+        "side": "right",
+        "kind": "tiled",
+        "back": 6,
+        "paint": "plasterGreen"
+      }
+    ],
+    "clear": [
+      {
+        "from": 385,
+        "to": 399,
+        "side": "right"
+      }
+    ]
+  },
+  "landmarks": [
+    {
+      "kind": "teaStall",
+      "label": "Tea stall",
+      "s": 392,
+      "side": "right",
+      "back": 3,
+      "unconfirmed": true,
+      "question": "Is this how a roadside tea stall looks?"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "more.title": {"text": "More", "approved": false},
+  "more.busy": {"text": "Busy road", "approved": false},
+  "more.busy_car": {"text": "You drive a car here, not your bus or lorry.", "approved": false},
+  "more.busy_note": {"text": "Practise looking. A real road is harder.", "approved": false},
+  "more.parking_note": {"text": "Slow practice on an open ground.", "approved": false},
+  "more.friends": {"text": "Train with friends", "approved": false},
+  "more.friends_note": {"text": "Parking contest and road questions, on one phone.", "approved": false}
+}

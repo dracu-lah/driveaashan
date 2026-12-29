@@ -1,0 +1,5 @@
+{
+  "road": "P16",
+  "landmarks": "P16",
+  "sideRoads": [{ "schema": 1, "id": "auto.5-junction", "piece": "P16", "s": 278, "side": "left", "angle": 90, "width": 3, "radius": 2.5, "length": 25 }]
+}

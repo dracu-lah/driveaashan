@@ -1,0 +1,29 @@
+.site-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: calc(env(safe-area-inset-top, 0px) + 28px) max(var(--side), (100% - var(--wide)) / 2) 8px;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .wordmark {
+    font-size: 1.375rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .langs a {
+    padding: 0 16px;
+    border: 2px solid var(--muted);
+    border-radius: 999px;
+    background: var(--paper);
+    font-weight: 600;
+  }
+}

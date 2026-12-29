@@ -1,0 +1,16 @@
+/* The road is a choice of two; night and rain are switches, so they are not read as more roads. */
+.screen-free :is(.free-roads, .free-switches) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.screen-free .free-switches {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 24px;
+}
+
+.screen-free .row {
+  grid-template-columns: 0 1fr auto;
+}

@@ -1,0 +1,27 @@
+name: Bug
+description: Something in the game or the website does not work
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it again
+      description: Which screen or level, and what you pressed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: input
+    id: device
+    attributes:
+      label: Phone or computer and browser
+      description: For example the phone model and the browser name and version.
+    validations:
+      required: true

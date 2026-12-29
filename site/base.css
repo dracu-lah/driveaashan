@@ -1,0 +1,175 @@
+/* The same files the game loads, declared here so the pages need no script for them. */
+@font-face {
+  font-family: 'Baloo Chettan 2';
+  src: url('/fonts/baloo-latin.woff2') format('woff2');
+  font-weight: 400 800;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00FF, U+2013-2014, U+2018-201D, U+2022, U+2026, U+2039-203A;
+}
+
+@font-face {
+  font-family: 'Baloo Chettan 2';
+  src: url('/fonts/baloo-malayalam.woff2') format('woff2');
+  font-weight: 400 800;
+  font-display: swap;
+  unicode-range: U+0D00-0D7F, U+0964-0965, U+200C-200D, U+25CC, U+20B9;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  --side: max(20px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+  --wide: 68rem;
+
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1.125rem/var(--body-line) var(--font);
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 16px;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2rem, 1.5rem + 2.4vw, 3rem);
+  line-height: var(--title-line);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+  line-height: var(--heading-line);
+}
+
+p {
+  margin: 0 0 16px;
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--teal);
+}
+
+.skip {
+  position: absolute;
+  left: -200vw;
+
+  &:focus {
+    left: 8px;
+    top: 8px;
+    z-index: 2;
+    padding: 8px 16px;
+    background: var(--paper);
+  }
+}
+
+/* One width and one rhythm for every block of a page. */
+.band {
+  padding: 48px max(var(--side), (100% - var(--wide)) / 2);
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+}
+
+.band.dark {
+  background: var(--teal-deep);
+  color: var(--paper);
+
+  a {
+    color: var(--paper);
+  }
+}
+
+.note {
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.dark .note {
+  color: #cfe3e6;
+}
+
+.prose {
+  padding-inline: max(var(--side), (100% - 40rem) / 2);
+
+  h2 {
+    margin-top: 32px;
+  }
+
+  ul {
+    margin: 0 0 16px;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  h2 .mark {
+    vertical-align: middle;
+  }
+
+  .lead {
+    font-size: 1.25rem;
+  }
+
+  .callout {
+    padding: 16px;
+    border: 2px solid var(--ink);
+    border-radius: var(--round-l);
+    background: #f1e3bd;
+    font-weight: 600;
+  }
+
+  .files {
+    font-size: 1rem;
+  }
+}
+
+/* Text blocks that follow each other share one gap. */
+.prose + .prose {
+  padding-top: 0;
+}
+
+/* Test builds only (tools/site/build.ts --beta). */
+.beta-note {
+  padding: 8px 16px;
+  background: #123836;
+  color: #fff4dc;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.beta-note p {
+  margin: 0;
+}
+
+/* In the page, above everything: it covers nothing and nothing waits for it. */
+.consent[data-consent='ask'] {
+  max-width: 344px;
+  margin: 4px auto;
+  padding: 6px 10px 8px;
+  font-size: 0.875rem;
+  line-height: 1.3;
+}
+
+.consent[data-consent='ask'] p {
+  margin-bottom: 4px;
+}
+
+.consent[data-consent='ask'] .btn {
+  min-height: 44px;
+}
+
+.consent[data-consent='choice'] {
+  max-width: 344px;
+}

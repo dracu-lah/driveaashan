@@ -1,0 +1,47 @@
+.clutch-plates {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  min-height: 24px;
+  --gap: calc(var(--pedal, 0) * 20px);
+}
+
+.clutch-plates .plate {
+  width: 10px;
+  height: 22px;
+  border: 2px solid var(--paper);
+  border-radius: 3px;
+}
+
+.clutch-plates .plate-engine {
+  background: var(--paper);
+}
+
+.clutch-plates .plate-gearbox {
+  margin-left: var(--gap);
+}
+
+.clutch-plates .bite-word {
+  flex-basis: 100%;
+  border: 2px dashed transparent;
+  border-radius: 4px;
+}
+
+/* The zone is marked by a box and a fill, not by colour alone. */
+.clutch-plates[data-state='bite'] .bite-word {
+  border-color: var(--paper);
+  background: var(--brand);
+}
+
+.clutch-plates[data-state='bite'] .plate {
+  background: var(--brand);
+}
+
+.clutch-plates[data-state='together'] .plate {
+  background: var(--paper);
+}
+
+.clutch-plates[hidden] {
+  display: none;
+}

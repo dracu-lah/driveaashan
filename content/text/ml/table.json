@@ -1,0 +1,14 @@
+{
+  "table.open": {"text": "ചായ മേശ", "mark": "unconfirmed", "approved": false},
+  "table.title": {"text": "ചായ മേശ", "mark": "unconfirmed", "approved": false},
+  "table.ask": {"text": "ഇവിടെ ഒരു വണ്ടിയെ കണ്ടുമുട്ടി. നിങ്ങൾ കാത്തുനിൽക്കുന്നിടത്തേക്ക് പഴംപൊരി നീക്കൂ.", "mark": "unconfirmed", "approved": false},
+  "table.wait": {"text": "ഇവിടെ കാത്തിരിക്കാം", "mark": "unconfirmed", "approved": false},
+  "table.good": {"text": "അതെ. അവിടെ നിന്നാൽ അതിന് കടന്നുപോകാം.", "mark": "unconfirmed", "approved": false},
+  "table.past": {"text": "അത് കണ്ടുമുട്ടിയ സ്ഥലവും കഴിഞ്ഞാണ്. അതിനു മുമ്പേ കാത്തുനിൽക്കൂ.", "mark": "unconfirmed", "approved": false},
+  "table.over": {"text": "അത് സ്പൂണിനപ്പുറമാണ്. നിങ്ങളുടെ വശത്ത് നിൽക്കൂ.", "mark": "unconfirmed", "approved": false},
+  "table.inway": {"text": "ഗ്ലാസിന് ആ സ്ഥലം വേണം. വേറൊരിടം നോക്കൂ.", "mark": "unconfirmed", "approved": false},
+  "table.piece": {"text": "പഴംപൊരി: വിരൽ കൊണ്ടോ ആരോ കീകൾ കൊണ്ടോ നീക്കൂ", "mark": "unconfirmed", "approved": false},
+  "table.tumbler": {"text": "മറ്റേ വണ്ടി", "mark": "unconfirmed", "approved": false},
+  "table.pazhampori": {"text": "നിങ്ങൾ", "mark": "unconfirmed", "approved": false},
+  "table.spoon": {"text": "നടുവര", "mark": "unconfirmed", "approved": false}
+}

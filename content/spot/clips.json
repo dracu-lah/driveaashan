@@ -1,0 +1,14 @@
+{"clips": [
+  {"id": "gate", "level": "busy", "pass": "gate", "variant": "gate0", "start": 200, "end": 1300, "dangers": [{"actor": "gateCar", "from": 720, "to": 870, "line": "spot.clue.gate"}]},
+  {"id": "children", "level": "busy", "pass": "children", "variant": "runs", "start": 240, "end": 1340, "dangers": [{"actor": "runner", "from": 660, "to": 930, "line": "spot.clue.children"}]},
+  {"id": "zebra", "level": "town.4", "pass": "A", "variant": "left", "start": 0, "end": 1100, "dangers": [{"actor": "walker", "from": 420, "to": 600, "line": "spot.clue.zebra"}]},
+  {"id": "cow", "level": "busy", "pass": "cow", "variant": "place1", "start": 200, "end": 1300, "dangers": [{"actor": "cow", "from": 660, "to": 900, "line": "spot.clue.cow"}]},
+  {"id": "bus", "level": "busy", "pass": "busPullOut", "variant": "kmh20", "start": 300, "end": 1400, "dangers": [{"actor": "bus", "from": 720, "to": 990, "line": "spot.clue.bus"}]},
+  {"id": "dogRider", "level": "busy", "pass": "dog+wrongSide", "variant": "kmh6-kmh25", "start": 300, "end": 1400, "dangers": [{"actor": "dog", "from": 660, "to": 780, "line": "spot.clue.dog"}, {"actor": "rider", "from": 850, "to": 940, "line": "spot.clue.rider"}]},
+  {"id": "walkers", "level": "busy", "pass": "walkers", "variant": "pace4", "start": 200, "end": 1300, "dangers": [{"actor": "w1", "from": 540, "to": 700, "line": "spot.clue.walkers"}]},
+  {"id": "autoStop", "level": "busy", "pass": "autoStop", "variant": "ahead45", "start": 400, "end": 1500, "dangers": [{"actor": "auto", "from": 860, "to": 1140, "line": "spot.clue.autoStop"}]},
+  {"id": "lorry", "level": "busy", "pass": "lorry", "variant": "car25", "start": 300, "end": 1400, "dangers": [{"actor": "lorry", "from": 420, "to": 680, "line": "spot.clue.lorry"}, {"actor": "car", "from": 800, "to": 960, "line": "spot.clue.lorryCar"}]},
+  {"id": "wrongSide", "level": "busy", "pass": "wrongSide", "variant": "kmh25", "start": 300, "end": 1400, "dangers": [{"actor": "rider", "from": 850, "to": 960, "line": "spot.clue.wrongSide"}]},
+  {"id": "narrow", "level": "1.3", "pass": "A", "variant": "auto", "start": 300, "end": 1500, "dangers": [{"actor": "other", "from": 900, "to": 1055, "line": "spot.clue.narrow"}]},
+  {"id": "quiet", "level": "town.1", "pass": "A", "variant": "nothing", "start": 100, "end": 1300, "dangers": []}
+]}

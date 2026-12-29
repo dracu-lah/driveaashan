@@ -1,0 +1,51 @@
+.vd-ui .timeline .track {
+  position: relative;
+  height: 6px;
+  margin: 8px 8px 10px;
+  border-radius: 3px;
+  background: var(--muted);
+}
+
+.vd-ui .timeline i,
+.vd-ui .timeline span::before {
+  width: 12px;
+  height: 18px;
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  background: var(--action);
+}
+
+.vd-ui .timeline i {
+  position: absolute;
+  top: -6px;
+  translate: -50% 0;
+}
+
+/* Told apart by shape as well as colour. */
+.vd-ui .timeline i.tap,
+.vd-ui .timeline span.tap::before {
+  border-radius: 50%;
+  background: var(--paper);
+  height: 12px;
+}
+
+.vd-ui .timeline i.tap {
+  top: -3px;
+}
+
+.vd-ui .timeline p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.vd-ui .timeline span::before {
+  content: '';
+  display: inline-block;
+  box-sizing: border-box;
+  margin-inline-end: 6px;
+  vertical-align: -3px;
+}

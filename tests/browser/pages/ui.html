@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>HUD and screens test page</title>
+    <link rel="icon" href="data:," />
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+      }
+      #road {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+      }
+      #ui {
+        position: fixed;
+        inset: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- A drawn stand-in for the 3D view. -->
+    <svg id="road" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <rect width="100" height="45" fill="#cfe3ee" />
+      <rect y="45" width="100" height="55" fill="#8b9a5b" />
+      <path d="M46 45h8l34 55H12z" fill="#777b7e" />
+      <path d="M50 50v8m0 8v10m0 10v14" stroke="#f4f1e6" stroke-width="0.6" />
+    </svg>
+    <div id="ui"></div>
+    <script type="module" src="./ui.page.ts"></script>
+  </body>
+</html>

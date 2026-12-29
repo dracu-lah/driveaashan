@@ -1,0 +1,373 @@
+{
+  "schema": 1,
+  "id": "1.1",
+  "title": "level.1_1.title",
+  "errand": "level.1_1.errand",
+  "cargo": "tea",
+  "roads": ["P01"],
+  "profile": {},
+  "blockers": [
+    {
+      "id": "teaCart",
+      "type": "vehicle",
+      "piece": "P01",
+      "from": 80.5,
+      "to": 84.6,
+      "side": "right",
+      "back": -1.35,
+      "height": 1.9
+    },
+    {
+      "id": "teaCartFar",
+      "type": "vehicle",
+      "piece": "P01",
+      "from": 80.5,
+      "to": 84.6,
+      "side": "right",
+      "back": -0.5,
+      "height": 1.9
+    },
+    {
+      "id": "van",
+      "type": "vehicle",
+      "piece": "P01",
+      "from": 14.5,
+      "to": 18.5,
+      "side": "left",
+      "back": -1.0,
+      "height": 2.1
+    }
+  ],
+  "props": [
+    {"id": "bendSign", "type": "sign.bendLeft", "piece": "P01", "s": 55, "side": "left"},
+    {"id": "firstBox", "type": "stopBox", "piece": "P01", "s": 75, "side": "left", "passes": ["first"]},
+    {"id": "cone1", "type": "cone", "piece": "P01", "s": 100, "side": "left", "passes": ["weave"]},
+    {"id": "cone2", "type": "cone", "piece": "P01", "s": 112, "side": "right", "passes": ["weave"]},
+    {"id": "secondBox", "type": "stopBox", "piece": "P01", "s": 130, "side": "left", "passes": ["weave"]},
+    {"id": "van", "type": "parkedVan", "piece": "P01", "s": 16.5, "side": "left"},
+    {"id": "lastBox", "type": "stopBox", "piece": "P01", "s": 160, "side": "left", "passes": ["alone"]}
+  ],
+  "defaults": {
+    "vehicle": "small",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1.0,
+    "otherBrake": 3.5,
+    "vSafe": {"delay": 1.5, "brake": 3.5, "share": 1, "gap": 2},
+    "blindSpots": true
+  },
+  "passes": [
+    {
+      "id": "first",
+      "limitKmh": 20,
+      "prompted": true,
+      "path": [{"piece": "P01"}],
+      "start": {"piece": "P01", "s": 20, "t": -1.2, "kmh": 0},
+      "restart": {"piece": "P01", "s": 20, "t": -1.2, "kmh": 0},
+      "camera": [{"at": {"after": 0}, "view": "driver"}, {"at": {"at": {"piece": "P01", "s": 21}}, "view": "tilted"}],
+      "beats": [
+        {"when": {"after": 0}, "do": [{"hint": "level.1_1.look_first"}, {"glow": "look"}]},
+        {"when": {"look": "rightShoulder"}, "do": [{"hint": "drive.press_to_go"}], "chain": true},
+        {"when": {"at": {"piece": "P01", "s": 57}}, "do": [{"hint": "drive.now_brake"}, {"glow": "brake"}]},
+        {
+          "when": {"stopped": 2},
+          "do": [{"view": "reveal"}, {"send": "hen", "go": "walkOn"}, {"hint": "level.1_1.hen"}],
+          "chain": true
+        },
+        {"when": {"stopped": 6, "front": {"piece": "P01", "from": 64, "to": 87}}, "do": [{"hint": "drive.drive_on"}]},
+        {"when": {"stopped": 0.8, "front": {"piece": "P01", "from": 64, "to": 79}}, "do": [{"hint": "drive.nice_stop"}]},
+        {"when": {"stopped": 0.8, "front": {"piece": "P01", "from": 79, "to": 89}}, "do": [{"hint": "drive.bit_far"}]}
+      ],
+      "variants": [
+        {
+          "id": "hen",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "hen",
+              "type": "animal",
+              "heading": "crossing",
+              "side": "right",
+              "parkedAt": {"piece": "P01", "s": 85},
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "mustStop": {"piece": "P01", "from": 66, "to": 83},
+      "end": {"piece": "P01", "s": 89}
+    },
+    {
+      "id": "weave",
+      "prompted": true,
+      "path": [{"piece": "P01"}],
+      "start": {"piece": "P01", "s": 89, "t": -1.2, "kmh": 0},
+      "restart": {"piece": "P01", "s": 89, "t": -1.2, "kmh": 0},
+      "camera": [],
+      "beats": [
+        {"when": {"after": 0}, "do": [{"hint": "drive.slide_to_steer"}, {"view": "tilted"}]},
+        {"when": {"at": {"piece": "P01", "s": 90.5}}, "do": [{"hint": "level.1_1.round_cones"}]},
+        {"when": {"at": {"piece": "P01", "s": 115}}, "do": [{"quiet": 1}]},
+        {"when": {"coasting": {"piece": "P01", "from": 115, "to": 119.5}}, "do": [{"hint": "drive.now_brake"}, {"glow": "brake"}]},
+        {"when": {"stopped": 1, "front": {"piece": "P01", "from": 120, "to": 140}}, "do": [{"view": "top"}]},
+        {"when": {"stopped": 3, "front": {"piece": "P01", "from": 120, "to": 140}}, "do": [{"hint": "drive.drive_on"}]}
+      ],
+      "variants": [{"id": "cones", "weight": 1, "actors": []}],
+      "mustStop": {"piece": "P01", "from": 122, "to": 138},
+      "end": {"piece": "P01", "s": 145}
+    },
+    {
+      "id": "steps",
+      "prompted": true,
+      "path": [{"piece": "P01"}],
+      "start": {"piece": "P01", "s": 30, "t": -1.7, "kmh": 0},
+      "restart": {"piece": "P01", "s": 30, "t": -1.7, "kmh": 0},
+      "camera": [{"at": {"after": 0}, "view": "driver"}],
+      "beats": [
+        {"when": {"after": 0}, "do": [{"hint": "level.1_1.inside_mirror"}, {"glow": "insideMirror"}]},
+        {
+          "when": {"look": "insideMirror"},
+          "do": [{"hint": "level.1_1.right_mirror"}, {"glow": "rightMirror"}],
+          "chain": true
+        },
+        {"when": {"look": "rightMirror"}, "do": [{"hint": "level.1_1.signal"}, {"glow": "signal"}], "chain": true},
+        {"when": {"signalled": "right"}, "do": [{"hint": "level.1_1.shoulder"}, {"glow": "look"}], "chain": true},
+        {
+          "when": {"look": "rightShoulder"},
+          "do": [{"hint": "level.1_1.release_go"}, {"glow": "handbrake"}],
+          "chain": true
+        }
+      ],
+      "variants": [{"id": "empty", "weight": 1, "actors": []}],
+      "end": {"piece": "P01", "s": 36}
+    },
+    {
+      "id": "go",
+      "prompted": true,
+      "path": [{"piece": "P01"}],
+      "start": {"piece": "P01", "s": 30, "t": -1.7, "kmh": 0},
+      "restart": {"piece": "P01", "s": 30, "t": -1.7, "kmh": 0},
+      "camera": [{"at": {"after": 0}, "view": "driver"}],
+      "beats": [
+        {"when": {"after": 0}, "do": [{"hint": "level.1_1.same_order"}, {"glow": "insideMirror"}]},
+        {"when": {"look": "insideMirror"}, "do": [{"send": "rider", "go": "passPlayer"}]},
+        {"when": {"after": 2}, "do": [{"send": "rider", "go": "passPlayer"}]}
+      ],
+      "variants": [
+        {
+          "id": "scooter",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "same",
+              "t": -2.5,
+              "parkedAt": {"piece": "P01", "s": 8},
+              "after": "passPlayer",
+              "speedKmh": 20
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P01", "s": 45}
+    },
+    {
+      "id": "keep",
+      "prompted": true,
+      "path": [{"piece": "P01"}],
+      "start": {"piece": "P01", "s": 92, "t": -1.2, "kmh": 0},
+      "restart": {"piece": "P01", "s": 92, "t": -1.2, "kmh": 0},
+      "camera": [{"at": {"after": 0}, "view": "driver"}],
+      "beats": [
+        {"when": {"after": 0}, "do": [{"hint": "level.1_1.keep_line"}, {"glow": "leftEdge"}]},
+        {"when": {"at": {"piece": "P01", "s": 100}}, "do": [{"send": "auto", "go": "passPlayer"}]},
+        {"when": {"at": {"piece": "P01", "s": 147}}, "do": [{"view": "top"}]}
+      ],
+      "variants": [
+        {
+          "id": "auto",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "auto",
+              "type": "auto",
+              "heading": "oncoming",
+              "t": -1.3,
+              "parkedAt": {"piece": "P01", "s": 148},
+              "after": "passPlayer"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P01", "s": 152}
+    },
+    {
+      "id": "blind",
+      "prompted": true,
+      "path": [{"piece": "P01"}],
+      "start": {"piece": "P01", "s": 135, "t": -1.7, "kmh": 0},
+      "restart": {"piece": "P01", "s": 135, "t": -1.7, "kmh": 0},
+      "camera": [{"at": {"after": 0}, "view": "driver"}],
+      "beats": [
+        {"when": {"after": 0}, "do": [{"hint": "level.1_1.check_right"}, {"glow": "rightMirror"}]},
+        {"when": {"look": "rightMirror"}, "do": [{"hint": "level.1_1.now_shoulder"}, {"glow": "look"}], "chain": true},
+        {
+          "when": {"look": "rightShoulder"},
+          "do": [{"view": "top"}, {"hint": "level.1_1.mirrors_miss"}, {"send": "rider", "go": "passPlayer"}],
+          "chain": true
+        },
+        {"when": {"clearOf": "rider"}, "do": [{"hint": "level.1_1.gone"}], "chain": true},
+        {"when": {"at": {"piece": "P01", "s": 137}}, "do": [{"view": "driver"}], "chain": true}
+      ],
+      "variants": [
+        {
+          "id": "scooter",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "same",
+              "t": 0.1,
+              "parkedAt": {"piece": "P01", "s": 134},
+              "after": "passPlayer"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P01", "s": 141}
+    },
+    {
+      "id": "alone",
+      "prompted": false,
+      "path": [{"piece": "P01"}],
+      "start": {"piece": "P01", "s": 5, "t": -1.5, "kmh": 0},
+      "restart": {"piece": "P01", "s": 5, "t": -1.5, "kmh": 0},
+      "camera": [{"at": {"after": 0}, "view": "driver"}, {"at": {"at": {"piece": "P01", "s": 12}}, "view": "tilted"}],
+      "beats": [
+        {"when": {"after": 0}, "do": [{"hint": "level.1_1.alone"}, {"glow": "insideMirror"}]},
+        {"when": {"at": {"piece": "P01", "s": 6}}, "do": [{"hint": "level.1_1.round_van"}]},
+        {"when": {"look": "insideMirror"}, "do": [{"send": "rider", "go": "passPlayer"}]}
+      ],
+      "variants": [
+        {
+          "id": "scooter",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "same",
+              "t": -2.5,
+              "parkedAt": {"piece": "P01", "s": 0.5},
+              "after": "passPlayer",
+              "speedKmh": 30
+            }
+          ]
+        },
+        {
+          "id": "cycle",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "cycle",
+              "heading": "same",
+              "t": -2.5,
+              "parkedAt": {"piece": "P01", "s": 0.5},
+              "after": "passPlayer",
+              "speedKmh": 18
+            }
+          ]
+        },
+        {"id": "nobody", "weight": 1, "actors": []}
+      ],
+      "stopIn": {"piece": "P01", "from": 156, "to": 164},
+      "end": {"piece": "P01", "s": 166}
+    }
+  ],
+  "rules": [
+    {
+      "type": "movedIntoRoadUser",
+      "then": "rewind",
+      "text": "level.1_1.was_here",
+      "passes": ["go"],
+      "piece": "P01",
+      "from": 0,
+      "to": 38
+    },
+    {
+      "type": "movedIntoRoadUser",
+      "then": "rewind",
+      "text": "level.1_1.was_coming",
+      "passes": ["alone"],
+      "piece": "P01",
+      "from": 0,
+      "to": 38
+    },
+    {
+      "type": "noLook",
+      "then": "rewind",
+      "text": "level.1_1.no_look",
+      "passes": ["go", "alone"],
+      "within": 12,
+      "piece": "P01",
+      "from": 0,
+      "to": 38
+    },
+    {
+      "type": "noShoulderLook",
+      "then": "note",
+      "text": "level.1_1.shoulder_too",
+      "passes": ["go", "alone"],
+      "piece": "P01",
+      "from": 0,
+      "to": 38
+    },
+    {
+      "type": "signalBeforeLook",
+      "then": "note",
+      "text": "level.1_1.mirror_signal",
+      "passes": ["go", "alone"],
+      "piece": "P01",
+      "from": 0,
+      "to": 38
+    },
+    {"type": "contact", "then": "rewind", "text": "contact.generic", "passes": ["first", "go", "keep"]},
+    {"type": "contact", "then": "rewind", "text": "level.1_1.was_here", "passes": ["blind"]},
+    {"type": "contact", "then": "rewind", "text": "level.1_1.left_side", "passes": ["alone"]},
+    {"type": "offRoad", "then": "rewind", "text": "level.1_1.left_road", "passes": ["go", "keep", "alone"], "by": 0.2},
+    {
+      "type": "missedStopBox",
+      "then": "note",
+      "text": "level.1_1.brake_sooner",
+      "passes": ["alone"],
+      "piece": "P01",
+      "from": 158,
+      "to": 162,
+      "distance": 2
+    },
+    {
+      "type": "rightHalf",
+      "then": "rewind",
+      "text": "road.right_half",
+      "passes": ["go", "alone"],
+      "elseText": "road.keep_left"
+    },
+    {"type": "rightHalf", "then": "note", "text": "road.keep_left", "passes": ["keep"]}
+  ],
+  "stars": {
+    "safe": {"passes": ["alone"], "rewinds": 0},
+    "careful": [
+      {"type": "signalAfterMirror"},
+      {
+        "type": "lookedBefore",
+        "looks": ["insideMirror", "rightMirror", "rightShoulder"],
+        "within": 6,
+        "at": {"piece": "P01", "from": 0, "to": 38}
+      },
+      {"type": "stoppedInBox"},
+      {"type": "noHarshBraking"}
+    ]
+  }
+}

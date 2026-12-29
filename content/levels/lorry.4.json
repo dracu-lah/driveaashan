@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "id": "lorry.4",
+  "title": "level.lorry_4.title",
+  "errand": "level.lorry_4.errand",
+  "cargo": "none",
+  "roads": [
+    "heavy-bend"
+  ],
+  "profile": {},
+  "blockers": [],
+  "props": [],
+  "defaults": {
+    "vehicle": "lorry",
+    "otherSpeedKmh": 15,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {
+      "delay": 1.5,
+      "brake": 3.5,
+      "share": 0.5,
+      "gap": 1
+    }
+  },
+  "vehicles": [
+    "lorry"
+  ],
+  "passes": [
+    {
+      "id": "A",
+      "ownSteering": { "piece": "heavy-bend", "from": 55, "to": 85 },
+      "prompted": true,
+      "path": [
+        {
+          "piece": "heavy-bend"
+        }
+      ],
+      "start": {
+        "piece": "heavy-bend",
+        "s": 25,
+        "t": -0.8,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "heavy-bend",
+        "s": 25,
+        "t": -0.8,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [
+        {
+          "when": {
+            "after": 0.5
+          },
+          "do": [
+            {
+              "hint": "lorry.left_mirror"
+            },
+            {
+              "glow": "leftMirror"
+            }
+          ]
+        },
+        {
+          "when": {
+            "at": {
+              "piece": "heavy-bend",
+              "s": 42
+            }
+          },
+          "do": [
+            {
+              "hint": "lorry.go_wide"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": []
+        }
+      ],
+      "end": {
+        "piece": "heavy-bend",
+        "s": 95
+      },
+      "limitKmh": 15,
+      "bend": {
+        "piece": "heavy-bend",
+        "line": 60,
+        "exit": 82
+      }
+    },
+    {
+      "id": "B",
+      "ownSteering": { "piece": "heavy-bend", "from": 155, "to": 185 },
+      "prompted": false,
+      "path": [
+        {
+          "piece": "heavy-bend"
+        }
+      ],
+      "start": {
+        "piece": "heavy-bend",
+        "s": 125,
+        "t": -0.2,
+        "kmh": 0
+      },
+      "restart": {
+        "piece": "heavy-bend",
+        "s": 125,
+        "t": -0.2,
+        "kmh": 0
+      },
+      "camera": [],
+      "beats": [],
+      "variants": [
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "scooter",
+              "type": "scooter",
+              "heading": "same",
+              "t": -2.85,
+              "parkedAt": {
+                "piece": "heavy-bend",
+                "s": 176
+              },
+              "after": "halt"
+            }
+          ]
+        }
+      ],
+      "end": {
+        "piece": "heavy-bend",
+        "s": 195
+      },
+      "limitKmh": 15,
+      "bend": {
+        "piece": "heavy-bend",
+        "line": 160,
+        "exit": 182
+      }
+    }
+  ],
+  "rules": [
+    {
+      "type": "contact",
+      "then": "rewind",
+      "text": "lorry.side_hit",
+      "sideText": "lorry.side_hit"
+    },
+    {
+      "type": "rearCut",
+      "then": "rewind",
+      "text": "lorry.rear_cut"
+    },
+    {
+      "type": "offRoad",
+      "by": 0.2,
+      "then": "rewind",
+      "text": "bus.off_road",
+      "backText": "lorry.off_road_back"
+    },
+    {
+      "type": "rightHalf",
+      "distance": 3,
+      "then": "note",
+      "text": "bus.keep_left"
+    },
+    {
+      "type": "noLook",
+      "within": 8,
+      "looks": [
+        "leftMirror",
+        "rightMirror"
+      ],
+      "then": "note",
+      "text": "bus.look_first"
+    }
+  ],
+  "stars": {
+    "safe": {
+      "passes": [
+        "B"
+      ],
+      "rewinds": 0
+    },
+    "careful": [
+      {
+        "type": "lookedBefore",
+        "looks": [
+          "leftMirror",
+          "rightMirror"
+        ],
+        "within": 8
+      },
+      {
+        "type": "speedAtMost",
+        "kmh": 15,
+        "at": {
+          "piece": "heavy-bend",
+          "from": 155,
+          "to": 185
+        }
+      },
+      {
+        "type": "noHarshBraking"
+      }
+    ]
+  },
+  "picture": {
+    "traces": true,
+    "blindAreas": true
+  }
+}

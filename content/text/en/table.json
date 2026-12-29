@@ -1,0 +1,14 @@
+{
+  "table.open": {"text": "Chaya table", "approved": false},
+  "table.title": {"text": "Chaya table", "approved": false},
+  "table.ask": {"text": "You met one here. Move the pazhampori to where you would wait.", "approved": false},
+  "table.wait": {"text": "Wait here", "approved": false},
+  "table.good": {"text": "Yes. From there it gets through.", "approved": false},
+  "table.past": {"text": "That is past where you met. Wait before it.", "approved": false},
+  "table.over": {"text": "That is over the spoon. Keep to your side.", "approved": false},
+  "table.inway": {"text": "The tumbler needs that room. Try another place.", "approved": false},
+  "table.piece": {"text": "Pazhampori: move it with a finger or the arrow keys", "approved": false},
+  "table.tumbler": {"text": "The other one", "approved": false},
+  "table.pazhampori": {"text": "You", "approved": false},
+  "table.spoon": {"text": "Centre line", "approved": false}
+}

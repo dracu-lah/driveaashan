@@ -1,0 +1,12 @@
+{
+  "about.unreadable": {"text": "This file could not be read.", "approved": false},
+  "limits.feel": {"text": "Where the clutch bites, how hard to brake and how heavy the steering is. Touch and keys give no feel.", "approved": false},
+  "limits.size": {"text": "How wide and long a real car is, and what to line up from the seat. It differs from car to car and seat to seat.", "approved": false},
+  "limits.parking": {"text": "Parking a real car.", "approved": false},
+  "limits.looks": {"text": "Checking real mirrors and turning your head. A button is not your neck.", "approved": false},
+  "limits.judging": {"text": "Judging real speed and distance. A small screen does not show them as your eyes do.", "approved": false},
+  "limits.traffic": {"text": "Real traffic from all sides, nerves and tiredness. The traffic here is limited and polite.", "approved": false},
+  "limits.not_here": {"text": "Real junctions, overtaking and night driving. The town levels show the steps, on made-up roads with little traffic.", "approved": false},
+  "limits.proof": {"text": "Nothing shows that playing lowers the risk of a crash or helps in a driving test. Stars mean you did the right thing in this game.", "approved": false},
+  "about.english_only": {"text": "These texts are in English.", "approved": false}
+}

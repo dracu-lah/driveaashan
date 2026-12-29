@@ -1,0 +1,406 @@
+/* One row of buttons under the question, also upright with long words. */
+.vd-ui .screen-quiz .screen-actions {
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  gap: 8px;
+
+  .btn {
+    min-width: 0;
+    padding-inline: 14px;
+  }
+}
+
+/* Clear of the roof tiles. */
+.vd-ui .screen-quiz .screen-body {
+  padding-top: 10px;
+}
+
+.quiz-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 30px;
+  margin-bottom: 6px !important;
+  font: var(--label);
+}
+
+.quiz-draft {
+  padding: 0 8px;
+  border: 1px dashed var(--muted);
+  border-radius: 999px;
+  color: var(--muted);
+}
+
+.quiz-note {
+  color: var(--muted);
+}
+
+.quiz-setup,
+.quiz-pass {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 560px;
+  margin: 0 auto !important;
+}
+
+.quiz-pass {
+  align-items: center;
+  margin-top: 8px !important;
+  text-align: center;
+}
+
+/* The choice stands on the sheet itself, with no box around it. */
+.vd-ui .quiz-setup {
+  .set-row {
+    padding: 0;
+    background: none;
+  }
+
+  .choice {
+    background: var(--sand);
+  }
+}
+
+.screen .quiz-seats,
+.screen .quiz-options,
+.screen .quiz-scores,
+.screen .quiz-recap {
+  padding: 0;
+  list-style: none;
+}
+
+/* Room for the focus ring, which the scrolling body would cut off. */
+.screen .quiz-options {
+  padding: 6px;
+}
+
+.quiz-seats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  li {
+    display: flex;
+    align-items: center;
+  }
+}
+
+.vd-ui .quiz-seat,
+.vd-ui .quiz-remove {
+  min-width: 44px;
+  min-height: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--ink);
+  font: var(--button);
+  cursor: pointer;
+
+  .badge {
+    padding-block: 8px 6px;
+  }
+}
+
+@media (orientation: portrait) {
+  .quiz-card.shown .quiz-picture {
+    max-height: 17dvh;
+  }
+}
+
+.quiz-card {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+
+  h2 {
+    margin: 0 0 8px;
+  }
+
+  &.shown h2 {
+    margin-bottom: 6px;
+    font: var(--body);
+    font-weight: 700;
+  }
+}
+
+.quiz-picture {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-height: 22dvh;
+  object-fit: cover;
+  border: var(--edge) solid var(--ink);
+  border-radius: var(--round-m);
+}
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.vd-ui .quiz-option {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  padding: 4px 12px;
+  border: var(--edge) solid var(--ink);
+  border-radius: var(--round-m);
+  background: var(--sand);
+  color: var(--ink);
+  box-shadow: var(--lift);
+  font: var(--body);
+  text-align: start;
+  cursor: pointer;
+
+  b {
+    font: var(--button);
+  }
+
+  span {
+    flex: 1;
+  }
+
+  em {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font: var(--label);
+
+    svg {
+      width: 22px;
+      height: 22px;
+    }
+  }
+
+  &.selected {
+    border-width: 4px;
+    background: var(--mint);
+  }
+
+  &:disabled {
+    box-shadow: none;
+    cursor: default;
+  }
+
+  &.answer {
+    border-width: 4px;
+    border-color: var(--teal);
+    background: var(--mint);
+  }
+}
+
+.quiz-who {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px;
+  margin-top: 4px !important;
+}
+
+.quiz-cheer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px !important;
+  font: var(--heading);
+}
+
+.screen .quiz-why {
+  padding-block: 10px;
+}
+
+.quiz-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.quiz-end {
+  display: grid;
+  gap: 10px;
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+
+  h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h3 {
+    margin: 0;
+    font: var(--heading);
+  }
+}
+
+.quiz-scores {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 16px;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font: var(--heading);
+  }
+}
+
+.quiz-recap {
+  display: grid;
+  gap: 6px;
+  text-align: start;
+
+  li {
+    display: grid;
+    padding: 6px 12px;
+    border-radius: var(--round-s);
+    background: var(--sand);
+  }
+}
+
+.quiz-clean {
+  font: var(--hint);
+}
+
+.vd-ui .screen-quiz .board {
+  max-width: calc(100% - 12px);
+  margin: 0 auto 10px;
+}
+
+/* Lying phones: the picture stands beside the words. */
+@media (orientation: landscape) {
+  .quiz-card.pictured:not(.shown) {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+
+  /* Afterwards the picture makes room: the choices on the left, the reason beside them. */
+  .quiz-card.shown .quiz-picture {
+    display: none;
+  }
+
+  .quiz-card.shown .quiz-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+
+    li {
+      grid-column: 1;
+    }
+
+    .quiz-reason {
+      grid-column: 2;
+      grid-row: 1 / span 3;
+    }
+  }
+
+  .screen .quiz-setup {
+    gap: 4px;
+    max-width: 100%;
+
+    .set-row {
+      min-height: 0;
+    }
+  }
+
+  .quiz-picture {
+    position: sticky;
+    top: 0;
+    max-height: 60dvh;
+  }
+}
+
+/* The winner is the news of a round with several players. */
+.quiz-winner {
+  margin: 0;
+  padding-top: 14px;
+  font: var(--heading);
+  text-align: center;
+}
+
+/* A short lying screen: the three choices, and the whole of the setup, clear the buttons. */
+@media (height <= 440px) and (orientation: landscape) {
+  .quiz-top {
+    min-height: 0;
+    margin-bottom: 2px !important;
+  }
+
+  .quiz-card:not(.shown) {
+    gap: 4px;
+
+    /* The words get more room than the picture, or three long choices do not fit. */
+    &.pictured {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+    }
+
+    h2 {
+      margin-bottom: 0;
+      font: var(--body);
+      font-weight: 700;
+    }
+
+    .quiz-options {
+      gap: 3px;
+      padding-block: 3px;
+    }
+
+    .quiz-option {
+      min-height: 44px;
+      padding-block: 1px;
+    }
+  }
+
+  .screen .quiz-setup {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 4px 12px;
+
+    h2 {
+      margin: 0;
+      font: var(--body);
+      font-weight: 700;
+    }
+
+    .quiz-note {
+      margin: 0;
+    }
+
+    .quiz-seats,
+    .set-row {
+      grid-column: 1 / -1;
+    }
+
+    /* Two players with the longest names, and the button to add one, stay on one row. */
+    .quiz-seats {
+      gap: 4px;
+    }
+
+    .quiz-add,
+    .quiz-seat .badge {
+      padding-inline: 8px;
+    }
+
+    .quiz-seat .badge {
+      gap: 6px;
+    }
+
+    /* The long round and the note about the questions share the last row, or the note is cut. */
+    > .quiz-note:last-child {
+      font: var(--label);
+    }
+  }
+}

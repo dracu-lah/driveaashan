@@ -1,0 +1,20 @@
+{
+  "level.town_7.title": {"text":"Railway crossing","approved":false},
+  "level.town_7.errand": {"text":"Cross the railway line twice.","approved":false},
+  "town.rail_ahead": {"text":"Railway ahead. Slow, keep left.","short":"Slow, keep left","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","approved":false},
+  "town.rail_room": {"text":"Is there room on the other side?","short":"Room over there?","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","approved":false},
+  "town.check_line": {"text":"No gate. Stop at the line, handbrake on, look both ways.","short":"Stop and look","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","approved":false},
+  "town.check_line_two": {"text":"No gate. Stop at the line, foot down, look both ways.","short":"Stop and look","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","approved":false},
+  "town.gate_shut": {"text":"Gate closing. Stop before the line, handbrake on.","short":"Stop, handbrake on","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","approved":false},
+  "town.gate_shut_two": {"text":"Gate closing. Stop before the line.","short":"Stop at the line","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","approved":false},
+  "town.gate_open": {"text":"Gate open. Look both ways, then go.","short":"Look, then go","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","approved":false},
+  "town.no_gate": {"text": "No gate: stop and look both ways. On a real road, walk up and check.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked", "approved": false},
+  "town.on_rails": {"text":"You stood on the rails. Cross only when there is room beyond.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","approved":false},
+  "town.pass_at_rails": {"text":"No overtaking at a railway crossing. Stay behind.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked","approved":false},
+  "town.rail_edge": {"text":"You left the road. Keep on the road.","approved":false},
+  "town.checked": {"text": "Checked. Go when clear.", "short": "Go when clear", "mark": "unconfirmed", "approved": false},
+  "town.check_again": {"text": "Too long since you looked. Stop and look again.", "short": "Look again", "mark": "unconfirmed", "approved": false},
+  "town.praise7": {"text": "You crossed the rails only when it was safe.", "kind": "hint", "short": "Safe crossing.", "approved": false},
+  "town.move_up": {"text": "Move up to the line.", "approved": false, "short": "Up to the line"},
+  "town.train_wait": {"text": "Train coming. Wait.", "approved": false}
+}

@@ -1,0 +1,40 @@
+.switch input {
+  box-sizing: border-box;
+  flex: none;
+  appearance: none;
+  position: relative;
+  width: 72px;
+  height: 44px;
+  margin: 2px;
+  border: var(--edge) solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper);
+  cursor: pointer;
+}
+
+.switch input::before {
+  box-sizing: border-box;
+  content: '';
+  position: absolute;
+  top: 3.5px;
+  left: 4px;
+  width: 32px;
+  height: 32px;
+  border: var(--edge) solid var(--ink);
+  border-radius: 50%;
+  background: var(--quiet);
+  transition: transform 140ms var(--ease-out);
+}
+
+.switch input:checked {
+  background: var(--teal);
+}
+
+.switch input:checked::before {
+  transform: translateX(27px);
+  background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%230a1f1f' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m8 17 6 6L24 11'/%3E%3C/svg%3E") center / 24px no-repeat;
+}
+
+.switch {
+  cursor: pointer;
+}

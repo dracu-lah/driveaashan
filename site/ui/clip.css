@@ -1,0 +1,55 @@
+.clip {
+  margin: 0;
+
+  figcaption {
+    margin-top: 8px;
+    font-size: 1rem;
+  }
+}
+
+.clip-frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 768 / 354;
+  border-radius: var(--round-l);
+  background: var(--ink);
+
+  :is(img, video) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  button {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: 2px solid var(--paper);
+    border-radius: 999px;
+    background: var(--panel);
+    color: var(--paper);
+    cursor: pointer;
+
+    &::before {
+      content: '';
+      width: 16px;
+      height: 16px;
+      border: 0 solid currentcolor;
+      border-width: 0 5px;
+      box-sizing: border-box;
+    }
+
+    &[data-paused]::before {
+      border-width: 8px 0 8px 14px;
+      border-color: transparent transparent transparent currentcolor;
+      width: 14px;
+    }
+  }
+}

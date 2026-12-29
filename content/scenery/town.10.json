@@ -1,0 +1,522 @@
+{
+ "roads": {
+  "town-t1-stem": {
+   "seed": 3
+  },
+  "town-t1-west": {
+   "seed": 5
+  },
+  "town-t1-east": {
+   "seed": 7
+  },
+  "town-l-stem": {
+   "seed": 3
+  },
+  "town-l1-n": {
+   "seed": 5
+  },
+  "town-l1-w": {
+   "seed": 7
+  },
+  "town-l1-e": {
+   "seed": 9
+  },
+  "town-r-road": {
+   "seed": 7
+  },
+  "town-z-market": {
+   "seed": 11
+  },
+  "town-v-straight": {
+   "seed": 17
+  }
+ },
+ "paint": [
+  {
+   "piece": "town-t1-stem",
+   "kind": "broken",
+   "from": 0,
+   "to": 68
+  },
+  {
+   "piece": "town-t1-stem",
+   "kind": "solid",
+   "from": 68,
+   "to": 79
+  },
+  {
+   "piece": "town-t1-stem",
+   "kind": "giveWay",
+   "s": 80,
+   "past": 5.5,
+   "passes": [
+    "cake"
+   ]
+  },
+  {
+   "piece": "town-t1-stem",
+   "kind": "arrow",
+   "s": 66,
+   "way": "left"
+  },
+  {
+   "piece": "town-t1-west",
+   "kind": "solid",
+   "from": 0,
+   "to": 12
+  },
+  {
+   "piece": "town-t1-west",
+   "kind": "broken",
+   "from": 13,
+   "to": 80
+  },
+  {
+   "piece": "town-t1-east",
+   "kind": "solid",
+   "from": 0,
+   "to": 12
+  },
+  {
+   "piece": "town-t1-east",
+   "kind": "broken",
+   "from": 13,
+   "to": 80
+  },
+  {
+   "piece": "town-t1-west",
+   "kind": "zebra",
+   "s": 5
+  },
+  {
+   "piece": "town-l-stem",
+   "kind": "broken",
+   "from": 0,
+   "to": 67
+  },
+  {
+   "piece": "town-l1-n",
+   "kind": "broken",
+   "from": 13,
+   "to": 67
+  },
+  {
+   "piece": "town-l-stem",
+   "kind": "solid",
+   "from": 68,
+   "to": 76
+  },
+  {
+   "piece": "town-l1-n",
+   "kind": "solid",
+   "from": 68,
+   "to": 76
+  },
+  {
+   "piece": "town-l1-n",
+   "kind": "solid",
+   "from": 1,
+   "to": 12
+  },
+  {
+   "piece": "town-l-stem",
+   "kind": "stop",
+   "s": 76
+  },
+  {
+   "piece": "town-l1-n",
+   "kind": "stop",
+   "s": 76
+  },
+  {
+   "piece": "town-l1-n",
+   "kind": "arrow",
+   "s": 62,
+   "way": "right"
+  },
+  {
+   "piece": "town-r-road",
+   "kind": "broken",
+   "from": 0,
+   "to": 101
+  },
+  {
+   "piece": "town-r-road",
+   "kind": "solid",
+   "from": 102,
+   "to": 132
+  },
+  {
+   "piece": "town-r-road",
+   "kind": "broken",
+   "from": 148,
+   "to": 241
+  },
+  {
+   "piece": "town-r-road",
+   "kind": "solid",
+   "from": 242,
+   "to": 272
+  },
+  {
+   "piece": "town-r-road",
+   "kind": "broken",
+   "from": 288,
+   "to": 359
+  },
+  {
+   "piece": "town-r-road",
+   "kind": "stop",
+   "s": 132
+  },
+  {
+   "piece": "town-r-road",
+   "kind": "stop",
+   "s": 272
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "broken",
+   "from": 40,
+   "to": 134
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "solid",
+   "from": 134,
+   "to": 147
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "zebra",
+   "s": 150
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "solid",
+   "from": 153,
+   "to": 166
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "broken",
+   "from": 167,
+   "to": 250
+  },
+  {
+   "piece": "town-v-straight",
+   "kind": "broken",
+   "from": 20,
+   "to": 40
+  },
+  {
+   "piece": "town-v-straight",
+   "kind": "solid",
+   "from": 40,
+   "to": 132
+  },
+  {
+   "piece": "town-v-straight",
+   "kind": "broken",
+   "from": 134,
+   "to": 340
+  },
+  {
+   "piece": "town-v-straight",
+   "kind": "solid",
+   "from": 340,
+   "to": 395
+  }
+ ],
+ "street": [
+  {
+   "piece": "town-t1-stem",
+   "kind": "shop",
+   "s": 44,
+   "side": "left",
+   "look": 0
+  },
+  {
+   "piece": "town-t1-stem",
+   "kind": "shop",
+   "s": 52,
+   "side": "left",
+   "look": 1
+  },
+  {
+   "piece": "town-t1-stem",
+   "kind": "teaStall",
+   "s": 62,
+   "side": "right"
+  },
+  {
+   "piece": "town-t1-stem",
+   "kind": "pots",
+   "s": 71,
+   "side": "right"
+  },
+  {
+   "piece": "town-t1-stem",
+   "kind": "shop",
+   "s": 33,
+   "side": "right",
+   "look": 2
+  },
+  {
+   "piece": "town-t1-stem",
+   "kind": "wires",
+   "s": 56
+  },
+  {
+   "piece": "town-t1-stem",
+   "kind": "bunting",
+   "s": 40
+  },
+  {
+   "piece": "town-t1-stem",
+   "kind": "hoarding",
+   "s": 73,
+   "side": "left",
+   "back": 3
+  },
+  {
+   "piece": "town-t1-west",
+   "kind": "busStop",
+   "s": 22,
+   "side": "left"
+  },
+  {
+   "piece": "town-t1-west",
+   "kind": "shop",
+   "s": 10,
+   "side": "right",
+   "look": 3
+  },
+  {
+   "piece": "town-t1-west",
+   "kind": "shop",
+   "s": 17,
+   "side": "right",
+   "look": 0
+  },
+  {
+   "piece": "town-t1-west",
+   "kind": "bunting",
+   "s": 14
+  },
+  {
+   "piece": "town-t1-west",
+   "kind": "pots",
+   "s": 34,
+   "side": "left"
+  },
+  {
+   "piece": "town-t1-east",
+   "kind": "shop",
+   "s": 9,
+   "side": "left",
+   "look": 2
+  },
+  {
+   "piece": "town-t1-east",
+   "kind": "shop",
+   "s": 16,
+   "side": "left",
+   "look": 1
+  },
+  {
+   "piece": "town-t1-east",
+   "kind": "wires",
+   "s": 24
+  },
+  {
+   "piece": "town-t1-east",
+   "kind": "teaStall",
+   "s": 12,
+   "side": "right"
+  },
+  {
+   "piece": "town-t1-east",
+   "kind": "hoarding",
+   "s": 32,
+   "side": "right",
+   "back": 3
+  },
+  {
+   "piece": "town-l-stem",
+   "kind": "shop",
+   "s": 44,
+   "side": "left",
+   "look": 0
+  },
+  {
+   "piece": "town-l-stem",
+   "kind": "teaStall",
+   "s": 60,
+   "side": "right"
+  },
+  {
+   "piece": "town-l-stem",
+   "kind": "pots",
+   "s": 66,
+   "side": "left"
+  },
+  {
+   "piece": "town-l1-n",
+   "kind": "shop",
+   "s": 44,
+   "side": "left",
+   "look": 1
+  },
+  {
+   "piece": "town-l1-n",
+   "kind": "teaStall",
+   "s": 60,
+   "side": "right"
+  },
+  {
+   "piece": "town-l1-n",
+   "kind": "pots",
+   "s": 66,
+   "side": "left"
+  },
+  {
+   "piece": "town-r-road",
+   "kind": "shop",
+   "s": 70,
+   "side": "left",
+   "look": 1
+  },
+  {
+   "piece": "town-r-road",
+   "kind": "teaStall",
+   "s": 118,
+   "side": "left"
+  },
+  {
+   "piece": "town-r-road",
+   "kind": "wires",
+   "s": 200
+  },
+  {
+   "piece": "town-r-road",
+   "kind": "pots",
+   "s": 315,
+   "side": "left"
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "shop",
+   "s": 82,
+   "side": "left",
+   "look": 0
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "shop",
+   "s": 96,
+   "side": "right",
+   "look": 1
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "shop",
+   "s": 104,
+   "side": "left",
+   "look": 2
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "shop",
+   "s": 128,
+   "side": "right",
+   "look": 3
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "shop",
+   "s": 138,
+   "side": "left",
+   "look": 1
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "shop",
+   "s": 163,
+   "side": "right",
+   "look": 0
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "shop",
+   "s": 172,
+   "side": "left",
+   "look": 3
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "shop",
+   "s": 190,
+   "side": "right",
+   "look": 2
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "teaStall",
+   "s": 116,
+   "side": "right"
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "busStop",
+   "s": 178,
+   "side": "left"
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "wires",
+   "s": 110
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "bunting",
+   "s": 162
+  },
+  {
+   "piece": "town-z-market",
+   "kind": "pots",
+   "s": 144,
+   "side": "right"
+  },
+  {
+   "piece": "town-v-straight",
+   "kind": "teaStall",
+   "s": 100,
+   "side": "left"
+  },
+  {
+   "piece": "town-v-straight",
+   "kind": "busStop",
+   "s": 222,
+   "side": "left"
+  },
+  {
+   "piece": "town-v-straight",
+   "kind": "wires",
+   "s": 150
+  },
+  {
+   "piece": "town-v-straight",
+   "kind": "shop",
+   "s": 235,
+   "side": "right",
+   "look": 1
+  },
+  {
+   "piece": "town-v-straight",
+   "kind": "pots",
+   "s": 190,
+   "side": "right"
+  }
+ ]
+}

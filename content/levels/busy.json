@@ -1,0 +1,2454 @@
+{
+  "schema": 1,
+  "id": "busy",
+  "title": "level.busy.title",
+  "errand": "level.busy.errand",
+  "cargo": "none",
+  "roads": ["P02",
+    "town-z-market",
+    "town-t1-east",
+    "town-t1-through",
+    "town-t1-west",
+    "town-t1-stem",
+    "town-t1-left",
+    "town-t1-right",
+    "town-l-stem",
+    "town-l1-e",
+    "town-l1-e-n",
+    "town-l1-e-s",
+    "town-l1-e-w",
+    "town-l1-n",
+    "town-l1-n-e",
+    "town-l1-n-s",
+    "town-l1-n-w",
+    "town-l1-s-e",
+    "town-l1-s-n",
+    "town-l1-s-w",
+    "town-l1-w",
+    "town-l1-w-e",
+    "town-l1-w-n",
+    "town-l1-w-s"
+  ],
+  "profile": {},
+  "blockers": [
+    {
+     "id": "town-z-market-left3",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 41,
+     "to": 50,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-left4",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 54,
+     "to": 63,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-left5",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 67,
+     "to": 76,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-left6",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 80,
+     "to": 89,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-left7",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 93,
+     "to": 102,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-left8",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 106,
+     "to": 115,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-left9",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 119,
+     "to": 128,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-left10",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 132,
+     "to": 141,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-left11",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 145,
+     "to": 154,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-left12",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 158,
+     "to": 167,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-left13",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 171,
+     "to": 180,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-left14",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 184,
+     "to": 193,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-left15",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 197,
+     "to": 206,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-left16",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 210,
+     "to": 219,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-left17",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 223,
+     "to": 232,
+     "side": "left",
+     "back": 2.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right2",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 32,
+     "to": 41,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right3",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 45,
+     "to": 54,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right4",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 58,
+     "to": 67,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right5",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 71,
+     "to": 80,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right6",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 84,
+     "to": 93,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right7",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 97,
+     "to": 106,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right8",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 110,
+     "to": 119,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right9",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 123,
+     "to": 132,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right10",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 136,
+     "to": 145,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right11",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 149,
+     "to": 158,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right12",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 162,
+     "to": 171,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right13",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 175,
+     "to": 184,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right14",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 188,
+     "to": 197,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right15",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 201,
+     "to": 210,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right16",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 214,
+     "to": 223,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "town-z-market-right17",
+     "type": "building",
+     "piece": "town-z-market",
+     "from": 227,
+     "to": 236,
+     "side": "right",
+     "back": 3.6,
+     "height": 3.6
+    },
+    {
+     "id": "stemL",
+     "type": "wall",
+     "piece": "town-t1-stem",
+     "from": 0,
+     "to": 80,
+     "side": "left",
+     "back": 0.6,
+     "height": 1.2
+    },
+    {
+     "id": "stemR",
+     "type": "wall",
+     "piece": "town-t1-stem",
+     "from": 0,
+     "to": 80,
+     "side": "right",
+     "back": 0.6,
+     "height": 1.2
+    },
+    {
+     "id": "westN",
+     "type": "wall",
+     "piece": "town-t1-west",
+     "from": 0,
+     "to": 80,
+     "side": "right",
+     "back": 0.6,
+     "height": 1.2
+    },
+    {
+     "id": "westS",
+     "type": "wall",
+     "piece": "town-t1-west",
+     "from": 0,
+     "to": 80,
+     "side": "left",
+     "back": 3,
+     "height": 1.2
+    },
+    {
+     "id": "eastN",
+     "type": "wall",
+     "piece": "town-t1-east",
+     "from": 0,
+     "to": 80,
+     "side": "left",
+     "back": 0.6,
+     "height": 1.2
+    },
+    {
+     "id": "eastS",
+     "type": "wall",
+     "piece": "town-t1-east",
+     "from": 0,
+     "to": 80,
+     "side": "right",
+     "back": 3,
+     "height": 1.2
+    }
+  ],
+  "props": [
+    {
+     "id": "zebraSign",
+     "type": "sign.pedestrianCrossing",
+     "piece": "town-z-market",
+     "s": 120,
+     "side": "left"
+    }
+  ],
+  "doubleStop": true,
+  "boxes": ["town-t1-box", "town-l1-box"],
+  "potholes": [
+    {"piece": "P02", "s": 400, "t": -1.15, "length": 1.6, "width": 1.1, "passes": ["pothole"]},
+    {"piece": "P02", "s": 250, "t": -1.15, "length": 1.6, "width": 1.1, "water": true, "passes": ["floodedPothole"]}
+  ],
+  "defaults": {
+    "vehicle": "small",
+    "otherSpeedKmh": 25,
+    "otherDelay": 1,
+    "otherBrake": 3.5,
+    "vSafe": {"delay": 1.5, "brake": 3.5, "share": 0.5, "gap": 2}
+  },
+  "vehicles": ["small", "larger", "scooter", "motorcycle", "auto"],
+  "passes": [
+    {
+      "id": "walkers",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 310, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 310, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"at": {"piece": "P02", "s": 370}}, "do": [{"hint": "busy.walkers.before"}]},
+        {
+          "when": {"at": {"piece": "P02", "s": 340}},
+          "do": [{"send": "w1", "go": "walkOn"}, {"send": "w2", "go": "walkOn"}, {"send": "w3", "go": "walkOn"}]
+        }
+      ],
+      "variants": [
+        {
+          "id": "pace3",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "w1",
+              "type": "walker",
+              "heading": "oncoming",
+              "t": 2.3,
+              "parkedAt": {"piece": "P02", "s": 400},
+              "speedKmh": 3,
+              "after": "walkOn"
+            },
+            {
+              "id": "w2",
+              "type": "walker",
+              "heading": "same",
+              "t": -2.3,
+              "parkedAt": {"piece": "P02", "s": 408},
+              "speedKmh": 3,
+              "after": "walkOn"
+            },
+            {
+              "id": "w3",
+              "type": "walker",
+              "heading": "oncoming",
+              "t": 2.3,
+              "parkedAt": {"piece": "P02", "s": 414},
+              "speedKmh": 3,
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "pace4",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "w1",
+              "type": "walker",
+              "heading": "oncoming",
+              "t": 2.3,
+              "parkedAt": {"piece": "P02", "s": 400},
+              "speedKmh": 4,
+              "after": "walkOn"
+            },
+            {
+              "id": "w2",
+              "type": "walker",
+              "heading": "same",
+              "t": -2.3,
+              "parkedAt": {"piece": "P02", "s": 408},
+              "speedKmh": 4,
+              "after": "walkOn"
+            },
+            {
+              "id": "w3",
+              "type": "walker",
+              "heading": "oncoming",
+              "t": 2.3,
+              "parkedAt": {"piece": "P02", "s": 414},
+              "speedKmh": 4,
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "pace5",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "w1",
+              "type": "walker",
+              "heading": "oncoming",
+              "t": 2.3,
+              "parkedAt": {"piece": "P02", "s": 400},
+              "speedKmh": 5,
+              "after": "walkOn"
+            },
+            {
+              "id": "w2",
+              "type": "walker",
+              "heading": "same",
+              "t": -2.3,
+              "parkedAt": {"piece": "P02", "s": 408},
+              "speedKmh": 5,
+              "after": "walkOn"
+            },
+            {
+              "id": "w3",
+              "type": "walker",
+              "heading": "oncoming",
+              "t": 2.3,
+              "parkedAt": {"piece": "P02", "s": 414},
+              "speedKmh": 5,
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 470}
+    },
+    {
+      "id": "fastBus",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 5, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 5, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"at": {"piece": "P02", "s": 68}}, "do": [{"hint": "busy.fastBus.before"}]},
+        {"when": {"at": {"piece": "P02", "s": 25}}, "do": [{"send": "bus", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "kmh35",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "bus",
+              "type": "bus",
+              "heading": "oncoming",
+              "t": 0.2,
+              "parkedAt": {"piece": "P02", "s": 175},
+              "speedKmh": 35,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 90},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "kmh40",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "bus",
+              "type": "bus",
+              "heading": "oncoming",
+              "t": 0.2,
+              "parkedAt": {"piece": "P02", "s": 175},
+              "speedKmh": 40,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 90},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "kmh45",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "bus",
+              "type": "bus",
+              "heading": "oncoming",
+              "t": 0.2,
+              "parkedAt": {"piece": "P02", "s": 175},
+              "speedKmh": 45,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 90},
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 165}
+    },
+    {
+      "id": "lorry",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 160, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 160, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"at": {"piece": "P02", "s": 190}}, "do": [{"hint": "busy.lorry.ahead"}]},
+        {"when": {"at": {"piece": "P02", "s": 180}}, "do": [{"send": "car", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "car20",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "lorry",
+              "type": "lorry",
+              "heading": "same",
+              "t": -1.7,
+              "parkedAt": {"piece": "P02", "s": 250},
+              "speedKmh": 5,
+              "after": "walkOn"
+            },
+            {
+              "id": "car",
+              "type": "car",
+              "heading": "oncoming",
+              "t": -1.5,
+              "parkedAt": {"piece": "P02", "s": 330},
+              "speedKmh": 20,
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "car25",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "lorry",
+              "type": "lorry",
+              "heading": "same",
+              "t": -1.7,
+              "parkedAt": {"piece": "P02", "s": 250},
+              "speedKmh": 5,
+              "after": "walkOn"
+            },
+            {
+              "id": "car",
+              "type": "car",
+              "heading": "oncoming",
+              "t": -1.5,
+              "parkedAt": {"piece": "P02", "s": 330},
+              "speedKmh": 25,
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "car30",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "lorry",
+              "type": "lorry",
+              "heading": "same",
+              "t": -1.7,
+              "parkedAt": {"piece": "P02", "s": 250},
+              "speedKmh": 5,
+              "after": "walkOn"
+            },
+            {
+              "id": "car",
+              "type": "car",
+              "heading": "oncoming",
+              "t": -1.5,
+              "parkedAt": {"piece": "P02", "s": 330},
+              "speedKmh": 30,
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "lorry",
+              "type": "lorry",
+              "heading": "same",
+              "t": -1.7,
+              "parkedAt": {"piece": "P02", "s": 250},
+              "speedKmh": 5,
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 320}
+    },
+    {
+      "id": "twoMinute",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 160, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 160, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"at": {"piece": "P02", "s": 180}}, "do": [{"send": "standoffBus", "go": "walkOn"}]},
+        {"when": {"at": {"piece": "P02", "s": 190}}, "do": [{"hint": "busy.twoMinute.ahead"}]}
+      ],
+      "variants": [
+        {"id": "kmh20", "weight": 1, "actors": [
+            {"id": "chettanLorry", "type": "lorry", "heading": "same", "t": -1.2, "parkedAt": {"piece": "P02", "s": 250}, "speedKmh": 5, "after": "walkOn"},
+            {"id": "standoffBus", "type": "bus", "heading": "oncoming", "t": -2.2, "parkedAt": {"piece": "P02", "s": 355}, "speedKmh": 20, "after": "walkOn"}
+          ]},
+        {"id": "kmh22", "weight": 1, "actors": [
+            {"id": "chettanLorry", "type": "lorry", "heading": "same", "t": -1.2, "parkedAt": {"piece": "P02", "s": 250}, "speedKmh": 5, "after": "walkOn"},
+            {"id": "standoffBus", "type": "bus", "heading": "oncoming", "t": -2.2, "parkedAt": {"piece": "P02", "s": 355}, "speedKmh": 22, "after": "walkOn"}
+          ]},
+        {"id": "kmh25", "weight": 1, "actors": [
+            {"id": "chettanLorry", "type": "lorry", "heading": "same", "t": -1.2, "parkedAt": {"piece": "P02", "s": 250}, "speedKmh": 5, "after": "walkOn"},
+            {"id": "standoffBus", "type": "bus", "heading": "oncoming", "t": -2.2, "parkedAt": {"piece": "P02", "s": 355}, "speedKmh": 25, "after": "walkOn"}
+          ]}
+      ],
+      "end": {"piece": "P02", "s": 320}
+    },
+    {
+      "id": "squeeze",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 330, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 330, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"after": 0.5}, "do": [{"hint": "busy.squeeze.before"}]},
+        {"when": {"after": 0.5}, "do": [{"send": "rider", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "kmh46",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "same",
+              "t": 1,
+              "parkedAt": {"piece": "P02", "s": 318},
+              "speedKmh": 46,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 420},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "kmh50",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "same",
+              "t": 1,
+              "parkedAt": {"piece": "P02", "s": 318},
+              "speedKmh": 50,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 420},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "kmh55",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "same",
+              "t": 1,
+              "parkedAt": {"piece": "P02", "s": 318},
+              "speedKmh": 55,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 420},
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 470}
+    },
+    {
+      "id": "wrongSide",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 5, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 5, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"at": {"piece": "P02", "s": 84}}, "do": [{"hint": "busy.wrongSide.before"}]},
+        {"when": {"at": {"piece": "P02", "s": 30}}, "do": [{"send": "rider", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "kmh20",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": 2.4,
+              "parkedAt": {"piece": "P02", "s": 175},
+              "speedKmh": 20,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 120},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "kmh25",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": 2.4,
+              "parkedAt": {"piece": "P02", "s": 175},
+              "speedKmh": 25,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 120},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "kmh30",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": 2.4,
+              "parkedAt": {"piece": "P02", "s": 175},
+              "speedKmh": 30,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 120},
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 165}
+    },
+    {
+      "id": "autoStop",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 160, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 160, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"after": 0.1}, "do": [{"send": "t1", "go": "walkOn"}, {"send": "t2", "go": "walkOn"}]},
+        {"when": {"at": {"piece": "P02", "s": 200}}, "do": [{"hint": "busy.autoStop.before"}]},
+        {"when": {"after": 0.1}, "do": [{"send": "auto", "go": "walkOn"}]},
+        {"when": {"at": {"piece": "P02", "s": 220}}, "do": [{"send": "auto", "go": "halt"}]},
+        {"when": {"stopped": 2}, "chain": true, "do": [{"send": "auto", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "ahead40",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "auto",
+              "type": "auto",
+              "heading": "same",
+              "t": -1.4,
+              "parkedAt": {"piece": "P02", "s": 200},
+              "speedKmh": 15,
+              "after": "walkOn"
+            },
+            {
+              "id": "t1",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 296},
+              "speedKmh": 18,
+              "after": "walkOn"
+            },
+            {
+              "id": "t2",
+              "type": "auto",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 318},
+              "speedKmh": 18,
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "ahead45",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "auto",
+              "type": "auto",
+              "heading": "same",
+              "t": -1.4,
+              "parkedAt": {"piece": "P02", "s": 205},
+              "speedKmh": 15,
+              "after": "walkOn"
+            },
+            {
+              "id": "t1",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 296},
+              "speedKmh": 18,
+              "after": "walkOn"
+            },
+            {
+              "id": "t2",
+              "type": "auto",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 318},
+              "speedKmh": 18,
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "ahead50",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "auto",
+              "type": "auto",
+              "heading": "same",
+              "t": -1.4,
+              "parkedAt": {"piece": "P02", "s": 210},
+              "speedKmh": 15,
+              "after": "walkOn"
+            },
+            {
+              "id": "t1",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 296},
+              "speedKmh": 18,
+              "after": "walkOn"
+            },
+            {
+              "id": "t2",
+              "type": "auto",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 318},
+              "speedKmh": 18,
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 320}
+    },
+    {
+      "id": "busPullOut",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 5, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 5, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"after": 0.1}, "do": [{"send": "t1", "go": "walkOn"}, {"send": "t2", "go": "walkOn"}]},
+        {"when": {"at": {"piece": "P02", "s": 62}}, "do": [{"hint": "busy.busPullOut.before"}]},
+        {"when": {"at": {"piece": "P02", "s": 70}}, "do": [{"send": "bus", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "kmh18",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "bus",
+              "type": "bus",
+              "heading": "same",
+              "t": -2.9,
+              "parkedAt": {"piece": "P02", "s": 95},
+              "speedKmh": 18,
+              "after": "walkOn",
+              "mergeT": -1.2,
+              "pushes": true
+            },
+            {
+              "id": "t1",
+              "type": "auto",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 148},
+              "speedKmh": 18,
+              "after": "walkOn"
+            },
+            {
+              "id": "t2",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 163},
+              "speedKmh": 18,
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "kmh20",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "bus",
+              "type": "bus",
+              "heading": "same",
+              "t": -2.9,
+              "parkedAt": {"piece": "P02", "s": 95},
+              "speedKmh": 20,
+              "after": "walkOn",
+              "mergeT": -1.2,
+              "pushes": true
+            },
+            {
+              "id": "t1",
+              "type": "auto",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 148},
+              "speedKmh": 18,
+              "after": "walkOn"
+            },
+            {
+              "id": "t2",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 163},
+              "speedKmh": 18,
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "kmh25",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "bus",
+              "type": "bus",
+              "heading": "same",
+              "t": -2.9,
+              "parkedAt": {"piece": "P02", "s": 95},
+              "speedKmh": 25,
+              "after": "walkOn",
+              "mergeT": -1.2,
+              "pushes": true
+            },
+            {
+              "id": "t1",
+              "type": "auto",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 148},
+              "speedKmh": 18,
+              "after": "walkOn"
+            },
+            {
+              "id": "t2",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 163},
+              "speedKmh": 18,
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 165}
+    },
+    {
+      "id": "dog",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 160, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 160, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"after": 0.5}, "do": [{"hint": "busy.dog.before"}]},
+        {"when": {"at": {"piece": "P02", "s": 212}}, "do": [{"send": "dog", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "kmh5",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "dog",
+              "type": "animal",
+              "heading": "crossing",
+              "side": "left",
+              "parkedAt": {"piece": "P02", "s": 250},
+              "speedKmh": 5,
+              "after": "walkOn"
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 285},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "kmh6",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "dog",
+              "type": "animal",
+              "heading": "crossing",
+              "side": "left",
+              "parkedAt": {"piece": "P02", "s": 250},
+              "speedKmh": 6,
+              "after": "walkOn"
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 285},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "kmh8",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "dog",
+              "type": "animal",
+              "heading": "crossing",
+              "side": "left",
+              "parkedAt": {"piece": "P02", "s": 250},
+              "speedKmh": 8,
+              "after": "walkOn"
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 285},
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 320}
+    },
+    {
+      "id": "cow",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 310, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 310, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"after": 0.1}, "do": [{"send": "t1", "go": "walkOn"}, {"send": "t2", "go": "walkOn"}]},
+        {"when": {"at": {"piece": "P02", "s": 360}}, "do": [{"hint": "busy.cow.before"}]},
+        {"when": {"at": {"piece": "P02", "s": 340}}, "do": [{"send": "cow", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "place0",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "cow",
+              "type": "animal",
+              "heading": "same",
+              "t": -1.2,
+              "parkedAt": {"piece": "P02", "s": 400},
+              "speedKmh": 1,
+              "after": "walkOn"
+            },
+            {
+              "id": "t1",
+              "type": "auto",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 436},
+              "speedKmh": 18,
+              "after": "walkOn"
+            },
+            {
+              "id": "t2",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 464},
+              "speedKmh": 18,
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "place1",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "cow",
+              "type": "animal",
+              "heading": "same",
+              "t": -0.8,
+              "parkedAt": {"piece": "P02", "s": 400},
+              "speedKmh": 1,
+              "after": "walkOn"
+            },
+            {
+              "id": "t1",
+              "type": "auto",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 436},
+              "speedKmh": 18,
+              "after": "walkOn"
+            },
+            {
+              "id": "t2",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 464},
+              "speedKmh": 18,
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "place2",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "cow",
+              "type": "animal",
+              "heading": "same",
+              "t": -1.6,
+              "parkedAt": {"piece": "P02", "s": 400},
+              "speedKmh": 1,
+              "after": "walkOn"
+            },
+            {
+              "id": "t1",
+              "type": "auto",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 436},
+              "speedKmh": 18,
+              "after": "walkOn"
+            },
+            {
+              "id": "t2",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 464},
+              "speedKmh": 18,
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 470}
+    },
+    {
+      "id": "gate",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 5, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 5, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"after": 0.1}, "do": [{"send": "t1", "go": "walkOn"}, {"send": "t2", "go": "walkOn"}]},
+        {"when": {"at": {"piece": "P02", "s": 50}}, "do": [{"hint": "busy.gate.before"}]},
+        {"when": {"at": {"piece": "P02", "s": 57}}, "do": [{"send": "gateCar", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "gate0",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "gateCar",
+              "type": "car",
+              "heading": "same",
+              "t": -5.6,
+              "parkedAt": {"piece": "P02", "s": 95},
+              "speedKmh": 20,
+              "after": "walkOn",
+              "angle": -90,
+              "mergeT": -1.2,
+              "pushes": true
+            },
+            {
+              "id": "t1",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 134},
+              "speedKmh": 18,
+              "after": "walkOn"
+            },
+            {
+              "id": "t2",
+              "type": "car",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 160},
+              "speedKmh": 18,
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "gate1",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "gateCar",
+              "type": "car",
+              "heading": "same",
+              "t": -5.6,
+              "parkedAt": {"piece": "P02", "s": 99},
+              "speedKmh": 20,
+              "after": "walkOn",
+              "angle": -90,
+              "mergeT": -1.2,
+              "pushes": true
+            },
+            {
+              "id": "t1",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 134},
+              "speedKmh": 18,
+              "after": "walkOn"
+            },
+            {
+              "id": "t2",
+              "type": "car",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 160},
+              "speedKmh": 18,
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "gate2",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "gateCar",
+              "type": "car",
+              "heading": "same",
+              "t": -5.6,
+              "parkedAt": {"piece": "P02", "s": 91},
+              "speedKmh": 20,
+              "after": "walkOn",
+              "angle": -90,
+              "mergeT": -1.2,
+              "pushes": true
+            },
+            {
+              "id": "t1",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 134},
+              "speedKmh": 18,
+              "after": "walkOn"
+            },
+            {
+              "id": "t2",
+              "type": "car",
+              "heading": "oncoming",
+              "t": -1.75,
+              "parkedAt": {"piece": "P02", "s": 160},
+              "speedKmh": 18,
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 165}
+    },
+    {
+      "id": "children",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 160, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 160, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"at": {"piece": "P02", "s": 216}}, "do": [{"hint": "busy.children.before"}]},
+        {"when": {"at": {"piece": "P02", "s": 190}}, "do": [{"send": "c1", "go": "walkOn"}, {"send": "c2", "go": "walkOn"}]},
+        {"when": {"at": {"piece": "P02", "s": 222}}, "do": [{"send": "runner", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "runs",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "c1",
+              "type": "walker",
+              "heading": "same",
+              "t": -2.4,
+              "parkedAt": {"piece": "P02", "s": 250},
+              "speedKmh": 4,
+              "after": "walkOn"
+            },
+            {
+              "id": "c2",
+              "type": "walker",
+              "heading": "same",
+              "t": -2.7,
+              "parkedAt": {"piece": "P02", "s": 253},
+              "speedKmh": 4,
+              "after": "walkOn"
+            },
+            {
+              "id": "runner",
+              "type": "walker",
+              "heading": "crossing",
+              "side": "left",
+              "parkedAt": {"piece": "P02", "s": 262},
+              "speedKmh": 7,
+              "after": "walkOn"
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 300},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "waits",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "c1",
+              "type": "walker",
+              "heading": "same",
+              "t": -2.4,
+              "parkedAt": {"piece": "P02", "s": 250},
+              "speedKmh": 4,
+              "after": "walkOn"
+            },
+            {
+              "id": "c2",
+              "type": "walker",
+              "heading": "same",
+              "t": -2.7,
+              "parkedAt": {"piece": "P02", "s": 253},
+              "speedKmh": 4,
+              "after": "walkOn"
+            },
+            {
+              "id": "runner",
+              "type": "walker",
+              "heading": "crossing",
+              "side": "left",
+              "parkedAt": {"piece": "P02", "s": 262},
+              "speedKmh": 4,
+              "after": "walkOn"
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 300},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "edge",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "c1",
+              "type": "walker",
+              "heading": "same",
+              "t": -2.4,
+              "parkedAt": {"piece": "P02", "s": 250},
+              "speedKmh": 4,
+              "after": "walkOn"
+            },
+            {
+              "id": "c2",
+              "type": "walker",
+              "heading": "same",
+              "t": -2.7,
+              "parkedAt": {"piece": "P02", "s": 253},
+              "speedKmh": 4,
+              "after": "walkOn"
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 300},
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 320}
+    },
+    {
+      "id": "pothole",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 310, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 310, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"at": {"piece": "P02", "s": 340}}, "do": [{"hint": "busy.pothole.before"}]},
+        {"when": {"at": {"piece": "P02", "s": 355}}, "do": [{"send": "beside", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "kmh22",
+          "weight": 1,
+          "actors": [
+            {"id": "beside", "type": "scooter", "heading": "same", "t": 0.9, "parkedAt": {"piece": "P02", "s": 296}, "speedKmh": 22, "after": "walkOn"}
+          ]
+        },
+        {
+          "id": "kmh25",
+          "weight": 1,
+          "actors": [
+            {"id": "beside", "type": "scooter", "heading": "same", "t": 0.9, "parkedAt": {"piece": "P02", "s": 283}, "speedKmh": 25, "after": "walkOn"}
+          ]
+        },
+        {
+          "id": "kmh28",
+          "weight": 1,
+          "actors": [
+            {"id": "beside", "type": "scooter", "heading": "same", "t": 0.9, "parkedAt": {"piece": "P02", "s": 269}, "speedKmh": 28, "after": "walkOn"}
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 470}
+    },
+    {
+      "id": "floodedPothole",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 160, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 160, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"at": {"piece": "P02", "s": 190}}, "do": [{"hint": "busy.floodedPothole.before"}]},
+        {"when": {"at": {"piece": "P02", "s": 215}}, "do": [{"send": "across", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "kmh18",
+          "weight": 1,
+          "weather": "rain",
+          "actors": [
+            {"id": "across", "type": "car", "heading": "oncoming", "t": -1.5, "parkedAt": {"piece": "P02", "s": 320}, "speedKmh": 18, "after": "walkOn"}
+          ]
+        },
+        {
+          "id": "kmh22",
+          "weight": 1,
+          "weather": "rain",
+          "actors": [
+            {"id": "across", "type": "car", "heading": "oncoming", "t": -1.5, "parkedAt": {"piece": "P02", "s": 335}, "speedKmh": 22, "after": "walkOn"}
+          ]
+        },
+        {
+          "id": "kmh25",
+          "weight": 1,
+          "weather": "rain",
+          "actors": [
+            {"id": "across", "type": "car", "heading": "oncoming", "t": -1.5, "parkedAt": {"piece": "P02", "s": 350}, "speedKmh": 25, "after": "walkOn"}
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 320}
+    },
+    {
+      "id": "walkers+fastBus",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 5, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 5, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"at": {"piece": "P02", "s": 68}}, "do": [{"hint": "busy.fastBus.before"}]},
+        {
+          "when": {"at": {"piece": "P02", "s": 35}},
+          "do": [{"send": "w1", "go": "walkOn"}, {"send": "w2", "go": "walkOn"}, {"send": "w3", "go": "walkOn"}]
+        },
+        {"when": {"at": {"piece": "P02", "s": 25}}, "do": [{"send": "bus", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "pace3-kmh35",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "w1",
+              "type": "walker",
+              "heading": "oncoming",
+              "t": 2.3,
+              "parkedAt": {"piece": "P02", "s": 95},
+              "speedKmh": 3,
+              "after": "walkOn"
+            },
+            {
+              "id": "w2",
+              "type": "walker",
+              "heading": "same",
+              "t": -2.3,
+              "parkedAt": {"piece": "P02", "s": 103},
+              "speedKmh": 3,
+              "after": "walkOn"
+            },
+            {
+              "id": "w3",
+              "type": "walker",
+              "heading": "oncoming",
+              "t": 2.3,
+              "parkedAt": {"piece": "P02", "s": 109},
+              "speedKmh": 3,
+              "after": "walkOn"
+            },
+            {
+              "id": "bus",
+              "type": "bus",
+              "heading": "oncoming",
+              "t": 0.2,
+              "parkedAt": {"piece": "P02", "s": 175},
+              "speedKmh": 35,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 135},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "pace4-kmh40",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "w1",
+              "type": "walker",
+              "heading": "oncoming",
+              "t": 2.3,
+              "parkedAt": {"piece": "P02", "s": 95},
+              "speedKmh": 4,
+              "after": "walkOn"
+            },
+            {
+              "id": "w2",
+              "type": "walker",
+              "heading": "same",
+              "t": -2.3,
+              "parkedAt": {"piece": "P02", "s": 103},
+              "speedKmh": 4,
+              "after": "walkOn"
+            },
+            {
+              "id": "w3",
+              "type": "walker",
+              "heading": "oncoming",
+              "t": 2.3,
+              "parkedAt": {"piece": "P02", "s": 109},
+              "speedKmh": 4,
+              "after": "walkOn"
+            },
+            {
+              "id": "bus",
+              "type": "bus",
+              "heading": "oncoming",
+              "t": 0.2,
+              "parkedAt": {"piece": "P02", "s": 175},
+              "speedKmh": 40,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 135},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "pace5-kmh45",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "w1",
+              "type": "walker",
+              "heading": "oncoming",
+              "t": 2.3,
+              "parkedAt": {"piece": "P02", "s": 95},
+              "speedKmh": 5,
+              "after": "walkOn"
+            },
+            {
+              "id": "w2",
+              "type": "walker",
+              "heading": "same",
+              "t": -2.3,
+              "parkedAt": {"piece": "P02", "s": 103},
+              "speedKmh": 5,
+              "after": "walkOn"
+            },
+            {
+              "id": "w3",
+              "type": "walker",
+              "heading": "oncoming",
+              "t": 2.3,
+              "parkedAt": {"piece": "P02", "s": 109},
+              "speedKmh": 5,
+              "after": "walkOn"
+            },
+            {
+              "id": "bus",
+              "type": "bus",
+              "heading": "oncoming",
+              "t": 0.2,
+              "parkedAt": {"piece": "P02", "s": 175},
+              "speedKmh": 45,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 135},
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 165}
+    },
+    {
+      "id": "dog+wrongSide",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 5, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 5, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"at": {"piece": "P02", "s": 50}}, "do": [{"hint": "busy.wrongSide.before"}]},
+        {"when": {"at": {"piece": "P02", "s": 57}}, "do": [{"send": "dog", "go": "walkOn"}]},
+        {"when": {"at": {"piece": "P02", "s": 30}}, "do": [{"send": "rider", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "kmh5-kmh20",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "dog",
+              "type": "animal",
+              "heading": "crossing",
+              "side": "left",
+              "parkedAt": {"piece": "P02", "s": 95},
+              "speedKmh": 5,
+              "after": "walkOn"
+            },
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": 2.4,
+              "parkedAt": {"piece": "P02", "s": 175},
+              "speedKmh": 20,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 135},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "kmh6-kmh25",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "dog",
+              "type": "animal",
+              "heading": "crossing",
+              "side": "left",
+              "parkedAt": {"piece": "P02", "s": 95},
+              "speedKmh": 6,
+              "after": "walkOn"
+            },
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": 2.4,
+              "parkedAt": {"piece": "P02", "s": 175},
+              "speedKmh": 25,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 135},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "kmh8-kmh30",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "dog",
+              "type": "animal",
+              "heading": "crossing",
+              "side": "left",
+              "parkedAt": {"piece": "P02", "s": 95},
+              "speedKmh": 8,
+              "after": "walkOn"
+            },
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "oncoming",
+              "t": 2.4,
+              "parkedAt": {"piece": "P02", "s": 175},
+              "speedKmh": 30,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 135},
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 165}
+    },
+    {
+      "id": "cow+squeeze",
+      "prompted": false,
+      "path": [{"piece": "P02"}],
+      "start": {"piece": "P02", "s": 330, "t": -0.75, "kmh": 15},
+      "restart": {"piece": "P02", "s": 330, "t": -0.75, "kmh": 15},
+      "camera": [],
+      "beats": [
+        {"when": {"after": 0.5}, "do": [{"hint": "busy.squeeze.before"}]},
+        {"when": {"after": 0.5}, "do": [{"send": "rider", "go": "walkOn"}]},
+        {"when": {"at": {"piece": "P02", "s": 340}}, "do": [{"send": "cow", "go": "walkOn"}]}
+      ],
+      "variants": [
+        {
+          "id": "kmh46-place0",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "same",
+              "t": 1,
+              "parkedAt": {"piece": "P02", "s": 318},
+              "speedKmh": 46,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "cow",
+              "type": "animal",
+              "heading": "same",
+              "t": -1.2,
+              "parkedAt": {"piece": "P02", "s": 400},
+              "speedKmh": 1,
+              "after": "walkOn"
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 430},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "kmh50-place1",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "same",
+              "t": 1,
+              "parkedAt": {"piece": "P02", "s": 318},
+              "speedKmh": 50,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "cow",
+              "type": "animal",
+              "heading": "same",
+              "t": -0.8,
+              "parkedAt": {"piece": "P02", "s": 400},
+              "speedKmh": 1,
+              "after": "walkOn"
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 430},
+              "after": "walkOn"
+            }
+          ]
+        },
+        {
+          "id": "kmh55-place2",
+          "weight": 1,
+          "actors": [
+            {
+              "id": "rider",
+              "type": "scooter",
+              "heading": "same",
+              "t": 1,
+              "parkedAt": {"piece": "P02", "s": 318},
+              "speedKmh": 55,
+              "after": "walkOn",
+              "pushes": true
+            },
+            {
+              "id": "cow",
+              "type": "animal",
+              "heading": "same",
+              "t": -1.6,
+              "parkedAt": {"piece": "P02", "s": 400},
+              "speedKmh": 1,
+              "after": "walkOn"
+            },
+            {
+              "id": "parked",
+              "type": "lorry",
+              "heading": "oncoming",
+              "t": -3.3,
+              "parkedAt": {"piece": "P02", "s": 430},
+              "after": "walkOn"
+            }
+          ]
+        }
+      ],
+      "end": {"piece": "P02", "s": 470}
+    },
+    {
+     "id": "zebra",
+     "prompted": false,
+     "path": [
+      {
+       "piece": "town-z-market"
+      }
+     ],
+     "start": {
+      "piece": "town-z-market",
+      "s": 70,
+      "t": -1.05,
+      "kmh": 15
+     },
+     "restart": {
+      "piece": "town-z-market",
+      "s": 70,
+      "t": -1.05,
+      "kmh": 15
+     },
+     "camera": [],
+     "beats": [
+      {
+       "when": {
+        "at": {
+         "piece": "town-z-market",
+         "s": 105
+        }
+       },
+       "do": [
+        {
+         "hint": "busy.zebra.before"
+        }
+       ]
+      },
+      {
+       "when": {
+        "at": {
+         "piece": "town-z-market",
+         "s": 124
+        }
+       },
+       "do": [
+        {
+         "send": "walker",
+         "go": "walkOn"
+        }
+       ]
+      }
+     ],
+     "variants": [
+      {
+       "id": "left",
+       "weight": 1,
+       "actors": [
+        {
+         "id": "walker",
+         "type": "walker",
+         "heading": "crossing",
+         "side": "left",
+         "parkedAt": {
+          "piece": "town-z-market",
+          "s": 150
+         },
+         "after": "walkOn"
+        }
+       ]
+      },
+      {
+       "id": "right",
+       "weight": 1,
+       "actors": [
+        {
+         "id": "walker",
+         "type": "walker",
+         "heading": "crossing",
+         "side": "right",
+         "parkedAt": {
+          "piece": "town-z-market",
+          "s": 150
+         },
+         "after": "walkOn"
+        }
+       ]
+      }
+     ],
+     "end": {
+      "piece": "town-z-market",
+      "s": 185
+     }
+    },
+    {
+     "id": "sideRoad",
+     "prompted": false,
+     "path": [
+      {
+       "piece": "town-t1-east",
+       "rev": true
+      },
+      {
+       "piece": "town-t1-through"
+      },
+      {
+       "piece": "town-t1-west"
+      }
+     ],
+     "start": {
+      "piece": "town-t1-east",
+      "rev": true,
+      "s": 20,
+      "t": -1.05,
+      "kmh": 15
+     },
+     "restart": {
+      "piece": "town-t1-east",
+      "rev": true,
+      "s": 20,
+      "t": -1.05,
+      "kmh": 15
+     },
+     "camera": [],
+     "beats": [
+      {
+       "when": {
+        "at": {
+         "piece": "town-t1-east",
+         "rev": true,
+         "s": 45
+        }
+       },
+       "do": [
+        {
+         "hint": "busy.sideRoad.before"
+        }
+       ]
+      },
+      {
+       "when": {
+        "at": {
+         "piece": "town-t1-east",
+         "rev": true,
+         "s": 62
+        }
+       },
+       "do": [
+        {
+         "send": "scooter",
+         "go": "passPlayer"
+        }
+       ]
+      }
+     ],
+     "variants": [
+      {
+       "id": "kmh12",
+       "weight": 1,
+       "actors": [
+        {
+         "id": "scooter",
+         "type": "scooter",
+         "heading": "same",
+         "track": "side",
+         "t": -1.5,
+         "parkedAt": {
+          "piece": "town-t1-stem",
+          "s": 68
+         },
+         "speedKmh": 12,
+         "after": "passPlayer"
+        }
+       ]
+      },
+      {
+       "id": "kmh14",
+       "weight": 1,
+       "actors": [
+        {
+         "id": "scooter",
+         "type": "scooter",
+         "heading": "same",
+         "track": "side",
+         "t": -1.5,
+         "parkedAt": {
+          "piece": "town-t1-stem",
+          "s": 68
+         },
+         "speedKmh": 14,
+         "after": "passPlayer"
+        }
+       ]
+      },
+      {
+       "id": "kmh16",
+       "weight": 1,
+       "actors": [
+        {
+         "id": "scooter",
+         "type": "scooter",
+         "heading": "same",
+         "track": "side",
+         "t": -1.5,
+         "parkedAt": {
+          "piece": "town-t1-stem",
+          "s": 68
+         },
+         "speedKmh": 16,
+         "after": "passPlayer"
+        }
+       ]
+      }
+     ],
+     "end": {
+      "piece": "town-t1-west",
+      "s": 50
+     },
+     "tracks": {
+      "side": [
+       {
+        "piece": "town-t1-stem"
+       },
+       {
+        "piece": "town-t1-left"
+       },
+       {
+        "piece": "town-t1-west"
+       }
+      ]
+     }
+    },
+    {
+     "id": "amber",
+     "prompted": false,
+     "path": [
+      {
+       "piece": "town-l-stem"
+      },
+      {
+       "piece": "town-l1-s-n"
+      },
+      {
+       "piece": "town-l1-n"
+      }
+     ],
+     "start": {
+      "piece": "town-l-stem",
+      "s": 20,
+      "t": -1.1,
+      "kmh": 15
+     },
+     "restart": {
+      "piece": "town-l-stem",
+      "s": 20,
+      "t": -1.1,
+      "kmh": 15
+     },
+     "camera": [],
+     "beats": [
+      {
+       "when": {
+        "at": {
+         "piece": "town-l-stem",
+         "s": 30
+        }
+       },
+       "do": [
+        {
+         "hint": "busy.amber.before"
+        }
+       ]
+      }
+     ],
+     "variants": [
+      {
+       "id": "change",
+       "weight": 1,
+       "actors": []
+      }
+     ],
+     "end": {
+      "piece": "town-l1-n",
+      "s": 35
+     },
+     "lines": [
+      {
+       "id": "amberLine",
+       "at": {
+        "piece": "town-l-stem",
+        "s": 76
+       },
+       "kind": "signal",
+       "clear": {
+        "piece": "town-l1-n",
+        "s": 1
+       },
+       "lamp": "amberLamp"
+      }
+     ],
+     "lamps": [
+      {
+       "id": "amberLamp",
+       "kind": "signal",
+       "first": "green",
+       "change": {
+        "piece": "town-l-stem",
+        "s": 50
+       },
+       "steps": [
+        {
+         "state": "amber",
+         "seconds": 3
+        },
+        {
+         "state": "red",
+         "seconds": 8
+        },
+        {
+         "state": "green",
+         "seconds": 600
+        }
+       ]
+      }
+     ]
+    }
+  ],
+  "rules": [
+    {"type": "potholeSpeed", "then": "note", "text": "busy.hole.fast", "passes": ["pothole", "floodedPothole"]},
+    {"type": "swervedRoundPothole", "then": "rewind", "text": "busy.hole.swerved", "passes": ["pothole", "floodedPothole"]},{"type": "contact", "then": "rewind", "text": "busy.touched"},
+    {
+     "type": "walkerNotGivenWay",
+     "piece": "town-z-market",
+     "from": 148.5,
+     "to": 151.5,
+     "then": "rewind",
+     "text": "busy.zebra.poor",
+     "passes": [
+      "zebra"
+     ]
+    },
+    {
+     "type": "ranLine",
+     "line": "amberLine",
+     "then": "rewind",
+     "text": "busy.amber.poor",
+     "passes": [
+      "amber"
+     ]
+    }
+  ],
+  "stars": {"safe": {"passes": [], "rewinds": 0}, "careful": [
+      {"type": "stoppedForActor", "actor": "standoffBus", "passes": ["twoMinute"]},{"type": "lookedBefore", "looks": ["rightMirror"], "within": 5}]}
+}

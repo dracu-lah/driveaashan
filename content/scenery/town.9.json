@@ -1,0 +1,106 @@
+{
+  "roads": {
+    "town-n-road": {
+      "seed": 9
+    }
+  },
+  "paint": [
+    {
+      "piece": "town-n-road",
+      "kind": "broken",
+      "from": 0,
+      "to": 380
+    }
+  ],
+  "street": [
+    {
+      "piece": "town-n-road",
+      "kind": "shop",
+      "s": 40,
+      "side": "left",
+      "back": 2.2,
+      "look": 1
+    },
+    {
+      "piece": "town-n-road",
+      "kind": "pots",
+      "s": 58,
+      "side": "right",
+      "back": 2.2
+    },
+    {
+      "piece": "town-n-road",
+      "kind": "teaStall",
+      "s": 96,
+      "side": "left",
+      "back": 2.2
+    },
+    {
+      "piece": "town-n-road",
+      "kind": "shop",
+      "s": 118,
+      "side": "right",
+      "back": 2.4,
+      "look": 2
+    },
+    {
+      "piece": "town-n-road",
+      "kind": "busStop",
+      "s": 160,
+      "side": "left",
+      "back": 2.2
+    },
+    {
+      "piece": "town-n-road",
+      "kind": "shop",
+      "s": 210,
+      "side": "right",
+      "back": 2.4,
+      "look": 0
+    },
+    {
+      "piece": "town-n-road",
+      "kind": "shop",
+      "s": 218,
+      "side": "right",
+      "back": 2.4,
+      "look": 3
+    },
+    {
+      "piece": "town-n-road",
+      "kind": "hoarding",
+      "s": 262,
+      "side": "left",
+      "back": 3
+    },
+    {
+      "piece": "town-n-road",
+      "kind": "teaStall",
+      "s": 318,
+      "side": "right",
+      "back": 2.4
+    },
+    {
+      "piece": "town-n-road",
+      "kind": "shop",
+      "s": 350,
+      "side": "left",
+      "back": 2.2,
+      "look": 2
+    },
+    {"piece": "town-n-road", "kind": "shop", "s": 72, "side": "left", "look": 2},
+    {"piece": "town-n-road", "kind": "shop", "s": 140, "side": "right", "look": 0},
+    {"piece": "town-n-road", "kind": "shop", "s": 184, "side": "left", "look": 1},
+    {"piece": "town-n-road", "kind": "shop", "s": 292, "side": "left", "look": 0}
+  ],
+  "stands": [
+    {"piece": "town-n-road", "s": 42, "t": -3.75, "turn": 90, "type": "walker"},
+    {"piece": "town-n-road", "s": 120, "t": 4.05, "turn": -90, "type": "walker"},
+    {"piece": "town-n-road", "s": 127, "t": 3.55, "turn": 0, "type": "scooter"},
+    {"piece": "town-n-road", "s": 146, "t": 3.65, "turn": 0, "type": "auto"},
+    {"piece": "town-n-road", "s": 186, "t": -3.75, "turn": 90, "type": "walker"},
+    {"piece": "town-n-road", "s": 294, "t": -3.75, "turn": 90, "type": "walker"},
+    {"piece": "town-n-road", "s": 300, "t": -3.55, "turn": 180, "type": "scooter"},
+    {"piece": "town-n-road", "s": 352, "t": -3.75, "turn": 90, "type": "walker"}
+  ]
+}

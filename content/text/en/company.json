@@ -1,0 +1,7 @@
+{
+  "company.setting": {"text": "Who rides along", "approved": false},
+  "company.none": {"text": "Nobody", "approved": false},
+  "company.ammavan": {"text": "Ammavan", "approved": false},
+  "company.conductor": {"text": "Conductor", "approved": false},
+  "company.commentator": {"text": "Commentator", "approved": false}
+}

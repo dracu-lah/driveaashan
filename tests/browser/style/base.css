@@ -1,0 +1,62 @@
+.st,
+.st * {
+  box-sizing: border-box;
+}
+
+.st :is(h1, h2, p, ul) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  list-style: none;
+}
+
+.sr {
+  position: absolute;
+  clip-path: inset(50%);
+}
+
+html,
+body,
+#ui {
+  height: 100%;
+  margin: 0;
+}
+
+.screen {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #dfeacb;
+  color: var(--ink);
+  font: var(--body);
+}
+
+.world {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  pointer-events: none;
+}
+
+.world.dim {
+  filter: brightness(0.62) saturate(0.75);
+}
+
+.strip {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 5px 16px 4px !important;
+  /* Headless Chromium moves a canvas that an opaque strip partly hides. */
+  background: rgb(255 244 220 / 97%);
+  font: var(--label);
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .st * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

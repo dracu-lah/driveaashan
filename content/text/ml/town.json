@@ -1,0 +1,13 @@
+{
+  "town.wrong_arm": {"text": "അത് വേറെ വഴിയായിരുന്നു. ശരിക്കുള്ള റോഡിൽ മുന്നോട്ടു പോയി, പിന്നീട് തിരിയൂ.", "mark": "unconfirmed", "approved": false},
+  "town.board.title": {"text": "ഏതു വഴി?", "mark": "unconfirmed", "approved": false},
+  "town.board.note": {"text": "സിഗ്നൽ എന്തായാലും ഏതു വഴിയും എടുക്കാം.", "mark": "unconfirmed", "approved": false},
+  "town.board.left": {"text": "ഇടത്തോട്ട്", "mark": "unconfirmed", "approved": false},
+  "town.board.straight": {"text": "നേരെ", "mark": "unconfirmed", "approved": false},
+  "town.board.right": {"text": "വലത്തോട്ട്", "mark": "unconfirmed", "approved": false},
+  "town.ran_red": {"text": "ലൈറ്റ് പച്ചയായിരുന്നില്ല. വരയ്ക്ക് മുമ്പ് നിർത്തി കാത്തിരിക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked", "approved": false},
+  "town.ran_gate": {"text": "ഗേറ്റ് തുറന്നിരുന്നില്ല. വരയ്ക്ക് മുമ്പ് കാത്തിരിക്കൂ.", "mark": "unconfirmed", "source": "G.S.R. 634(E), 2017, reg. 19, p. 23; the 2020 amendment is not checked", "approved": false},
+  "town.board.signal": {"text": "നിങ്ങളുടെ സിഗ്നൽ", "mark": "unconfirmed", "approved": false},
+  "town.train_coming": {"text": "ട്രെയിൻ വരുന്നുണ്ടായിരുന്നു. അത് പോകുംവരെ വരയ്ക്ക് പിന്നിൽ കാത്തുനിൽക്കൂ.", "approved": false, "mark": "unconfirmed"},
+  "town.signal_off": {"text": "സിഗ്നൽ ഓഫ് ചെയ്യൂ.", "short": "സിഗ്നൽ ഓഫ്", "mark": "unconfirmed", "approved": false}
+}

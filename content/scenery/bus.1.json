@@ -1,0 +1,76 @@
+{
+  "road": "P02",
+  "scenery": {
+    "seed": 31,
+    "poles": "right",
+    "houses": [
+      {
+        "s": 62,
+        "side": "right",
+        "kind": "tiled",
+        "back": 5,
+        "paint": "plasterCream"
+      },
+      {
+        "s": 148,
+        "side": "right",
+        "kind": "flat",
+        "back": 6,
+        "paint": "plasterBlue"
+      },
+      {
+        "s": 262,
+        "side": "right",
+        "kind": "tiled",
+        "back": 5,
+        "paint": "plasterPink"
+      }
+    ],
+    "clear": [
+      {
+        "from": 85,
+        "to": 99,
+        "side": "left"
+      },
+      {
+        "from": 173,
+        "to": 187,
+        "side": "right"
+      },
+      {
+        "from": 205,
+        "to": 219,
+        "side": "left"
+      }
+    ]
+  },
+  "landmarks": [
+    {
+      "kind": "busStop",
+      "label": "Bus shelter",
+      "s": 92,
+      "side": "left",
+      "back": 3,
+      "unconfirmed": true,
+      "question": "Is this how a village shelter looks?"
+    },
+    {
+      "kind": "teaStall",
+      "label": "Tea stall",
+      "s": 180,
+      "side": "right",
+      "back": 3,
+      "unconfirmed": true,
+      "question": "Is this how a roadside tea stall looks?"
+    },
+    {
+      "kind": "busStop",
+      "label": "Bus shelter",
+      "s": 212,
+      "side": "left",
+      "back": 3,
+      "unconfirmed": true,
+      "question": "Is this how a village shelter looks?"
+    }
+  ]
+}

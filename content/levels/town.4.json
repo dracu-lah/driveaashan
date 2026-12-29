@@ -1,0 +1,730 @@
+{
+ "schema": 1,
+ "id": "town.4",
+ "title": "level.town_4.title",
+ "errand": "level.town_4.errand",
+ "cargo": "tea",
+ "roads": [
+  "town-z-market"
+ ],
+ "unconfirmed": [
+  "The other road users, the speeds, the room behind a queue and the 2 seconds that count as standing on a crossing are our own choice.",
+  "Regulations 14, 22(1)(iv) and 39 of G.S.R. 634(E), 2017, are not checked against the 2020 amendment, so no line has a law mark.",
+  "That a horn should not be sounded at people crossing is our own advice."
+ ],
+ "profile": {},
+ "blockers": [
+  {
+   "id": "town-z-market-left3",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 41,
+   "to": 50,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left4",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 54,
+   "to": 63,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left5",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 67,
+   "to": 76,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left6",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 80,
+   "to": 89,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left7",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 93,
+   "to": 102,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left8",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 106,
+   "to": 115,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left9",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 119,
+   "to": 128,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left10",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 132,
+   "to": 141,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left11",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 145,
+   "to": 154,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left12",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 158,
+   "to": 167,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left13",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 171,
+   "to": 180,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left14",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 184,
+   "to": 193,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left15",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 197,
+   "to": 206,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left16",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 210,
+   "to": 219,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-left17",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 223,
+   "to": 232,
+   "side": "left",
+   "back": 2.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right2",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 32,
+   "to": 41,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right3",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 45,
+   "to": 54,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right4",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 58,
+   "to": 67,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right5",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 71,
+   "to": 80,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right6",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 84,
+   "to": 93,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right7",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 97,
+   "to": 106,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right8",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 110,
+   "to": 119,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right9",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 123,
+   "to": 132,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right10",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 136,
+   "to": 145,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right11",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 149,
+   "to": 158,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right12",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 162,
+   "to": 171,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right13",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 175,
+   "to": 184,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right14",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 188,
+   "to": 197,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right15",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 201,
+   "to": 210,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right16",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 214,
+   "to": 223,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  },
+  {
+   "id": "town-z-market-right17",
+   "type": "building",
+   "piece": "town-z-market",
+   "from": 227,
+   "to": 236,
+   "side": "right",
+   "back": 3.6,
+   "height": 3.6
+  }
+ ],
+ "props": [
+  {
+   "id": "zebraSign",
+   "type": "sign.pedestrianCrossing",
+   "piece": "town-z-market",
+   "s": 120,
+   "side": "left"
+  }
+ ],
+ "defaults": {
+  "vehicle": "small",
+  "otherSpeedKmh": 15,
+  "otherDelay": 1.0,
+  "otherBrake": 3.5,
+  "vSafe": {
+   "delay": 1.5,
+   "brake": 3.5,
+   "share": 0.5,
+   "gap": 2
+  }
+ },
+ "vehicles": [
+  "small",
+  "larger",
+  "scooter",
+  "motorcycle",
+  "auto"
+ ],
+ "passes": [
+  {
+   "id": "A",
+   "prompted": true,
+   "path": [
+    {
+     "piece": "town-z-market"
+    }
+   ],
+   "start": {
+    "piece": "town-z-market",
+    "s": 70,
+    "t": -1.05,
+    "kmh": 15
+   },
+   "restart": {
+    "piece": "town-z-market",
+    "s": 100,
+    "t": -1.05,
+    "kmh": 10
+   },
+   "camera": [],
+   "beats": [
+    {
+     "when": {
+      "at": {
+       "piece": "town-z-market",
+       "s": 105
+      }
+     },
+     "do": [
+      {
+       "hint": "town.stripes"
+      },
+      {
+       "glow": "brake"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "town-z-market",
+       "s": 124
+      }
+     },
+     "do": [
+      {
+       "send": "walker",
+       "go": "walkOn"
+      }
+     ]
+    },
+    {
+     "when": {
+      "at": {
+       "piece": "town-z-market",
+       "s": 130
+      }
+     },
+     "do": [
+      {
+       "hint": "town.wait_across"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "left",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "walker",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "left",
+       "parkedAt": {
+        "piece": "town-z-market",
+        "s": 150
+       },
+       "after": "walkOn"
+      }
+     ]
+    },
+    {
+     "id": "right",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "walker",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "right",
+       "parkedAt": {
+        "piece": "town-z-market",
+        "s": 150
+       },
+       "after": "walkOn"
+      }
+     ]
+    }
+   ],
+   "end": {
+    "piece": "town-z-market",
+    "s": 185
+   }
+  },
+  {
+   "id": "B",
+   "prompted": true,
+   "path": [
+    {
+     "piece": "town-z-market"
+    }
+   ],
+   "start": {
+    "piece": "town-z-market",
+    "s": 70,
+    "t": -1.05,
+    "kmh": 15
+   },
+   "restart": {
+    "piece": "town-z-market",
+    "s": 100,
+    "t": -1.05,
+    "kmh": 10
+   },
+   "camera": [],
+   "beats": [
+    {
+     "when": {
+      "at": {
+       "piece": "town-z-market",
+       "s": 96
+      }
+     },
+     "do": [
+      {
+       "hint": "town.stripes"
+      },
+      {
+       "glow": "brake"
+      }
+     ]
+    },
+        {"when": {"at": {"piece": "town-z-market", "s": 112}}, "do": [{"hint": "town.lorry_stopped"}, {"glow": "brake"}]},
+    {
+     "when": {
+      "at": {
+       "piece": "town-z-market",
+       "s": 132
+      }
+     },
+     "do": [
+      {
+       "send": "child",
+       "go": "walkOn"
+      }
+     ]
+    },
+    {"when": {"stopped": 1, "front": {"piece": "town-z-market", "from": 112, "to": 142}}, "do": [{"send": "child", "go": "walkOn"}, {"hint": "town.someone_crossing"}]},
+    {"when": {"stopped": 9, "front": {"piece": "town-z-market", "from": 112, "to": 142}}, "do": [{"send": "van", "go": "walkOn"}, {"hint": "town.go_slowly"}]}
+   ],
+   "variants": [
+    {
+     "id": "van",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "van",
+       "type": "lorry",
+       "heading": "same",
+       "t": -1.5,
+       "parkedAt": {
+        "piece": "town-z-market",
+        "s": 142
+       },
+       "speedKmh": 15,
+       "after": "walkOn",
+       "pushes": true
+      },
+      {
+       "id": "child",
+       "type": "walker",
+       "heading": "crossing",
+       "side": "left",
+       "parkedAt": {
+        "piece": "town-z-market",
+        "s": 150
+       },
+       "after": "walkOn",
+       "look": "schoolChildren"
+      }
+     ]
+    }
+   ],
+   "end": {
+    "piece": "town-z-market",
+    "s": 185
+   }
+  },
+  {
+   "id": "C",
+   "prompted": false,
+   "path": [
+    {
+     "piece": "town-z-market"
+    }
+   ],
+   "start": {
+    "piece": "town-z-market",
+    "s": 70,
+    "t": -1.05,
+    "kmh": 15
+   },
+   "restart": {
+    "piece": "town-z-market",
+    "s": 100,
+    "t": -1.05,
+    "kmh": 10
+   },
+   "camera": [],
+   "beats": [
+    {
+     "when": {
+      "stopped": 4,
+      "front": {
+       "piece": "town-z-market",
+       "from": 125,
+       "to": 148.5
+      }
+     },
+     "do": [
+      {
+       "send": "first",
+       "go": "walkOn"
+      },
+      {
+       "send": "second",
+       "go": "walkOn"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "queue",
+     "weight": 1,
+     "actors": [
+      {
+       "id": "first",
+       "type": "car",
+       "heading": "same",
+       "t": -1.5,
+       "parkedAt": {
+        "piece": "town-z-market",
+        "s": 155
+       },
+       "speedKmh": 15,
+       "after": "walkOn",
+       "pushes": true
+      },
+      {
+       "id": "second",
+       "type": "auto",
+       "heading": "same",
+       "t": -1.5,
+       "parkedAt": {
+        "piece": "town-z-market",
+        "s": 161
+       },
+       "speedKmh": 15,
+       "after": "walkOn",
+       "pushes": true
+      }
+     ]
+    }
+   ],
+   "end": {
+    "piece": "town-z-market",
+    "s": 185
+   }
+  }
+ ],
+ "rules": [
+  {
+   "type": "walkerNotGivenWay",
+   "then": "rewind",
+   "text": "town.let_cross",
+   "passes": [
+    "A"
+   ],
+   "piece": "town-z-market",
+   "from": 148.5,
+   "to": 151.5
+  },
+  {
+   "type": "walkerNotGivenWay",
+   "then": "rewind",
+   "text": "town.child_crossing",
+   "passes": [
+    "B"
+   ],
+   "piece": "town-z-market",
+   "from": 148.5,
+   "to": 151.5
+  },
+  {
+   "type": "stoppedOnCrossing",
+   "then": "rewind",
+   "text": "town.on_crossing",
+   "piece": "town-z-market",
+   "from": 148.5,
+   "to": 151.5
+  },
+  {
+   "type": "overtookWrong",
+   "then": "rewind",
+   "text": "town.zebra_pass",
+   "piece": "town-z-market",
+   "from": 122,
+   "to": 165
+  },
+  {
+   "type": "hornAtWalker",
+   "then": "note",
+   "text": "town.walker_horn"
+  },
+  {
+   "type": "offRoad",
+   "by": 0.2,
+   "then": "rewind",
+   "text": "town.zebra_edge"
+  },
+  {
+   "type": "contact",
+   "then": "rewind",
+   "text": "town.lorry_touched",
+   "passes": [
+    "B"
+   ]
+  },
+  {
+   "type": "contact",
+   "then": "rewind",
+   "text": "contact.generic",
+   "passes": [
+    "A",
+    "C"
+   ]
+  }
+ ],
+ "stars": {
+  "safe": {
+   "passes": [
+    "C"
+   ],
+   "rewinds": 0
+  },
+  "careful": [
+   {
+    "type": "noHornOveruse"
+   },
+   {
+    "type": "noHarshBraking"
+   },
+   {
+    "type": "keptLeft",
+    "share": 0.9
+   }
+  ],
+  "carefulAtLeast": 3
+ }
+}

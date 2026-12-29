@@ -1,0 +1,15 @@
+{
+  "level.town_10.title": {"text": "പട്ടണം ചുറ്റി", "mark": "unconfirmed", "approved": false},
+  "level.town_10.errand": {"text": "കേക്ക് വാങ്ങി ഇഷ്ടമുള്ള വഴിയേ വിരുന്നിന് എത്തൂ.", "mark": "unconfirmed", "approved": false},
+  "level.town_10.way.lights": {"text": "ട്രാഫിക് ലൈറ്റ്", "mark": "unconfirmed", "approved": false},
+  "level.town_10.way.circle": {"text": "റൗണ്ട് എബൗട്ട്", "mark": "unconfirmed", "approved": false},
+  "level.town_10.way.rail": {"text": "റെയിൽവേ", "mark": "unconfirmed", "approved": false},
+  "level.town_10.way.market": {"text": "ചന്ത", "mark": "unconfirmed", "approved": false},
+  "level.town_10.way.main": {"text": "പ്രധാന റോഡ്", "mark": "unconfirmed", "approved": false},
+  "level.town_10.way.dark": {"text": "ഇരുട്ടുവഴി", "mark": "unconfirmed", "approved": false},
+  "level.town_10.done": {"text": "എത്തി. കേക്ക് കൈമാറി.", "mark": "unconfirmed", "approved": false},
+  "level.town_10.limit": {"text": "നിങ്ങളുടെ കാറിന്റെ വലുപ്പം, പെഡലുകളുടെ അനുഭവം, ആളുകൾ ശരിക്കും എങ്ങനെ പെരുമാറും എന്നിവ ഗെയിമിന് പഠിപ്പിക്കാനാവില്ല.", "mark": "unconfirmed", "approved": false},
+  "level.town_10.licence": {"text": "ശരിക്കുള്ള റോഡിൽ ഇറങ്ങും മുമ്പ്: സാധുവായ ലൈസൻസും (തുടക്കത്തിൽ ലേണേഴ്‌സ്) ലൈസൻസുള്ള പരിശീലകനും വേണം.", "mark": "unconfirmed", "approved": false},
+  "level.town_10.next_stop": {"text": "അടുത്ത സ്റ്റോപ്പ്: ശരിക്കുള്ള ഒരു ഇൻസ്ട്രക്ടർ.", "mark": "unconfirmed", "approved": false},
+  "town.party_way": {"text": "ഇത് വിരുന്നിലേക്കുള്ള വഴിയല്ല. ശരിയായ വഴിയേ പോകൂ.", "mark": "unconfirmed", "approved": false}
+}

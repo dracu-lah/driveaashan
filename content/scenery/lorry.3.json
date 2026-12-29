@@ -1,0 +1,23 @@
+{
+  "road": "heavy-hill",
+  "scenery": {
+    "seed": 57,
+    "poles": "left",
+    "houses": [
+      {
+        "s": 130,
+        "side": "left",
+        "kind": "flat",
+        "back": 7,
+        "paint": "plasterCream"
+      },
+      {
+        "s": 300,
+        "side": "left",
+        "kind": "tiled",
+        "back": 6,
+        "paint": "plasterPink"
+      }
+    ]
+  }
+}

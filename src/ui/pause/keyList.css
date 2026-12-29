@@ -1,0 +1,35 @@
+/* Two columns where there is room, so that the whole list is in sight. */
+.screen-pause .keys table,
+.screen-pause .keys tbody {
+  display: block;
+  font: var(--label);
+}
+
+.screen-pause .keys tbody {
+  columns: 14rem 2;
+  column-gap: 24px;
+}
+
+.screen-pause .keys tr {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 2px dotted rgb(185 138 86 / 60%);
+  break-inside: avoid;
+}
+
+.screen-pause .keys :is(th, td) {
+  padding: 2px 0;
+  text-align: left;
+}
+
+.screen-pause .keys th {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-weight: inherit;
+}
+
+.screen-pause .keys td {
+  text-align: right;
+  white-space: nowrap;
+}

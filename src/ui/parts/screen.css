@@ -1,0 +1,173 @@
+/* One light theme for menus, used in sunlight. */
+.screen {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(880px, 100%);
+  max-width: 100%;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: auto;
+  --pad-r: calc(env(safe-area-inset-right, 0px) + 16px);
+  --pad-b: calc(env(safe-area-inset-bottom, 0px) + 12px);
+  --pad-l: calc(env(safe-area-inset-left, 0px) + 16px);
+  padding: calc(env(safe-area-inset-top, 0px) + 14px) var(--pad-r) var(--pad-b) var(--pad-l);
+  border: 0;
+  color: var(--ink);
+  font: var(--body);
+  overflow-wrap: break-word;
+  transition:
+    opacity 220ms var(--ease-out),
+    translate 220ms var(--ease-out);
+}
+
+.screen:not([open]) {
+  display: none;
+}
+
+@starting-style {
+  .screen {
+    opacity: 0;
+    translate: 0 12px;
+  }
+}
+
+.screen::backdrop {
+  background: rgb(15 42 43 / 60%);
+}
+
+.screen .board {
+  align-self: center;
+  white-space: normal;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.screen .board {
+  animation: board-drop 220ms var(--ease-out) backwards;
+}
+
+@keyframes board-drop {
+  from {
+    translate: 0 -12px;
+    opacity: 0;
+  }
+}
+
+.vd-ui[data-motion='off'] .screen .board {
+  animation: none;
+}
+
+.screen h1 {
+  margin: 0;
+}
+
+.screen h2 {
+  margin: 0 0 8px;
+  font: var(--heading);
+}
+
+.screen p,
+.screen ul {
+  margin: 0;
+}
+
+.screen-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+
+/* A fade over the foot of a list says that it goes on; at the end it lies on empty space. */
+.screen:is(.screen-settings, .screen-results) > .screen-body::after {
+  content: '';
+  position: sticky;
+  bottom: 0;
+  display: block;
+  flex: none;
+  /* A line and a half: what the edge would slice has faded out above it. */
+  height: 3em;
+  margin-top: -2.75em;
+  background: linear-gradient(transparent, var(--paper) 85%);
+  pointer-events: none;
+}
+
+/* The band reaches the edges of the screen. */
+.screen-actions {
+  align-self: stretch;
+  justify-content: flex-end;
+  align-items: stretch;
+  margin: 0 calc(var(--pad-r) * -1) calc(var(--pad-b) * -1) calc(var(--pad-l) * -1);
+  padding: 19px var(--pad-r) var(--pad-b) var(--pad-l);
+}
+
+.screen-actions:empty {
+  display: none;
+}
+
+/* The leaf is for a row of buttons; one button stands on the sheet by itself. */
+.screen-actions:not(:has(> :nth-child(2))) {
+  background: none;
+}
+
+@media (width >= 1200px) {
+  .screen {
+    width: min(1100px, 100%);
+  }
+
+  .vd-ui .screen .btn {
+    min-height: 64px;
+  }
+}
+
+/* Sheets over the drive or the picture stay plain. */
+.vd-ui :is(.screen-rewind, .screen-replay, .screen-start, .screen-coach) {
+  background: var(--paper);
+
+  .screen-actions {
+    margin: 0;
+    padding: 0;
+    background: none;
+  }
+}
+
+.vd-ui .screen-coach {
+  background: transparent;
+}
+
+.vd-ui :is(.screen-rewind, .screen-coach) .board {
+  min-height: 38px;
+  font: var(--heading);
+}
+
+.vd-ui[data-motion='off'] .screen {
+  translate: none;
+}
+
+/* A short screen: smaller words and buttons, so a menu needs little scrolling. */
+@media (height <= 440px) and (orientation: landscape) {
+  .vd-ui .screen {
+    gap: 6px;
+    padding-top: 12px;
+    font-size: 1rem;
+  }
+
+  .vd-ui .screen .board {
+    min-height: 38px;
+    font: var(--heading);
+  }
+
+  .vd-ui .screen .btn {
+    min-height: 48px;
+    padding: 2px 14px 5px;
+    font-size: 1.125rem;
+  }
+
+  .vd-ui .screen-actions {
+    --pad-b: calc(env(safe-area-inset-bottom, 0px) + 8px);
+    padding-top: 15px;
+  }
+}

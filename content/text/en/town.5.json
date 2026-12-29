@@ -1,0 +1,17 @@
+{
+  "level.town_5.title": {"text":"Traffic lights","approved":false},
+  "level.town_5.errand": {"text":"Pass three lights to the bank.","approved":false},
+  "town.stop_at_line": {"text":"Stop before the white line.","short":"Stop at the line","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked","approved":false},
+  "town.look_then_go": {"text":"On green, look first, then go.","short":"Look, then go","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked","approved":false},
+  "town.green_look": {"text":"Green. Look, and be ready to stop.","short":"Be ready","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked","approved":false},
+  "town.lane_right": {"text":"Right turn ahead. Signal, and move near the middle line.","short":"Signal right","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.amber_stop": {"text":"Amber means stop, if you still can.","short":"Amber: stop","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked","approved":false},
+  "town.still_inside": {"text":"Someone was still crossing. On green, look first.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked","approved":false},
+  "town.ran_amber": {"text":"Amber means stop, if you still can.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked","approved":false},
+  "town.road_full": {"text":"Green, but the road is full. Wait behind the line.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 12(1)(a), p. 20; the 2020 amendment is not checked","approved":false},
+  "town.signal_lights_right": {"text":"Signal right before you turn.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.right_lane": {"text":"Before turning right, move near the middle line.","mark":"unconfirmed","source":"G.S.R. 634(E), 2017, reg. 8(2), p. 19; the 2020 amendment is not checked","approved":false},
+  "town.bank_way": {"text":"This is not the way to the bank. Follow the route.","approved":false},
+  "town.lights_kerb": {"text":"You left the road. Take the turn wider.","approved":false},
+  "town.queue_contact": {"text": "The road past the light is full. Wait behind the line until there is room.", "approved": false}
+}

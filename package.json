@@ -1,0 +1,46 @@
+{
+  "name": "driveaashan",
+  "version": "0.0.0",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node tools/site/build.ts",
+    "build:release": "vite build --mode release && node tools/site/build.ts --release",
+    "build:beta": "vite build --mode beta && node tools/site/build.ts --beta",
+    "record": "npm run build && node tools/site/record.ts",
+    "check:links": "node tools/site/links.ts",
+    "privacy": "npm run build && node tools/privacy/check.ts --release",
+    "preview": "vite preview",
+    "preview:site": "vite preview -c site/vite.config.ts",
+    "typecheck": "tsc --noEmit",
+    "check:levels": "node tools/content/check.ts",
+    "lint": "oxlint --deny-warnings",
+    "test": "vitest run",
+    "test:browser": "playwright test",
+    "review:shots": "npm run build && node tools/review/shots.ts"
+  },
+  "dependencies": {
+    "@solidjs/web": "2.0.6",
+    "solid-js": "2.0.6",
+    "three": "0.188.0",
+    "uqr": "^0.1.3"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "4.5.1",
+    "@playwright/test": "1.66.1",
+    "@solidjs/vite-plugin": "3.0.1",
+    "@types/node": "24.19.5",
+    "@types/three": "0.188.0",
+    "meshoptimizer": "1.3.0",
+    "oxlint": "1.99.0",
+    "typescript": "7.1.2",
+    "valibot": "1.6.0",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}

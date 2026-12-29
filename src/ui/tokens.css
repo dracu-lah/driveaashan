@@ -1,0 +1,107 @@
+/* Design tokens: colour, type and space. */
+.vd-ui {
+  --ink: #123836;
+  --muted: #41605a;
+  --paper: #fff4dc;
+  --paper-lip: #ecd3a4;
+  --sand: #f8e0b8;
+  --quiet: #efe5cc;
+  --quiet-edge: #8d8468;
+  --mint: #bfe5cb;
+  --leaf: #8ccb9b;
+  --teal: #0f6a68;
+  --teal-deep: #0a4a4b;
+  --laterite: #b3472a;
+  --tile: #d3623f;
+  --tile-deep: #b34a2d;
+  --thread: #b98a56;
+  --lamp: #ff8a5c;
+  --lamp-fold: #d94a2b;
+  --lamp-edge: #7d2b16;
+  --action: #ffc53d;
+  --action-lip: #d9920f;
+  --night: #0f2a2b;
+  --panel: rgb(15 42 43 / 90%);
+  --hidden: #7fc4ff;
+  --law: #1f5fbf;
+  --stop: #b3261e;
+
+  --round-s: 12px;
+  --round-hud: 16px;
+  --round-m: 18px;
+  --round-l: 24px;
+  --edge: 2.5px;
+  --lift: 0 3px 0 rgb(18 56 54 / 22%);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-move: cubic-bezier(0.77, 0, 0.175, 1);
+  --font: 'Baloo Chettan 2', 'Noto Sans Malayalam', system-ui, sans-serif;
+
+  --scale: 1;
+  --title-size: calc(1.625rem * var(--scale));
+  --title-line: 1.15;
+  --heading-size: calc(1.25rem * var(--scale));
+  --heading-line: 1.2;
+  --hint-size: 1.25rem;
+  --hint-line: 1.25;
+  --button-size: calc(1.25rem * var(--scale));
+  --button-line: 1.15;
+  --body-size: calc(1.0625rem * var(--scale));
+  --body-line: 1.35;
+  --label-line: 1.2;
+
+  --title: 700 var(--title-size) / var(--title-line) var(--font);
+  --heading: 700 var(--heading-size) / var(--heading-line) var(--font);
+  --hint: 700 var(--hint-size) / var(--hint-line) var(--font);
+  --button: 700 var(--button-size) / var(--button-line) var(--font);
+  --body: 500 var(--body-size) / var(--body-line) var(--font);
+  --label: 600 1rem / var(--label-line) var(--font);
+}
+
+.vd-ui:lang(ml) {
+  --title-size: calc(1.5rem * var(--scale));
+  --title-line: 1.4;
+  --heading-size: calc(1.1875rem * var(--scale));
+  --heading-line: 1.45;
+  --hint-size: 1.1875rem;
+  --hint-line: 1.5;
+  --button-size: calc(1.125rem * var(--scale));
+  --button-line: 1.4;
+  --body-size: calc(1rem * var(--scale));
+  --body-line: 1.55;
+  --label-line: 1.4;
+}
+
+@media (width >= 844px) {
+  .vd-ui {
+    --hint-size: 1.375rem;
+  }
+
+  .vd-ui:lang(ml) {
+    --hint-size: 1.3125rem;
+  }
+}
+
+/* A computer is read from further off than a phone. */
+@media (width >= 1200px) {
+  .vd-ui {
+    --scale: 1.25;
+    --hint-size: 1.75rem;
+  }
+
+  .vd-ui:lang(ml) {
+    --hint-size: 1.75rem;
+  }
+}
+
+/* The player's larger text: every size is in rem, so one step on the root grows them all. */
+html:has(.vd-ui[data-text='large']) {
+  font-size: 112.5%;
+}
+
+.vd-ui[data-contrast='strong'] {
+  --paper: #fff;
+  --ink: #0a1f1f;
+  --panel: #0f2a2b;
+  --thread: transparent;
+  --edge: 3px;
+}
